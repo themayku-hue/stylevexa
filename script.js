@@ -1,4 +1,4 @@
-
+ 
 /* =================================
    InstaVibez - Main JavaScript
 ================================= */
@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", function () {
     currentYear.textContent = new Date().getFullYear();
   }
 
-  // Feature Carousel
+  // Explore Our Tools - No Duplicate Cards
   const track = document.querySelector(".tools-track");
 
   if (track) {
@@ -20,79 +20,51 @@ document.addEventListener("DOMContentLoaded", function () {
       track.querySelectorAll(":scope > .tool-card")
     );
 
-    if (originalCards.length > 0) {
+    // Live Tool Search
+    const searchInput = document.getElementById("toolSearch");
+    const clearButton = document.getElementById("clearToolSearch");
+    const noResults = document.getElementById("noToolResults");
 
-      // Original cards group
-      const originalGroup = document.createElement("div");
-      originalGroup.className = "tools-group";
+    if (searchInput && clearButton && noResults) {
 
-      originalCards.forEach(function (card) {
-        originalGroup.appendChild(card);
-      });
+      function searchTools() {
+        const searchText = searchInput.value.toLowerCase().trim();
+        let visibleCount = 0;
 
-      track.appendChild(originalGroup);
+        originalCards.forEach(function (card) {
+          const matches = card.textContent
+            .toLowerCase()
+            .includes(searchText);
 
-      // Duplicate group for seamless movement
-      const duplicateGroup = originalGroup.cloneNode(true);
-      duplicateGroup.className = "tools-group";
-      duplicateGroup.setAttribute("aria-hidden", "true");
+          card.style.display = matches ? "" : "none";
 
-      duplicateGroup.querySelectorAll("a").forEach(function (link) {
-        link.setAttribute("tabindex", "-1");
-      });
-
-      track.appendChild(duplicateGroup);
-
-      // Live Tool Search
-      const searchInput = document.getElementById("toolSearch");
-      const clearButton = document.getElementById("clearToolSearch");
-      const noResults = document.getElementById("noToolResults");
-
-      if (searchInput && clearButton && noResults) {
-
-        const duplicateCards = Array.from(
-          duplicateGroup.querySelectorAll(".tool-card")
-        );
-
-        function searchTools() {
-          const searchText = searchInput.value.toLowerCase().trim();
-          let visibleCount = 0;
-
-          originalCards.forEach(function (card, index) {
-            const matches = card.textContent
-              .toLowerCase()
-              .includes(searchText);
-
-            card.style.display = matches ? "" : "none";
-            duplicateCards[index].style.display = matches ? "" : "none";
-
-            if (matches) {
-              visibleCount++;
-            }
-          });
-
-          noResults.style.display =
-            visibleCount === 0 ? "block" : "none";
-
-          track.classList.toggle("is-searching", searchText !== "");
-        }
-
-        searchInput.addEventListener("input", searchTools);
-
-        clearButton.addEventListener("click", function () {
-          searchInput.value = "";
-          searchTools();
-          searchInput.focus();
+          if (matches) {
+            visibleCount++;
+          }
         });
 
-        searchTools();
+        noResults.style.display =
+          visibleCount === 0 ? "block" : "none";
       }
+
+      searchInput.addEventListener("input", searchTools);
+
+      clearButton.addEventListener("click", function () {
+        searchInput.value = "";
+        searchTools();
+        searchInput.focus();
+      });
+
+      searchTools();
     }
   }
 
 });
- // Quick Explore - Drag Without Blocking Links
+
+
+// Quick Explore - Drag Without Blocking Links
 document.addEventListener("DOMContentLoaded", function () {
+
   const box = document.querySelector(".mini-tools-marquee");
   if (!box) return;
 
@@ -131,6 +103,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (moved) {
       box.dataset.dragged = "true";
+
       setTimeout(function () {
         delete box.dataset.dragged;
       }, 100);
@@ -143,4 +116,5 @@ document.addEventListener("DOMContentLoaded", function () {
       e.stopPropagation();
     }
   }, true);
+
 });

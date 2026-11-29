@@ -1120,34 +1120,7 @@ button {
   }
 }
 
-/* RAIN ANIMATION */
-
-.header {
-  position: sticky;
-  top: 0;
-  isolation: isolate;
-}
-
-.header::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-image: repeating-linear-gradient(
-    105deg,
-    transparent 0 18px,
-    rgba(160,190,255,.35) 19px,
-    transparent 20px 35px
-  );
-  background-size: 45px 100px;
-  animation: rainFall 1s linear infinite;
-}
-
-@keyframes rainFall {
-  from { background-position: 0 0; }
-  to { background-position: -20px 100px; }
-}
+ 
 
  
 /* =====================================
@@ -1166,28 +1139,7 @@ button {
   box-shadow: 0 0 25px rgba(168, 85, 247, 0.12);
 }
 
-/* Rain effect */
-
-.tools-carousel::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-image: repeating-linear-gradient(
-    105deg,
-    transparent 0 18px,
-    rgba(160, 190, 255, 0.35) 19px,
-    transparent 20px 35px
-  );
-  background-size: 45px 100px;
-  animation: featureRain 1s linear infinite;
-}
-
-@keyframes featureRain {
-  from { background-position: 0 0; }
-  to { background-position: -20px 100px; }
-}
+ 
 
 /* Sliding track */
 
@@ -1280,9 +1232,7 @@ button {
     animation: none;
   }
 }
-.tools-carousel::before {
-  z-index: 0;
-}
+ 
 
 .tools-track {
   position: relative;
@@ -1756,4 +1706,41 @@ button {
   .night-sky-hero *::before {
     animation: none !important;
   }
+}
+/* Hide Navbar Horizontal Scrollbar */
+.navbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.navbar::-webkit-scrollbar {
+  display: none;
+}
+/* Explore Our Tools - Slightly Smaller Cards */
+.tools-track {
+  gap: 14px;
+}
+
+.tools-track .tool-card {
+  padding: 14px;
+  min-height: 0;
+}
+
+.tools-track .tool-card h3 {
+  font-size: 15px;
+}
+
+.tools-track .tool-card p {
+  font-size: 13px;
+}
+/* Explore Our Tools - Reduce Card Width */
+.tools-track {
+  width: 92% !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tools-track .tool-card {
+  width: 100% !important;
+  max-width: 100%;
 }
