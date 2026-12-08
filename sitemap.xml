@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
- <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+ <?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
     <loc>https://instavibez.in/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>1.0</priority>
   </url>
 
@@ -147,6 +147,32 @@
 
   <url>
     <loc>https://instavibez.in/instagram-reels-viral-tips.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Pages Added on 8 December 2026 -->
+
+  <url>
+    <loc>https://instavibez.in/sanatani-bio.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/instagram-notes-generator.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/invisible-text.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/gaming-name.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
 
