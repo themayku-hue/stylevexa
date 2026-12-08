@@ -5,14 +5,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="Find Instagram hashtags for Reels, posts, gaming, fashion, travel and more. Explore 50+ categories and ready-made hashtag groups with Insta Vibez.">
+   <meta name="description" content="Free Instagram Hashtag Generator by Insta Vibez. Find hashtags for Reels, viral posts, gaming, fashion, travel, photography, business and devotional content. Explore 50+ categories and copy hashtags instantly.">
 
-  <meta name="theme-color" content="#10101c">
+<meta name="theme-color" content="#10101c">
 
-  <title>Instagram Hashtag Generator - Viral Hashtags for Reels & Posts | Insta Vibez</title>
+<title>Instagram Hashtag Generator - 50+ Categories for Reels & Posts | Insta Vibez</title>
 
-  <link rel="canonical" href="https://instavibez.in/hashtag.html">
+<meta property="og:title" content="Free Instagram Hashtag Generator | Insta Vibez">
+<meta property="og:description" content="Find and copy Instagram hashtags for Reels, posts, gaming, fashion, travel and more. Explore 50+ hashtag categories for free.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://instavibez.in/hashtag.html">
 
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Instagram Hashtag Generator | Insta Vibez">
+<meta name="twitter:description" content="Explore 50+ Instagram hashtag categories and copy relevant hashtags for free.">
+
+<link rel="canonical" href="https://instavibez.in/hashtag.html">
   <style>
     * {
       box-sizing: border-box;
@@ -357,6 +365,56 @@
 }
 
   </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this Instagram hashtag generator free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+         "text": "Yes, Insta Vibez Instagram Hashtag Generator is completely free to use. You can explore different categories and copy hashtags without paying anything."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I find hashtags for Instagram Reels?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, you can explore hashtags for Instagram Reels and different content categories."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I copy all hashtags at once?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+         "text": "Yes. Use Copy All to copy all available hashtags from every category, Selected Copy to copy only your chosen hashtags, or Same Category Copy to copy hashtags from the current category."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I copy ready-made hashtag groups?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+         "text": "Yes. Choose any of the 10 ready-made hashtag groups and click its Copy button to copy 30 hashtags at once."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do trending hashtags guarantee more views?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, hashtags do not guarantee views. Content quality, relevance and audience engagement also matter."
+      }
+    }
+  ]
+}
+</script>
+
 </head>
 
 <body>
@@ -1228,19 +1286,19 @@ function renderCategories(filter = "") {
   });
 }
 
- function selectCategory(category) {
+  function selectCategory(category, shouldScroll = true) {
   activeCategory = category;
   currentTags = hashtagData[category].map(cleanTag);
-
   titleEl.textContent = category;
   renderCategories(searchInput.value);
   renderTags(currentTags);
 
-  // Category select karte hi Hashtags section par jao
-  document.querySelector(".results-box").scrollIntoView({
-    behavior: "smooth",
-    block: "start"
-  });
+  if (shouldScroll) {
+    document.querySelector(".results-box").scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+  }
 }
 
 function renderTags(tags) {
@@ -1368,9 +1426,22 @@ searchInput.addEventListener("input", () => {
     }
   }
 });
-// Back to Top button
+ // Back to Top button
 const backToTopBtn = document.getElementById("backToTop");
 
+// शुरुआत में बटन छिपा रहेगा
+backToTopBtn.style.display = "none";
+
+// 300px नीचे जाने पर बटन दिखाई देगा
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 300) {
+    backToTopBtn.style.display = "block";
+  } else {
+    backToTopBtn.style.display = "none";
+  }
+}, { passive: true });
+
+// क्लिक करने पर ऊपर जाएगा
 backToTopBtn.addEventListener("click", () => {
   window.scrollTo({
     top: 0,
@@ -1383,7 +1454,7 @@ renderCategories();
 
 const firstCategory = Object.keys(hashtagData)[0];
 if (firstCategory) {
-  selectCategory(firstCategory);
+   selectCategory(firstCategory, false);
 }
 </script>
 
@@ -1597,10 +1668,11 @@ if (firstCategory) {
   <h2>Frequently Asked Questions</h2>
 
   <h3>Is this Instagram hashtag generator free?</h3>
-  <p>
-    Yes, you can explore and copy hashtag ideas using the free
-    Insta Vibez hashtag generator.
-  </p>
+   <p>
+  Yes, Insta Vibez Instagram Hashtag Generator is completely free
+  to use. You can explore different categories and copy hashtags
+  without paying anything.
+</p>
 
   <h3>Can I find hashtags for Instagram Reels?</h3>
   <p>
@@ -1644,13 +1716,55 @@ Choose hashtags that are relevant to your post or Reel.
   <h2>Explore More Instagram Tools</h2>
   <p>Discover more free Instagram tools by Insta Vibez.</p>
 
-  <div class="explore-tools-links">
-    <a href="bio.html">Instagram Bio Generator</a>
-    <a href="username.html">Username Generator</a>
-    <a href="fonts.html">Stylish Fonts Generator</a>
-     <a href="emoji-fusion.html">Emoji Generator</a>
-     <a href="captions.html">Instagram Caption Generator</a>
-  </div>
+  
+<div class="explore-tools-links">
+
+  <a href="index.html">Home</a>
+  <a href="bio.html">Bio Generator</a>
+  <a href="username.html">Username Generator</a>
+  <a href="fonts.html">Stylish Fonts</a>
+  <a href="profile-studio.html">Profile Makeover</a>
+
+  <a href="index.html#anonymousNames">Anonymous Names</a>
+  <a href="index.html#symbolsGenerator">Stylish Symbols</a>
+  <a href="index.html#emojiGenerator">All Emoji Generator</a>
+
+  <a href="captions.html">Instagram Captions</a>
+  <a href="captions.html#liveProfilePreview">Live Profile Preview</a>
+  <a href="captions.html#engagementCalculator">Engagement Calculator</a>
+  <a href="captions.html#captionLineBreaker">Caption Line-Breaker</a>
+
+  <a href="hashtag.html">Hashtag Generator</a>
+  <a href="emoji-fusion.html">Emoji Fusion</a>
+  <a href="grid-maker.html">Instagram Grid Maker</a>
+  <a href="creator-toolkit.html">Creator Daily Toolkit</a>
+  <a href="guide.html">Instagram Guide</a>
+
+  <a href="brahmin-bio.html">Brahmin Bio</a>
+  <a href="patel-bio.html">Patel Bio</a>
+  <a href="yadav-bio.html">Yadav Bio</a>
+  <a href="jaat-bio.html">Jaat Bio</a>
+  <a href="sad-bio.html">Sad Bio</a>
+  <a href="mahakal-bio.html">Mahakal Bio</a>
+  <a href="hanuman-bio.html">Hanuman Bio</a>
+  <a href="krishna-bio.html">Krishna Bio</a>
+  <a href="sanatani-bio.html">Sanatani Bio</a>
+
+  <a href="instagram-notes-generator.html">Instagram Notes Generator</a>
+  <a href="invisible-text.html">Invisible Text Generator</a>
+  <a href="gaming-name.html">Free Fire & BGMI Name Maker</a>
+
+  <a href="muslim-bio.html">Muslim Bio</a>
+  <a href="birthday-bio.html">Birthday Bio</a>
+  <a href="instagram-highlight-names.html">Instagram Highlight Names</a>
+  <a href="instagram-reels-viral-tips.html">Instagram Reels Viral Tips</a>
+
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact Us</a>
+  <a href="privacy.html">Privacy Policy</a>
+
+</div>
+
 </section>
 <style>
 /* VIP DISCO LIGHT BACKGROUND */
