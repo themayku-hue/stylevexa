@@ -20,10 +20,14 @@ document.addEventListener("DOMContentLoaded", function () {
       track.querySelectorAll(":scope > .tool-card")
     );
 
-    // Live Tool Search
+     // Live Search - Tools + Community Bio Cards
     const searchInput = document.getElementById("toolSearch");
     const clearButton = document.getElementById("clearToolSearch");
     const noResults = document.getElementById("noToolResults");
+
+    const bioCards = Array.from(
+      document.querySelectorAll(".community-bio-card")
+    );
 
     if (searchInput && clearButton && noResults) {
 
@@ -32,15 +36,15 @@ document.addEventListener("DOMContentLoaded", function () {
         let visibleCount = 0;
 
         originalCards.forEach(function (card) {
-          const matches = card.textContent
-            .toLowerCase()
-            .includes(searchText);
-
+          const matches = card.textContent.toLowerCase().includes(searchText);
           card.style.display = matches ? "" : "none";
+          if (matches) visibleCount++;
+        });
 
-          if (matches) {
-            visibleCount++;
-          }
+        bioCards.forEach(function (card) {
+          const matches = card.textContent.toLowerCase().includes(searchText);
+          card.style.display = matches ? "" : "none";
+          if (matches) visibleCount++;
         });
 
         noResults.style.display =
