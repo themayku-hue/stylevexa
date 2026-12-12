@@ -132,10 +132,10 @@
       border-radius: 16px;
     }
 
-       .sad-profile-card {
+        .sad-profile-card {
   width: 100%;
-  max-width: 350px;
-  margin: 35px auto 22px;
+  max-width: 650px;
+  margin: 35px auto 25px;
   padding: 0;
   background: transparent;
   border: none;
@@ -150,9 +150,10 @@
   border-radius: 16px;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 600px) {
   .sad-profile-card {
     width: 100%;
+    max-width: 100%;
     margin: 25px auto 20px;
   }
 
@@ -223,21 +224,7 @@
       }
     }
 
-    @media (max-width: 480px) {
-      .sad-profile-card {
-        gap: 12px;
-        padding: 15px;
-      }
-
-      .sad-profile-card img {
-        width: 85px;
-        height: 85px;
-      }
-
-      .sad-profile-title {
-        font-size: 18px;
-      }
-    }
+    
 
     .site-profile-name {
   max-width: 350px;
@@ -379,10 +366,86 @@ footer p {
     gap: 15px 22px;
   }
 }
+
+/* NAVBAR */
+.site-header {
+  width: 100%;
+  padding: 15px 4%;
+  background: #10101c;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  border-bottom: 2px solid #a855f7;
+}
+
+.site-logo {
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.site-menu {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.site-menu a {
+  color: #ffffff;
+  font-size: 14px;
+  text-decoration: none;
+  padding: 5px 2px;
+}
+
+.site-menu a:hover {
+  color: #ec4899;
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    padding: 13px 10px;
+  }
+
+  .site-menu {
+    gap: 9px 13px;
+  }
+
+  .site-menu a {
+    font-size: 13px;
+  }
+}
+
   </style>
 </head>
 
 <body>
+
+  <!-- INSTA VIBEZ NAVBAR -->
+<header class="site-header">
+  <a href="index.html" class="site-logo">✨ Insta Vibez</a>
+
+  <nav class="site-menu">
+    <a href="index.html">Home</a>
+    <a href="bio.html">Bio Generator</a>
+    <a href="username.html">Username</a>
+    <a href="fonts.html">Stylish Fonts</a>
+    <a href="profile-studio.html">Profile Makeover</a>
+    <a href="captions.html">Captions</a>
+    <a href="hashtag.html">Hashtag Generator</a>
+    <a href="sanatani-bio.html">Sanatani Bio</a>
+    <a href="instagram-notes-generator.html">Notes Generator</a>
+    <a href="invisible-text.html">Invisible Text</a>
+    <a href="gaming-name.html">Gaming Names</a>
+    <a href="guide.html">Instagram Guide</a>
+    <a href="instagram-highlight-names.html">Highlight Names</a>
+    <a href="instagram-reels-viral-tips.html">Reels Tips</a>
+  </nav>
+</header>
 
   <main class="page-container">
 
@@ -611,9 +674,6 @@ footer p {
     class="sad-full-card-image">
 </div>
 
-   
-
-    </div>
 
     <!-- SAD GIRLS BIOS -->
     <section class="sad-bio-list">

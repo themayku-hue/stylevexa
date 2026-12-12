@@ -130,27 +130,81 @@ footer a{color:#d8a5ff;text-decoration:none;margin:8px}
   text-decoration: underline;
 }
 
+/* Mobile Hamburger Menu */
+.navbar {
+  position: relative;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+}
 
+.menu-toggle {
+  display: none;
+  background: transparent;
+  color: white;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
+  padding: 3px 8px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 14px 18px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    margin-top: 12px;
+    text-align: center;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 12px;
+    border-top: 1px solid #29293a;
+    font-size: 16px;
+  }
+}
 </style>
 </head>
 
 <body>
 
-<nav class="navbar">
-<a href="index.html" class="logo">𝓘𝓷𝓼𝓽𝓪 𝓥𝓲𝓫𝓮𝔃 ✨</a>
-<div class="nav-links">
-<a href="index.html">Home</a>
-<a href="index.html#bio">Bio</a>
- <a href="fonts.html">Stylish Fonts</a>
-<a href="username.html">Username</a>
-</div>
+ <nav class="navbar">
+  <a href="index.html" class="logo">Insta Vibez ✨</a>
+
+  <button class="menu-toggle" id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false">
+    ☰
+  </button>
+
+  <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="index.html#bio">Bio</a>
+    <a href="fonts.html">Stylish Fonts</a>
+    <a href="username.html">Username</a>
+  </div>
 </nav>
 
 <main class="container">
 
 <section class="hero">
  
-<h1>💪 ꧁༺꧂    𝓖𝓨𝓜 𝓑𝓘𝓞 𝓕𝓞𝓡 𝓘𝓝𝓢𝓣𝓐𝓖𝓡𝓐𝓜   ꧁༺꧂ 💪</h1>
+ <h1>💪 GYM BIO FOR INSTAGRAM 💪</h1>
 
 <div class="gym-intro">
   <p>
@@ -240,7 +294,7 @@ footer a{color:#d8a5ff;text-decoration:none;margin:8px}
 <a href="contact.html">Contact</a>
 <a href="privacy-policy.html">Privacy Policy</a>
 </p>
-<p> ꧁༺꧂    𝐈𝐧𝐬𝐭𝐚 𝐕𝐢𝐛𝐞𝐳 – 𝐌𝐚𝐤𝐞 𝐘𝐨𝐮𝐫 𝐏𝐫𝐨𝐟𝐢𝐥𝐞 𝐔𝐧𝐢𝐪𝐮𝐞   ꧁༺꧂</p>
+ <p>Insta Vibez – Make Your Profile Unique ✨</p>
 
 <p>© 2026 Insta Vibez. All Rights Reserved.</p>
 </footer>
@@ -691,6 +745,17 @@ container.appendChild(card);
 }
 
  ["attitude","fitness","bodybuilding","motivation","stylish","girls","moreGymBios"].forEach(showBios);
+
+ const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function () {
+  const isOpen = navLinks.classList.toggle("active");
+
+  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
 </script>
 
 </body>
