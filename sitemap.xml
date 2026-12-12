@@ -3,7 +3,7 @@
 
   <url>
     <loc>https://instavibez.in/</loc>
-    <lastmod>2026-12-08</lastmod>
+     <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
   </url>
 
@@ -193,6 +193,26 @@
   <url>
     <loc>https://instavibez.in/rajput-bio.html</loc>
     <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+    <!-- Pages Added on 12 December 2026 -->
+
+  <url>
+    <loc>https://instavibez.in/gym-bio.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/viral-girls-bio.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/bike-rider-bio.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
 
