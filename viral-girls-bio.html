@@ -132,9 +132,9 @@
       border-radius: 16px;
     }
 
-        .sad-profile-card {
+         .sad-profile-card {
   width: 100%;
-  max-width: 650px;
+  max-width: 350px;
   margin: 35px auto 25px;
   padding: 0;
   background: transparent;
@@ -456,7 +456,48 @@ footer p {
     font-size: 16px;
   }
 }
+ /* GIRLS PROFILE IMAGES - FINAL SIZE */
+.sad-profile-card,
+.love-profile-card,
+.english-profile-card {
+  width: 100%;
+  max-width: 420px;
+  margin: 30px auto 35px;
+  padding: 0;
+  text-align: center;
+}
 
+.sad-full-card-image,
+.love-full-card-image,
+.english-full-card-image {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+  border-radius: 16px;
+}
+
+/* SPACE BETWEEN IMAGE AND BIO CARDS */
+.sad-bio-list,
+.love-bio-list,
+.english-bio-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+  .sad-profile-card,
+  .love-profile-card,
+  .english-profile-card {
+    width: 100%;
+    max-width: 420px;
+    margin: 25px auto 30px;
+  }
+}
   </style>
 </head>
 
@@ -506,6 +547,24 @@ footer p {
     चाहे आपको सिंपल और क्लासी बायो पसंद हो या फिर स्वैग से भरा रॉयल अंदाज़, यहाँ हर मूड और पर्सनैलिटी के लिए यूनिक बायो मौजूद हैं। बस अपनी पसंद का <strong>Viral Girl Bio</strong> चुनें, एक क्लिक में कॉपी करें और अपनी इंस्टा प्रोफाइल को तुरंत आकर्षक बनाएं!
   </p>
 </section>
+
+
+ 
+<!-- TABLE OF CONTENTS -->
+<details class="girls-toc" open>
+  <summary>
+    <span>📑 Table of Contents</span>
+    <span class="toc-arrow">▼</span>
+  </summary>
+
+  <div class="girls-toc-links">
+    <a href="#bioList"><span class="toc-number">01</span> Stylish Girls Bio</a>
+    <a href="#sadGirlsBio"><span class="toc-number">02</span> Sad Girls Bio</a>
+    <a href="#loveGirlsBio"><span class="toc-number">03</span> Love & Romantic Girls Bio</a>
+    <a href="#englishGirlsBio"><span class="toc-number">04</span> English Girls Bio</a>
+  </div>
+</details>
+
 
 
     <div class="full-profile-image">
@@ -698,18 +757,16 @@ footer p {
 
     </section>
  
-    <!-- FULL SAD PROFILE CARD IMAGE -->
-     
-<div class="sad-profile-card">
+     <!-- FULL SAD PROFILE CARD IMAGE -->
+<div class="sad-profile-card" id="sadGirlsBio">
   <img
     src="girls-bio-profile-dp.png"
     alt="Sad Viral Girls Instagram Profile Card"
     class="sad-full-card-image">
 </div>
 
-
-    <!-- SAD GIRLS BIOS -->
-    <section class="sad-bio-list">
+<!-- SAD GIRLS BIOS -->
+<section class="sad-bio-list">
 
       <article class="bio-card">
         <div class="bio-number">Sad Girls Bio #1</div>
@@ -894,16 +951,16 @@ footer p {
     </section>
 
 
-    <!-- LOVE / ROMANTIC GIRLS PROFILE CARD -->
-    <div class="love-profile-card">
-      <img
-        src="love-girls-bio-card.png"
-        alt="Love Romantic Girls Instagram Profile Card"
-        class="love-full-card-image">
-    </div>
+     <!-- LOVE / ROMANTIC GIRLS PROFILE CARD -->
+<div class="love-profile-card" id="loveGirlsBio">
+  <img
+    src="love-girls-bio-card.png"
+    alt="Love Romantic Girls Instagram Profile Card"
+    class="love-full-card-image">
+</div>
 
-    <!-- LOVE / ROMANTIC GIRLS BIOS -->
-    <section class="bio-list love-bio-list">
+<!-- LOVE / ROMANTIC GIRLS BIOS -->
+<section class="bio-list love-bio-list">
 
       <article class="bio-card">
         <div class="bio-text">❤️ 𝕱𝖔𝖗𝖊𝖛𝖊𝖗 𝖄𝖔𝖚𝖗𝖘 ❤️
@@ -1067,16 +1124,16 @@ footer p {
 
     </section>
 
-    <!-- ENGLISH GIRLS BIO PROFILE CARD -->
-<div class="english-profile-card">
+     <!-- ENGLISH GIRLS BIO PROFILE CARD -->
+<div class="english-profile-card" id="englishGirlsBio">
   <img
     src="english-girls-bio-card.png"
     alt="English Girls Instagram Bio Profile Card"
     class="english-full-card-image">
 </div>
 
-    <!-- ENGLISH GIRLS BIOS -->
-    <section class="bio-list english-bio-list">
+<!-- ENGLISH GIRLS BIOS -->
+<section class="bio-list english-bio-list">
 
       <article class="bio-card">
         <div class="bio-text">👑 𝕽𝖔𝖞𝖆𝖑 𝕲𝖎𝖗𝖑 𝕰𝖓𝖊𝖗𝖌𝖞 👑
@@ -1243,6 +1300,124 @@ footer p {
 
     <!-- SEO INTRO -->
     <section class="intro-section">
+      <!-- TAP HERE LINKS -->
+<div class="tap-here-section">
+  <h2>TAP HERE</h2>
+  <div class="down-arrow">⬇️</div>
+
+  <div class="tap-here-links">
+    <a href="gym-bio.html">Gym Bio</a>
+    <a href="viral-girls-bio.html">Girls Bio</a>
+    <a href="bike-rider-bio.html">Bike Rider Bio</a>
+    <a href="instagram-reels-viral-tips.html">Instagram Reels Viral Tips</a>
+  </div>
+</div>
+
+<style>
+.tap-here-section {
+  text-align: center;
+  padding: 20px 15px;
+  margin: 20px auto;
+}
+
+.tap-here-section h2 {
+  color: #a855f7;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.down-arrow {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.tap-here-links {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  align-items: center;
+}
+
+.tap-here-links a {
+  color: #0073d9;
+  font-size: 19px;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+
+ 
+/* COMPACT GIRLS TABLE OF CONTENTS */
+ .girls-toc{
+  background:#fff;
+  border:1px solid #ddd;
+  border-radius:8px;
+  padding:8px 12px;
+  margin:12px auto;
+  max-width:450px;
+  color:#222;
+}
+
+.girls-toc summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  list-style: none;
+  font-size: 14px;
+  font-weight: 700;
+  color: #222222;
+}
+
+.girls-toc summary::-webkit-details-marker {
+  display: none;
+}
+
+.girls-toc .toc-arrow {
+  font-size: 11px;
+  color: #777777;
+  transition: transform 0.2s;
+}
+
+.girls-toc[open] .toc-arrow {
+  transform: rotate(180deg);
+}
+
+.girls-toc-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-top: 8px;
+  border-top: 1px solid #eeeeee;
+}
+
+.girls-toc-links a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 2px;
+  color: #333333;
+  text-decoration: none;
+  font-size: 13px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.girls-toc-links a:last-child {
+  border-bottom: none;
+}
+
+.toc-number {
+  font-size: 11px;
+  color: #888888;
+  font-weight: 700;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+</style>
       <h2>💖 Viral Girls Bio for Instagram</h2>
 
       <p>
@@ -1412,19 +1587,64 @@ footer p {
 }
 </script>
 
+<!-- READ MORE SECTION -->
+<section class="read-more-section">
+  <h2>Read More :-</h2>
 
-<!-- FOOTER -->
-<footer>
-  <p class="footer-links">
+  <div class="read-more-links">
     <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-    <a href="privacy-policy.html">Privacy Policy</a>
-  </p>
+    <a href="fonts.html">Stylish Fonts</a>
+    <a href="username.html">Username Generator</a>
+  </div>
+</section>
 
-  <p>Insta Vibez – Make Your Profile Unique ✨</p>
+<style>
+.read-more-section {
+  background: #ffffff;
+  padding: 25px 5%;
+  margin: 25px auto;
+  text-align: left;
+}
 
-  <p>© 2026 Insta Vibez. All Rights Reserved.</p>
+.read-more-section h2 {
+  color: #111111;
+  font-size: 30px;
+  margin: 10px 0 45px;
+}
+
+.read-more-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 48px;
+}
+
+.read-more-links a {
+  color: #0073d9;
+  font-size: 30px;
+  text-decoration: underline;
+  font-weight: 400;
+}
+
+.read-more-links a:hover {
+  color: #a855f7;
+}
+
+@media (max-width: 600px) {
+  .read-more-section h2 {
+    font-size: 25px;
+  }
+
+  .read-more-links a {
+    font-size: 23px;
+  }
+}
+</style>
+
+
+ <!-- FOOTER -->
+<footer>
+  <p>© 2026 InstaVibez.in   . All Rights Reserved.</p>
 </footer>
 
 
@@ -1474,5 +1694,6 @@ menuToggle.addEventListener("click", function () {
 });
   </script>
 
+   
 </body>
 </html>
