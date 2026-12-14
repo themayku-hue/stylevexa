@@ -1,4 +1,4 @@
- <?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
@@ -215,5 +215,33 @@
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
+
+
+  <!-- New Bio Pages Added on 14 December 2026 -->
+
+  <url>
+    <loc>https://instavibez.in/chhatrapati-shivaji-maharaj-bio.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/badmash-bio.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/apj-abdul-kalam-bio.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/sardar-vallabhbhai-patel-bio.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+  </url>
+
 
 </urlset>
