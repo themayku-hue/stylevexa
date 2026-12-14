@@ -41,16 +41,33 @@ body {
 }
 
 /* NAVBAR */
-.navbar {
-    width: 100%;
+
+  .navbar {
     background: #10101c;
-    color: white;
-    padding: 13px 5%;
+    padding: 3px 5%;
+    height: 75px;
+    min-height: 45px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    position: relative;
-    z-index: 1000;
+    flex-wrap: nowrap;
+    width: 100%;
+}
+
+.navbar-logo {
+    width: 125px;
+    height: auto;
+    max-width: 100%;
+    display: block;
+}
+
+
+   .navbar-logo {
+    width: 125px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    transform: translateY(4px);
 }
 
 .logo {
@@ -285,9 +302,12 @@ footer p {
 
 /* MOBILE */
 @media (max-width: 768px) {
-    .navbar {
-        padding: 12px 5%;
-    }
+      .navbar {
+    padding: 3px 4%;
+    height: 75px;
+    min-height: 45px;
+    flex-wrap: wrap;
+}
 
     .logo {
         font-size: 22px;
@@ -297,17 +317,22 @@ footer p {
         display: block;
     }
 
+     .navbar {
+        flex-wrap: wrap;
+    }
+
     .nav-links {
         display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
+        position: static;
         width: 100%;
-        background: #10101c;
+        background: #ffffff;
         flex-direction: column;
         align-items: flex-start;
         gap: 0;
-        padding: 8px 5% 15px;
+        padding: 8px 12px 15px;
+        border-radius: 10px;
+        margin-top: 10px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.12);
     }
 
     .nav-links.active {
@@ -316,8 +341,13 @@ footer p {
 
     .nav-links a {
         width: 100%;
-        padding: 11px 0;
-        border-bottom: 1px solid #29293b;
+        color: #222222;
+        padding: 11px 5px;
+        border-bottom: 1px solid #eeeeee;
+    }
+
+    .nav-links a:hover {
+        color: #9333ea;
     }
 
     .bio-layout {
@@ -359,9 +389,9 @@ footer p {
     border-radius: 12px;
 }
 
-.bio-image-card {
+ .bio-image-card {
     width: 100%;
-    margin: 18px 0;
+    margin: 1px 0 18px;
     border-radius: 12px;
     overflow: hidden;
     background: #fff;
@@ -491,6 +521,48 @@ html {
         line-height: 1.4;
     }
 }
+
+@media (max-width: 768px) {
+
+    .toc-box {
+        max-width: 100%;
+        width: 100%;
+        padding: 12px;
+    }
+
+    .toc-box summary {
+        font-size: 20px;
+        padding: 5px;
+        cursor: pointer;
+        touch-action: manipulation;
+    }
+
+    .toc-box ol {
+        padding-left: 22px;
+    }
+
+    .toc-box li {
+        padding: 4px 0;
+        line-height: 1.6;
+    }
+
+    .toc-box a {
+        display: inline-block;
+        padding: 3px 0;
+    }
+}
+
+           .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    transition: transform 0.3s ease;
+}
+
+.navbar.navbar-hidden {
+    transform: translateY(-100%);
+}
+
 </style>
 
  <style>
@@ -515,7 +587,46 @@ body {
     margin: 0;
     overscroll-behavior-y: none;
 }
+
+
+/* INSTA VIBEZ SVG LOGO */
+.instavibez-svg-logo {
+    display: inline-flex;
+    align-items: center;
+    width: 230px;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.instavibez-svg-logo svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+@media (max-width: 768px) {
+    .instavibez-svg-logo {
+        width: 175px;
+    }
+}
+  
+  
+ .navbar-logo {
+    width: 190px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+ 
 </style>
+
+<!-- Insta Vibez Logo Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap" rel="stylesheet">
 
 </head>
 
@@ -524,7 +635,13 @@ body {
 <!-- NAVBAR -->
 <nav class="navbar">
 
-    <a href="index.html" class="logo">Insta Vibez</a>
+       
+ <a href="index.html" class="instavibez-svg-logo" aria-label="Insta Vibez Home">
+    <img src="instavibez-logo.png"
+         alt="InstaVibez.in"
+         class="navbar-logo">
+</a>
+
 
     <button class="menu-toggle" onclick="toggleMenu()" aria-label="Open Menu">
         ☰
@@ -1377,17 +1494,20 @@ function copyBio(button) {
 function toggleMenu() {
     document.getElementById("navLinks").classList.toggle("active");
 }
-// AUTOMATIC TABLE OF CONTENTS
+ // FIXED AUTOMATIC TABLE OF CONTENTS
 document.addEventListener("DOMContentLoaded", function () {
+
     const tocList = document.getElementById("tocList");
+    const tocDetails = document.querySelector(".toc-box details");
 
     if (!tocList) return;
 
     const headings = document.querySelectorAll(
-        ".page-container h2, .page-container h3"
+        ".bio-main-column > h2, .bio-main-column > .content-card h2"
     );
 
     headings.forEach(function (heading, index) {
+
         if (!heading.id) {
             heading.id = "section-heading-" + (index + 1);
         }
@@ -1398,13 +1518,16 @@ document.addEventListener("DOMContentLoaded", function () {
         link.href = "#" + heading.id;
         link.textContent = heading.innerText;
 
-        if (heading.tagName === "H3") {
-            li.classList.add("toc-h3");
-        }
+        link.addEventListener("click", function () {
+            if (tocDetails) {
+                tocDetails.open = false;
+            }
+        });
 
         li.appendChild(link);
         tocList.appendChild(li);
     });
+
 });
  
 function copyBio(idOrButton, button) {
@@ -1467,6 +1590,21 @@ function copyBio(idOrButton, button) {
     }
 }
 </script>
+<script>
+let lastScroll = 0;
+const navbar = document.querySelector('.navbar');
 
+window.addEventListener('scroll', function () {
+    const currentScroll = window.pageYOffset;
+
+    if (currentScroll > lastScroll && currentScroll > 80) {
+        navbar.classList.add('navbar-hidden');
+    } else {
+        navbar.classList.remove('navbar-hidden');
+    }
+
+    lastScroll = currentScroll;
+});
+</script>
 </body>
 </html>

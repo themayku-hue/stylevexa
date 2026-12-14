@@ -673,6 +673,167 @@ h1, h2, h3, p, span, label {
   color: #000000;
   font-weight: 800;
 }
+
+
+/* BADMASH BIO MOBILE FIX */
+@media (max-width: 768px) {
+
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  .main-navbar {
+    width: 100%;
+    padding: 10px 15px;
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    background: #10101c;
+  }
+
+  .menu-toggle {
+    display: block;
+    color: white;
+  }
+
+  /* MENU PHOTO KE UPAR NAHI AAYEGA */
+  .nav-links {
+    display: none;
+    position: static;
+    width: 100%;
+    background: #f5f5f8;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 8px 14px;
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    width: 100%;
+    color: #222222 !important;
+    padding: 12px 5px;
+    border-bottom: 1px solid #dddddd;
+    font-size: 15px;
+  }
+
+  .nav-links a:hover {
+    color: #9333ea !important;
+  }
+
+  /* PHOTO KI WIDTH FIX */
+  .bio-layout {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: 0 12px;
+    margin: 15px auto;
+    overflow: hidden;
+  }
+
+  .bio-main-column,
+  .page-container {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .bio-image-card {
+    width: 100%;
+    max-width: 100%;
+    margin: 15px 0;
+  }
+
+  .bio-image-card img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .bio-card,
+  .profile-card,
+  .content-card {
+    max-width: 100%;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .profile-stats {
+    flex-wrap: wrap;
+    gap: 10px 18px;
+  }
+}
+
+
+ .nav-logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.nav-logo img {
+    width: 220px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .nav-logo img {
+        width: 170px;
+    }
+}
+
+/* NAVBAR SIZE SMALL FIX */
+
+ .main-navbar {
+    min-height: 48px !important;
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+}
+
+.nav-logo img {
+    max-height: 48px !important;
+}
+
+@media (max-width: 768px) {
+    .main-navbar {
+        min-height: 40px !important;
+        padding-top: 0px !important;
+        padding-bottom: 0px !important;
+    }
+
+    .nav-logo img {
+        max-height: 43px !important;
+    }
+}
+
+.nav-logo img {
+    width: 200px !important;
+    max-height: 85px !important;
+    height: auto !important;
+}
+
+@media (max-width: 768px) {
+    .nav-logo img {
+        width: 165px !important;
+        max-height: 48px !important;
+    }
+}
+
 </style>
 </head>
 
@@ -681,8 +842,19 @@ h1, h2, h3, p, span, label {
 <body>
 
     <nav class="main-navbar">
-  <a href="index.html" class="nav-logo">Insta Vibez</a>
+        <a href="index.html" class="nav-logo">
+    <img src="instavibez-logo1.png" alt="Insta Vibez">
+</a>
 
+     <div class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+     
+    <a href="instagram-highlight-names.html">Highlight Names</a>
+    <a href="hashtag.html">Hashtag Generator</a>
+    <a href="guide.html">Instagram Guide</a>
+  </div>
+
+</nav>
   <button class="menu-toggle" onclick="toggleMenu()" aria-label="Open Menu">
     ☰
   </button>
@@ -1446,6 +1618,23 @@ async function copyBio(button) {
 <script>
 function toggleMenu() {
   document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+<script>
+function toggleMenu() {
+    const menu = document.getElementById("navLinks");
+    const button = document.querySelector(".menu-toggle");
+
+    menu.classList.toggle("active");
+
+    if (menu.classList.contains("active")) {
+        button.setAttribute("aria-label", "Close Menu");
+        button.innerHTML = "✕";
+    } else {
+        button.setAttribute("aria-label", "Open Menu");
+        button.innerHTML = "☰";
+    }
 }
 </script>
 </body>
