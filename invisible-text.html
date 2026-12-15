@@ -7,9 +7,9 @@
 
 <title>Invisible Text Generator (Copy & Paste Blank Space) | Insta Vibez</title>
 
- <meta name="description" content="Generate and copy invisible Unicode text using Hangul Filler and Braille Blank. Free tools for Instagram bio spacing, blank highlight names, gaming profiles and live character testing.">
+<meta name="description" content="Free Invisible Text Generator to copy blank spaces for Instagram bio, blank highlight names, WhatsApp and gaming profiles. Generate, test and copy invisible Unicode characters online.">
 
-<meta name="keywords" content="invisible text generator, Invisible Text Copy Paste, Blank Space for Instagram Bio, Instagram Highlight Blank Name, Invisible Name for Free Fire, Empty Text Generator, blank space copy paste, invisible name, empty character copy">
+<meta name="keywords" content="invisible text generator, invisible text copy paste, blank space for Instagram bio, Instagram highlight blank name, invisible name for Free Fire, empty text generator, blank space copy paste, invisible name, empty character copy">
 
 <meta name="author" content="Insta Vibez">
 <meta name="robots" content="index, follow">
@@ -19,13 +19,13 @@
 
 <meta property="og:site_name" content="Insta Vibez">
 <meta property="og:title" content="Invisible Text Generator | Insta Vibez">
-<meta property="og:description" content="Copy invisible text and blank spaces for Instagram, WhatsApp and gaming profiles.">
+<meta property="og:description" content="Generate and copy invisible Unicode characters for Instagram, WhatsApp and gaming profiles.">
 <meta property="og:url" content="https://instavibez.in/invisible-text.html">
 <meta property="og:type" content="website">
 
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Invisible Text Generator | Insta Vibez">
-<meta name="twitter:description" content="Generate and copy invisible text and blank spaces online.">
+<meta name="twitter:description" content="Generate, test and copy invisible text and blank spaces online.">
 
 <style>
 * {
@@ -43,6 +43,7 @@ body {
     color: #f1f1f7;
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
+    overflow-x: hidden;
 }
 
 a {
@@ -127,7 +128,7 @@ a {
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(3,minmax(0,1fr));
     gap: 12px;
 }
 
@@ -137,6 +138,7 @@ a {
     border-radius: 12px;
     padding: 16px;
     text-align: center;
+    min-width: 0;
 }
 
 .tool-card h3 {
@@ -149,6 +151,7 @@ a {
     color: #aaaabd;
     font-size: 13px;
     margin-bottom: 12px;
+    overflow-wrap: anywhere;
 }
 
 button {
@@ -162,6 +165,7 @@ button {
     font-weight: 700;
     cursor: pointer;
     transition: .2s;
+    max-width: 100%;
 }
 
 button:hover {
@@ -197,6 +201,7 @@ input, textarea {
     font-size: 15px;
     outline: none;
     margin: 8px 0 12px;
+    max-width: 100%;
 }
 
 input:focus, textarea:focus {
@@ -217,7 +222,9 @@ textarea {
     margin: 12px 0;
     min-height: 55px;
     overflow-wrap: anywhere;
+    word-break: break-word;
     color: #d8c7ed;
+    white-space: pre-wrap;
 }
 
 .output-placeholder {
@@ -231,6 +238,7 @@ textarea {
     color: #6ee7b7;
     font-size: 13px;
     margin-top: 8px;
+    overflow-wrap: anywhere;
 }
 
 .small-note {
@@ -239,10 +247,10 @@ textarea {
     margin-top: 10px;
 }
 
-/* Gaming Cards Side by Side */
+/* Gaming Cards */
 .game-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0,1fr));
+    grid-template-columns: repeat(2,minmax(0,1fr));
     gap: 12px;
 }
 
@@ -251,6 +259,7 @@ textarea {
     border: 1px solid #454565;
     border-radius: 10px;
     padding: 16px;
+    min-width: 0;
 }
 
 .character-box h3 {
@@ -266,6 +275,31 @@ textarea {
 .character-box code {
     color: #f0abfc;
     font-size: 13px;
+}
+
+/* Live Test Details */
+.detected-box {
+    background: #24243b;
+    border: 1px solid #454565;
+    border-radius: 10px;
+    padding: 14px;
+    margin-top: 14px;
+}
+
+.detected-box h3 {
+    color: #e9b5ff;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.detected-box p {
+    color: #bfc3d1;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.detected-box strong {
+    color: #6ee7b7;
 }
 
 /* SEO */
@@ -361,6 +395,7 @@ textarea {
     color: #d8c7ed;
     font-size: 13px;
     transition: .2s;
+    overflow-wrap: anywhere;
 }
 
 .internal-links-grid a:hover {
@@ -413,6 +448,7 @@ textarea {
     font-size: 12px;
 }
 
+/* Mobile Responsive */
 @media(max-width:700px) {
     .grid {
         grid-template-columns: 1fr;
@@ -446,6 +482,18 @@ textarea {
 
     .character-box button {
         width: 100%;
+    }
+
+    .nav {
+        gap: 8px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-link {
+        font-size: 12px;
     }
 }
 </style>
@@ -642,7 +690,7 @@ Follow for updates 💜"></textarea>
     <button class="green full-btn" onclick="copyBio()">Copy Formatted Bio</button>
 
     <p id="bioStatus" class="status" aria-live="polite"></p>
-    <p class="small-note">The tool preserves your line breaks and inserts an invisible character on empty lines. Always preview the result in Instagram.</p>
+    <p class="small-note">The tool preserves your original text and inserts an invisible character on empty lines. Always preview the result in Instagram.</p>
 </section>
 
 <!-- SECTION 4 -->
@@ -677,7 +725,7 @@ Follow for updates 💜"></textarea>
     <p class="section-desc">Copy a single invisible character and try it as your Instagram Highlight name.</p>
 
     <div class="output">
-        <div class="output-placeholder">1 invisible character ready to copy</div>
+        <div class="output-placeholder">One blank-looking character is ready to copy.</div>
         <span aria-hidden="true"></span>
     </div>
 
@@ -690,7 +738,7 @@ Follow for updates 💜"></textarea>
 <!-- SECTION 6 -->
 <section class="section">
     <h2>🧪 6. Live Test Box</h2>
-    <p class="section-desc">Paste your copied invisible text here. The character counter will show how many Unicode characters are present.</p>
+    <p class="section-desc">Paste invisible text here to check its character count and identify supported Unicode characters.</p>
 
     <label for="testBox">Paste Invisible Text Here</label>
     <textarea id="testBox" placeholder="Paste your invisible text here..." oninput="updateTest()"></textarea>
@@ -712,8 +760,19 @@ Follow for updates 💜"></textarea>
         </div>
     </div>
 
+    <div class="detected-box">
+        <h3>🔍 Character Detection Results</h3>
+        <p id="hangulCount">Hangul Filler (U+3164): 0</p>
+        <p id="brailleCount">Braille Pattern Blank (U+2800): 0</p>
+        <p id="zeroWidthCount">Zero-width / Formatting Characters: 0</p>
+        <p id="spaceCount">Normal Spaces and Line Breaks: 0</p>
+        <p id="otherCount">Other Characters: 0</p>
+    </div>
+
     <button class="secondary full-btn" onclick="clearTest()">Clear Test Box</button>
-    <p id="testStatus" class="status" aria-live="polite"></p>
+    <p id="testStatus" class="status" aria-live="polite">Paste some text to test.</p>
+
+    <p class="small-note">This tool counts Unicode characters locally in your browser. It does not verify whether Instagram, WhatsApp or a game will accept them.</p>
 </section>
 
 <!-- SEO CONTENT -->
@@ -722,21 +781,25 @@ Follow for updates 💜"></textarea>
 <h2>👻 Invisible Text Generator – Copy & Paste Blank Space Online</h2>
 
 <p>
-<strong>Invisible Text Generator</strong> by <strong>Insta Vibez</strong> is a free online utility tool that helps you generate and copy special invisible Unicode characters. You can use these characters to try creating blank spaces in Instagram bios, captions, highlight names, WhatsApp messages and gaming profiles.
+<strong>Invisible Text Generator</strong> by <strong>Insta Vibez</strong> is a free online utility that helps you generate, copy and test special Unicode characters. These characters may look like empty spaces in certain fonts and applications, even though they are still part of the text.
 </p>
 
 <p>
-Unlike a normal keyboard space, special Unicode characters such as <strong>Hangul Filler (U+3164)</strong> and <strong>Braille Pattern Blank (U+2800)</strong> are separate characters. They may look empty on some devices, fonts and apps, but their appearance and acceptance can vary.
+You can experiment with invisible characters for Instagram bios, captions, highlight titles, WhatsApp messages and gaming profiles. The tool includes quick copy options, a custom generator, a bio line-break maker and a Live Test Box.
+</p>
+
+<p>
+Two characters available here are <strong>Hangul Filler (U+3164)</strong> and <strong>Braille Pattern Blank (U+2800)</strong>. They are different Unicode characters and may behave differently depending on the platform, font and device.
 </p>
 
 <h2>🚀 Where Can You Use Invisible Text?</h2>
 
 <ul>
-<li><strong>Instagram Blank Bio:</strong> Try adding blank-looking characters to your Instagram bio.</li>
-<li><strong>Blank Space for Instagram Bio:</strong> Use the line-break maker to format your bio with empty lines.</li>
+<li><strong>Instagram Blank Bio:</strong> Experiment with blank-looking characters in your profile bio.</li>
+<li><strong>Blank Space for Instagram Bio:</strong> Use the line-break maker to format empty lines in your bio.</li>
 <li><strong>Instagram Highlight Blank Name:</strong> Try a single invisible character as a highlight title.</li>
-<li><strong>WhatsApp Empty Messages:</strong> Test whether your WhatsApp version accepts invisible characters.</li>
-<li><strong>Invisible Name for Free Fire:</strong> Try supported Unicode characters in gaming name fields.</li>
+<li><strong>WhatsApp Messages:</strong> Test whether your WhatsApp version accepts the selected character.</li>
+<li><strong>Gaming Profiles:</strong> Check whether a game supports the available Unicode characters.</li>
 <li><strong>Captions and Comments:</strong> Experiment with invisible characters where the platform permits them.</li>
 </ul>
 
@@ -745,21 +808,50 @@ Unlike a normal keyboard space, special Unicode characters such as <strong>Hangu
 <ol>
 <li>Choose Small, Medium or Large Space from Quick Copy.</li>
 <li>For a custom result, enter a number between 1 and 100.</li>
-<li>Click the Copy button.</li>
-<li>Paste the copied text into the desired app or profile field.</li>
-<li>Use the Live Test Box to count the pasted characters.</li>
+<li>Click Generate Invisible Text.</li>
+<li>Click Copy Generated Text.</li>
+<li>Paste the copied text into the app or profile field you want to test.</li>
+<li>Use the Live Test Box to inspect the pasted characters.</li>
 </ol>
 
 <h2>🔤 Understanding Invisible Unicode Characters</h2>
 
 <h3>Hangul Filler (U+3164)</h3>
 <p>
-Hangul Filler is a Unicode character that may appear blank in certain fonts and applications. It is often tested for blank-looking profile spaces, but some platforms may display it differently or reject it.
+Hangul Filler is a Unicode character used in the Hangul writing system. Depending on the font and application, it may appear blank or may have a visible representation. It is often tested for blank-looking profile spaces, but some platforms may display or reject it.
 </p>
 
 <h3>Braille Pattern Blank (U+2800)</h3>
 <p>
-Braille Pattern Blank is a Unicode Braille character. It can appear like an empty space in some environments. It is not the same as a regular keyboard space, and its behavior depends on the app and font.
+Braille Pattern Blank is a Unicode character from the Braille Patterns block. It represents a blank Braille pattern. Some apps display it like an empty space, but it is not the same as a normal keyboard space.
+</p>
+
+<h3>Zero-Width Characters</h3>
+<p>
+Some Unicode formatting characters, such as Zero Width Space (U+200B), do not normally occupy visible width. Other formatting characters can affect how text is joined or displayed. Their behavior varies, and some platforms remove or reject them.
+</p>
+
+<h2>🔎 Invisible Text vs Normal Space</h2>
+
+<p>
+A normal keyboard space is a standard whitespace character that separates words. An invisible Unicode character is a separate code point that may appear blank in some environments. They are not interchangeable in every app.
+</p>
+
+<ul>
+<li><strong>Normal Space:</strong> Usually creates a visible gap between words.</li>
+<li><strong>Hangul Filler:</strong> May look blank depending on font and platform.</li>
+<li><strong>Braille Pattern Blank:</strong> A blank Braille pattern character that may appear like a space.</li>
+<li><strong>Zero Width Space:</strong> A formatting character that normally has no visible width.</li>
+</ul>
+
+<h2>🧪 How to Test Invisible Characters</h2>
+
+<p>
+After copying a character, paste it into the Live Test Box above. The tool displays the total Unicode character count, UTF-16 code units and visible character count. It also checks for Hangul Filler, Braille Pattern Blank and selected zero-width formatting characters.
+</p>
+
+<p>
+For example, a pasted Hangul Filler character should be counted under Hangul Filler. A normal keyboard space is counted separately as whitespace. This helps you understand what you copied, but it cannot guarantee that another app will accept the character.
 </p>
 
 <h2>📱 Why Use Insta Vibez Empty Text Generator?</h2>
@@ -771,12 +863,19 @@ Braille Pattern Blank is a Unicode Braille character. It can appear like an empt
 <li>Instagram Bio Line-Break Maker.</li>
 <li>Separate Hangul Filler and Braille Blank copy buttons.</li>
 <li>Blank Highlight Name Copy option.</li>
-<li>Live Test Box with character counting.</li>
+<li>Live Test Box with Unicode character detection.</li>
 <li>Mobile-friendly and easy-to-use interface.</li>
+<li>No account or sign-up required to use the generator.</li>
 </ul>
 
+<h2>⚠️ Important Compatibility Information</h2>
+
 <p>
-Please remember that no invisible character works everywhere. Instagram, WhatsApp, Free Fire, BGMI and other platforms can change their supported character rules at any time.
+Invisible characters do not work everywhere. Instagram, WhatsApp, Free Fire, BGMI and other platforms can change their supported character rules. An app may remove, normalize, display or reject a character when you paste or save it.
+</p>
+
+<p>
+Always check the final result in the app where you want to use the character. Insta Vibez provides a generator and testing utility; it cannot control the character restrictions of third-party platforms.
 </p>
 
 <h2>❓ Frequently Asked Questions (FAQ)</h2>
@@ -828,7 +927,7 @@ Please remember that no invisible character works everywhere. Instagram, WhatsAp
 
 <div class="faq-item">
 <h3>10. How do I check if invisible text was copied?</h3>
-<p>Paste the copied characters into the Live Test Box. The tool displays the number of Unicode characters detected.</p>
+<p>Paste the copied characters into the Live Test Box. The tool displays the number of Unicode characters detected and identifies selected invisible characters.</p>
 </div>
 
 <div class="faq-item">
@@ -953,26 +1052,35 @@ let formattedBio = "";
 async function copyText(text, statusId) {
     const status = document.getElementById(statusId);
 
+    if (!status) return;
+
     try {
         if (navigator.clipboard && window.isSecureContext) {
             await navigator.clipboard.writeText(text);
         } else {
             const temp = document.createElement("textarea");
+
             temp.value = text;
+            temp.setAttribute("readonly", "");
             temp.style.position = "fixed";
-            temp.style.opacity = "0";
+            temp.style.left = "-9999px";
+            temp.style.top = "0";
+
             document.body.appendChild(temp);
             temp.select();
 
             const copied = document.execCommand("copy");
             temp.remove();
 
-            if (!copied) throw new Error("Copy failed");
+            if (!copied) {
+                throw new Error("Copy failed");
+            }
         }
 
         status.textContent = "✓ Copied Successfully!";
     } catch (error) {
-        status.textContent = "Copy failed. Please try again or copy manually.";
+        status.textContent =
+            "Copy failed. Please try again or copy manually.";
     }
 }
 
@@ -984,9 +1092,12 @@ function quickCopy(count) {
 /* Custom Generator */
 function generateCustom() {
     const input = document.getElementById("customCount");
+
     let count = Number.parseInt(input.value, 10);
 
-    if (!Number.isFinite(count)) count = 1;
+    if (!Number.isFinite(count)) {
+        count = 1;
+    }
 
     count = Math.max(1, Math.min(100, count));
     input.value = count;
@@ -994,6 +1105,7 @@ function generateCustom() {
     customText = HANGUL.repeat(count);
 
     document.getElementById("customOutput").textContent = customText;
+
     document.getElementById("customOutputHint").textContent =
         count + " invisible characters generated inside this box";
 
@@ -1002,7 +1114,10 @@ function generateCustom() {
 }
 
 function copyCustom() {
-    if (!customText) generateCustom();
+    if (!customText) {
+        generateCustom();
+    }
+
     copyText(customText, "customStatus");
 }
 
@@ -1011,8 +1126,14 @@ function makeBio() {
     const input = document.getElementById("bioInput").value;
 
     if (!input.trim()) {
+        formattedBio = "";
+
+        document.getElementById("bioOutput").textContent =
+            "Your formatted bio will appear here.";
+
         document.getElementById("bioStatus").textContent =
             "Please enter your bio first.";
+
         return;
     }
 
@@ -1022,6 +1143,7 @@ function makeBio() {
         .join("\n");
 
     document.getElementById("bioOutput").textContent = formattedBio;
+
     document.getElementById("bioStatus").textContent =
         "Formatted bio generated successfully.";
 }
@@ -1039,6 +1161,7 @@ function copyBio() {
 /* Gaming Characters */
 function copyCharacter(type, statusId) {
     const character = type === "braille" ? BRAILLE : HANGUL;
+
     copyText(character, statusId);
 }
 
@@ -1047,29 +1170,73 @@ function updateTest() {
     const value = document.getElementById("testBox").value;
     const characters = Array.from(value);
 
-    const invisibleCharacters = new Set([
-        "\u3164",
-        "\u2800",
+    const zeroWidthCharacters = new Set([
         "\u200B",
         "\u200C",
         "\u200D",
         "\uFEFF"
     ]);
 
-    const visible = characters.filter(char =>
-        !invisibleCharacters.has(char) && !/\s/u.test(char)
-    );
+    let hangulCount = 0;
+    let brailleCount = 0;
+    let zeroWidthCount = 0;
+    let spaceCount = 0;
+    let otherCount = 0;
 
-    document.getElementById("charCount").textContent = characters.length;
-    document.getElementById("unitCount").textContent = value.length;
-    document.getElementById("visibleCount").textContent = visible.length;
+    characters.forEach(char => {
+        if (char === HANGUL) {
+            hangulCount++;
+        } else if (char === BRAILLE) {
+            brailleCount++;
+        } else if (zeroWidthCharacters.has(char)) {
+            zeroWidthCount++;
+        } else if (/\s/u.test(char)) {
+            spaceCount++;
+        } else {
+            otherCount++;
+        }
+    });
 
-    document.getElementById("testStatus").textContent =
-        value.length > 0
-        ? "Text detected in the test box."
-        : "Paste some text to test.";
+    const invisibleTotal =
+        hangulCount + brailleCount + zeroWidthCount;
+
+    const visibleCount = otherCount;
+
+    document.getElementById("charCount").textContent =
+        characters.length;
+
+    document.getElementById("unitCount").textContent =
+        value.length;
+
+    document.getElementById("visibleCount").textContent =
+        visibleCount;
+
+    document.getElementById("hangulCount").textContent =
+        "Hangul Filler (U+3164): " + hangulCount;
+
+    document.getElementById("brailleCount").textContent =
+        "Braille Pattern Blank (U+2800): " + brailleCount;
+
+    document.getElementById("zeroWidthCount").textContent =
+        "Zero-width / Formatting Characters: " + zeroWidthCount;
+
+    document.getElementById("spaceCount").textContent =
+        "Normal Spaces and Line Breaks: " + spaceCount;
+
+    document.getElementById("otherCount").textContent =
+        "Other Characters: " + otherCount;
+
+    if (characters.length === 0) {
+        document.getElementById("testStatus").textContent =
+            "Paste some text to test.";
+    } else {
+        document.getElementById("testStatus").textContent =
+            "✓ Text detected. " + invisibleTotal +
+            " selected invisible characters found.";
+    }
 }
 
+/* Clear Test Box */
 function clearTest() {
     document.getElementById("testBox").value = "";
     updateTest();
