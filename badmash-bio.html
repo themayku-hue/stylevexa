@@ -1615,26 +1615,18 @@ async function copyBio(button) {
   }
 }
 </script>
-<script>
-function toggleMenu() {
-  document.getElementById("navLinks").classList.toggle("active");
-}
-</script>
-
-<script>
+ <script>
 function toggleMenu() {
     const menu = document.getElementById("navLinks");
     const button = document.querySelector(".menu-toggle");
 
-    menu.classList.toggle("active");
+    if (!menu || !button) return;
 
-    if (menu.classList.contains("active")) {
-        button.setAttribute("aria-label", "Close Menu");
-        button.innerHTML = "✕";
-    } else {
-        button.setAttribute("aria-label", "Open Menu");
-        button.innerHTML = "☰";
-    }
+    const isOpen = menu.classList.toggle("active");
+
+    button.setAttribute("aria-label", isOpen ? "Close Menu" : "Open Menu");
+    button.innerHTML = isOpen ? "✕" : "☰";
+    button.setAttribute("aria-expanded", String(isOpen));
 }
 </script>
 </body>
