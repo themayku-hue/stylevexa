@@ -674,6 +674,148 @@ body {
   text-shadow: none !important;
 }
 
+/* APJ ABDUL KALAM - MOBILE FIX */
+@media (max-width: 700px) {
+
+  /* LEFT RIGHT SCROLL BAND */
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  /* NAVBAR */
+  .navbar {
+    width: 100%;
+    min-height: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    padding: 9px 15px;
+  }
+
+  .menu-toggle {
+    display: block;
+    color: #222 !important;
+    font-size: 27px;
+  }
+
+  /* MENU PHOTO KE UPAR NAHI AAYEGA */
+  .nav-links {
+    display: none;
+    position: static !important;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 14px;
+    margin-top: 10px;
+    background: #f5f5f8 !important;
+    border: 1px solid #e2e2e8;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+  }
+
+  .nav-links.active {
+    display: flex !important;
+  }
+
+  .nav-links a {
+    display: block;
+    width: 100%;
+    padding: 12px 5px;
+    color: #222 !important;
+    background: transparent !important;
+    border-bottom: 1px solid #dddddd;
+  }
+
+  .nav-links a:last-child {
+    border-bottom: none;
+  }
+
+  /* BANNER PHOTO SIZE FIX */
+  .apj-banner {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: hidden;
+    margin: 0 0 8px !important;
+  }
+
+  .apj-banner img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: contain;
+    display: block;
+  }
+
+  /* PAGE WIDTH */
+  .page-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding: 10px 13px 35px !important;
+  }
+
+  .bio-card,
+  .content-card,
+  .profile-card,
+  .toc-box {
+    max-width: 100% !important;
+    min-width: 0 !important;
+    overflow-wrap: anywhere;
+  }
+}
+/* NAVBAR LOGO IMAGE */
+.navbar .logo {
+  display: flex;
+  align-items: center;
+}
+
+ .navbar .logo img {
+  width: 250px;
+  max-height: 78px;
+  object-fit: contain;
+  display: block;
+}
+
+.navbar .logo img {
+  clip-path: inset(0 0 12% 0);
+}
+
+/* DESKTOP NAVBAR HEIGHT FIX */
+@media (min-width: 701px) {
+  .site-header .navbar {
+    height: 95px !important;
+    min-height: 95px !important;
+    padding-top: 5px !important;
+    padding-bottom: 5px !important;
+    align-items: center !important;
+  }
+}
+
+/* MOBILE STICKY NAVBAR */
+@media (max-width: 700px) {
+  .site-header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 9999 !important;
+    width: 100% !important;
+    background: #ffffff !important;
+  }
+
+  .navbar {
+    position: relative !important;
+    top: auto !important;
+  }
+}
+
 </style>
 
 </head>
@@ -683,7 +825,9 @@ body {
 <header class="site-header">
 <nav class="navbar">
 
-<a href="index.html" class="logo">Insta Vibez</a>
+ <a href="index.html" class="logo">
+  <img src="instavibez-logo.png" alt="Insta Vibez">
+</a>
 
 <button class="menu-toggle" id="menuToggle">☰</button>
 

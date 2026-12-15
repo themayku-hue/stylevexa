@@ -535,6 +535,213 @@ a {
   margin-bottom: 30px;
 }
  
+
+ /* MOBILE MENU FIX */
+@media (max-width: 600px) {
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+
+  .navbar {
+    position: relative;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fafafa !important;
+    flex-direction: column;
+    padding: 8px 16px;
+    gap: 0;
+    z-index: 1001;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    color: #333 !important;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+  }
+
+  .menu-toggle {
+    color: #333 !important;
+  }
+
+  .menu-banner {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+/* MOBILE WIDTH */
+html, body {
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .bio-card,
+  .bio-text,
+  .menu-banner,
+  .page-container {
+    min-width: 0;
+  }
+}
+
+/* NAVBAR LOGO IMAGE */
+.navbar .logo img {
+  height: 45px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .navbar .logo img {
+    height: 42px;
+    width: auto;
+  }
+}
+
+/* LOGO SIZE & BLACK LINE FIX */
+.navbar .logo {
+  border: none !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+.navbar .logo img {
+  height: 58px !important;
+  width: auto !important;
+  max-width: 220px;
+  display: block;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 600px) {
+  .navbar .logo img {
+    height: 54px !important;
+  }
+}
+
+ /* MENU OPEN PHOTO POSITION FIX */
+@media (max-width: 600px) {
+
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+
+  .navbar {
+    position: relative;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #fafafa !important;
+    z-index: 1002 !important;
+  }
+
+  .menu-banner {
+    position: relative;
+    z-index: 1;
+    display: block !important;
+  }
+}
+
+/* MENU OPEN HONE PAR PHOTO NICHE PUSH FIX */
+@media (max-width: 600px) {
+
+  .navbar {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    position: relative !important;
+  }
+
+  .nav-links {
+    display: none !important;
+    position: static !important;
+    width: 100% !important;
+    flex-basis: 100% !important;
+    order: 3 !important;
+    background: #fafafa !important;
+    flex-direction: column !important;
+    padding: 8px 16px !important;
+    margin-top: 8px !important;
+    box-shadow: none !important;
+  }
+
+  .nav-links.active {
+    display: flex !important;
+  }
+
+  .nav-links a {
+    color: #333 !important;
+    padding: 12px 0 !important;
+    border-bottom: 1px solid #eee !important;
+  }
+
+  .menu-banner {
+    position: relative !important;
+    z-index: auto !important;
+  }
+}
+
+/* LOGO KE NICHE KI KALI LINE HATAO */
+.navbar .logo,
+.navbar .logo img {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.navbar {
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+
+/* LOGO KE ANDAR KI KALI LINE REMOVE */
+.navbar .logo {
+    border: 0 !important;
+    text-decoration: none !important;
+    background-image: none !important;
+}
+
+.navbar .logo::before,
+.navbar .logo::after {
+    content: none !important;
+    display: none !important;
+}
+
+.navbar .logo img {
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+}
+
+
 </style>
 </head>
 
@@ -542,7 +749,9 @@ a {
 
 <header class="site-header">
 <nav class="navbar">
-  <a href="index.html" class="logo">Insta Vibez</a>
+   <a href="index.html" class="logo">
+  <img src="instavibez-logo.png" alt="Insta Vibez Logo">
+</a>
 
   <button class="menu-toggle" id="menuToggle" aria-label="Open Menu">☰</button>
 
