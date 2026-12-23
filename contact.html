@@ -4,168 +4,362 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="description" content="Contact Insta Vibez for questions, suggestions and feedback about our free Instagram tools.">
-  <meta name="theme-color" content="#10101c">
+  <meta name="theme-color" content="#ffffff">
+
   <title>Contact Us - Insta Vibez</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png?v=3">
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f8;
+      color: #252535;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .main-navbar {
+      height: 70px;
+      padding: 0 6%;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      border-bottom: 1px solid #e8e8ee;
+    }
+
+    .logo img {
+      width: 145px;
+      max-height: 48px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .home-link {
+      color: #29243a;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .home-link:hover {
+      color: #9333ea;
+    }
+
+    .dark-toggle {
+      margin-left: auto;
+      border: 1px solid #ddd;
+      background: #f5f5f5;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      font-size: 19px;
+      cursor: pointer;
+    }
+
     .contact-page {
-      max-width: 850px;
-      margin: 40px auto;
-      padding: 20px;
-      color: #eee;
-    }
-
-    .contact-hero {
-      text-align: center;
-      padding: 40px 20px;
-      border-radius: 20px;
-      background: linear-gradient(135deg, #251044, #10101c, #35145c);
-      border: 1px solid #7041a0;
-      margin-bottom: 25px;
-    }
-
-    .contact-hero h1 {
-      color: #fff;
-      font-size: clamp(28px, 6vw, 40px);
-      margin-bottom: 12px;
-    }
-
-    .contact-hero p {
-      color: #e2caff;
-      line-height: 1.8;
+      max-width: 900px;
+      margin: 35px auto;
+      padding: 0 18px;
     }
 
     .contact-card {
-      background: #191629;
-      border: 1px solid #493767;
-      border-radius: 16px;
-      padding: 28px 20px;
-      text-align: center;
-    }
-
-    .contact-card h2 {
-      color: #d7a8ff;
-      margin-bottom: 15px;
-    }
-
-    .contact-card p {
-      color: #ddd8e8;
+      background: #fff;
+      padding: 35px;
+      border-radius: 15px;
+      box-shadow: 0 3px 18px rgba(0,0,0,0.06);
       line-height: 1.8;
+    }
+
+    h1 {
+      color: #7c3aed;
+      font-size: 30px;
+      margin: 0 0 12px;
+    }
+
+    h2 {
+      color: #9333ea;
+      font-size: 21px;
+      margin: 28px 0 10px;
+    }
+
+    p {
+      margin: 10px 0;
+      color: #444454;
     }
 
     .contact-email {
       display: inline-block;
-      margin: 18px 0;
-      padding: 13px 20px;
-      background: #281b40;
-      border: 1px solid #7041a0;
-      border-radius: 10px;
-      color: #e3c2ff;
+      margin: 15px 0;
+      padding: 12px 18px;
+      background: #f3e8ff;
+      border: 1px solid #d8b4fe;
+      border-radius: 8px;
+      color: #6b21a8;
       font-weight: bold;
       overflow-wrap: anywhere;
+      text-decoration: none;
     }
 
     .contact-button {
       display: inline-block;
-      padding: 13px 25px;
-      background: #9b55dc;
+      margin-top: 10px;
+      padding: 12px 22px;
+      background: #9333ea;
       color: #fff;
       text-decoration: none;
-      border-radius: 10px;
+      border-radius: 8px;
       font-weight: bold;
-      margin-top: 10px;
     }
 
     .contact-button:hover {
-      background: #7d36bd;
+      background: #7e22ce;
+    }
+
+    .site-footer {
+      text-align: center;
+      padding: 22px 15px;
+      margin-top: 35px;
+      background: #fff;
+      border-top: 1px solid #e8e8ee;
+    }
+
+    .footer-links {
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 9px;
+      font-size: 14px;
+    }
+
+    .footer-links a {
+      color: #6b21a8;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .site-footer p {
+      font-size: 13px;
+      margin: 0;
+      color: #666;
+    }
+
+    /* Dark Mode */
+
+    body.dark-mode {
+      background: #10101c;
+      color: #eee;
+    }
+
+    body.dark-mode .contact-card {
+      background: #1b1b2b;
+      box-shadow: none;
+    }
+
+    body.dark-mode h1,
+    body.dark-mode h2 {
+      color: #c084fc;
+    }
+
+    body.dark-mode p {
+      color: #d2d2df;
+    }
+
+    body.dark-mode .contact-email {
+      background: #29203b;
+      border-color: #7041a0;
+      color: #dfbaff;
+    }
+
+    body.dark-mode .site-footer {
+      background: #1b1b2b;
+      border-color: #333044;
+    }
+
+    body.dark-mode .footer-links a {
+      color: #c084fc;
+    }
+
+    body.dark-mode .site-footer p {
+      color: #bbb;
     }
 
     @media (max-width: 600px) {
+      .main-navbar {
+        height: 62px;
+        padding: 0 15px;
+        gap: 17px;
+      }
+
+      .logo img {
+        width: 125px;
+      }
+
       .contact-page {
-        padding: 14px;
-        margin: 20px auto;
+        margin: 22px auto;
+        padding: 0 13px;
       }
 
       .contact-card {
-        padding: 23px 15px;
+        padding: 24px 18px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      h2 {
+        font-size: 19px;
       }
 
       .contact-email {
         font-size: 14px;
       }
     }
+     html,
+body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+}
+html {
+    overscroll-behavior-y: none;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+ 
+  .home-link {
+  margin-left: auto;
+  margin-right: -800px;
+}
+
+.home-link {
+  margin-left: auto;
+  margin-right: -150px;
+}
   </style>
 </head>
 
 <body>
 
-  <header class="header">
-    <div class="container nav">
-      <a href="index.html" class="logo">Insta Vibez</a>
+    <nav class="main-navbar">
+  <a class="logo" href="index.html">
+    <img src="instavibez-logo-navbar.png" alt="Insta Vibez">
+  </a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-        ☰
-      </button>
+  <a href="index.html" class="home-link">Home</a>
 
-      <nav class="navbar" id="navbar">
-        <a href="index.html">Home</a>
-        <a href="bio.html">Bio</a>
-        <a href="username.html">Username</a>
-        <a href="fonts.html">Fonts</a>
-        <a href="guide.html">Guide</a>
-      </nav>
-    </div>
-  </header>
+  <button class="dark-toggle" id="darkToggle" type="button"
+    aria-label="Toggle Dark Mode">🌙</button>
+</nav>
 
   <main class="contact-page">
+    <article class="contact-card">
 
-    <section class="contact-hero">
       <h1>Contact Us</h1>
-      <p>
-        We would love to hear from you!
-        Share your questions, suggestions or feedback with Insta Vibez.
-      </p>
-    </section>
-
-    <section class="contact-card">
-      <h2>📩 Get in Touch</h2>
 
       <p>
-        If you have any questions, suggestions, feedback or problems
-        while using our tools, you can contact us through email.
+        We would love to hear from you! If you have any questions,
+        suggestions or feedback about Insta Vibez, please feel free
+        to contact us.
       </p>
 
-      <div class="contact-email">
+      <h2>Get in Touch</h2>
+
+      <p>
+        If you experience any problems while using our tools or
+        have ideas to improve our website, you can reach us through
+        the email address below.
+      </p>
+
+      <p>
+        <strong>Email:</strong>
+      </p>
+
+      <a class="contact-email"
+         href="mailto:instavibez.contact@gmail.com">
         instavibez.contact@gmail.com
-      </div>
-
-      <br>
-
-      <a
-        class="contact-button"
-        href="mailto:instavibez.contact@gmail.com?subject=Insta%20Vibez%20Enquiry"
-      >
-        Send Us an Email
       </a>
-    </section>
 
+      <p>
+        <a class="contact-button"
+           href="mailto:instavibez.contact@gmail.com?subject=Insta%20Vibez%20Enquiry">
+          Send Us an Email
+        </a>
+      </p>
+
+      <h2>Feedback and Suggestions</h2>
+
+      <p>
+        Your feedback helps us improve Insta Vibez and make our
+        website more useful and easy to use. We appreciate your
+        suggestions and welcome genuine questions about our services.
+      </p>
+
+      <h2>Response Time</h2>
+
+      <p>
+        We will try our best to review and respond to messages
+        as soon as possible. Response times may vary depending
+        on the number of enquiries received.
+      </p>
+
+    </article>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <p>© 2026 Insta Vibez. All Rights Reserved.</p>
-      <p>
-        <a href="index.html">Home</a> |
-        <a href="about.html">About Us</a> |
-        <a href="privacy.html">Privacy Policy</a> |
-        <a href="guide.html">Guide</a>
-      </p>
+  <footer class="site-footer">
+
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <span>•</span>
+      <a href="about.html">About Us</a>
+      <span>•</span>
+      <a href="disclaimer.html">Disclaimer</a>
+      <span>•</span>
+      <a href="terms.html">Terms & Conditions</a>
     </div>
+
+    <p>© 2027 Insta Vibez. All Rights Reserved.</p>
+
   </footer>
 
-  <script src="common.js"></script>
+  <script>
+    const darkToggle = document.getElementById("darkToggle");
+
+    if (localStorage.getItem("darkMode") === "enabled") {
+      document.body.classList.add("dark-mode");
+      darkToggle.textContent = "☀️";
+    }
+
+    darkToggle.addEventListener("click", function () {
+      document.body.classList.toggle("dark-mode");
+
+      if (document.body.classList.contains("dark-mode")) {
+        localStorage.setItem("darkMode", "enabled");
+        darkToggle.textContent = "☀️";
+      } else {
+        localStorage.setItem("darkMode", "disabled");
+        darkToggle.textContent = "🌙";
+      }
+    });
+  </script>
 
 </body>
 </html>

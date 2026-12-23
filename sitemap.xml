@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
+ 
   <url>
     <loc>https://instavibez.in/</loc>
-     <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>1.0</priority>
   </url>
 
@@ -37,6 +37,7 @@
 
   <url>
     <loc>https://instavibez.in/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
   </url>
 
@@ -58,11 +59,13 @@
 
   <url>
     <loc>https://instavibez.in/about.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://instavibez.in/contact.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
   </url>
 
@@ -142,6 +145,7 @@
 
   <url>
     <loc>https://instavibez.in/instagram-highlight-names.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
   </url>
 
@@ -160,7 +164,7 @@
 
   <url>
     <loc>https://instavibez.in/instagram-notes-generator.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
   </url>
 
@@ -176,7 +180,7 @@
     <priority>0.8</priority>
   </url>
 
-    <!-- Pages Added on 10 December 2026 -->
+  <!-- Pages Added on 10 December 2026 -->
 
   <url>
     <loc>https://instavibez.in/prajapati-bio.html</loc>
@@ -196,7 +200,7 @@
     <priority>0.8</priority>
   </url>
 
-    <!-- Pages Added on 12 December 2026 -->
+  <!-- Pages Added on 12 December 2026 -->
 
   <url>
     <loc>https://instavibez.in/gym-bio.html</loc>
@@ -216,12 +220,11 @@
     <priority>0.8</priority>
   </url>
 
-
   <!-- New Bio Pages Added on 14 December 2026 -->
 
   <url>
     <loc>https://instavibez.in/chhatrapati-shivaji-maharaj-bio.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
   </url>
 
@@ -245,10 +248,9 @@
 
   <url>
     <loc>https://instavibez.in/instagram-bio.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
   </url>
-
 
   <!-- New Bio Pages Added on 17 December 2026 -->
 
@@ -301,6 +303,20 @@
   <url>
     <loc>https://instavibez.in/upsc-bio.html</loc>
     <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Pages Added on 23 December 2026 -->
+
+  <url>
+    <loc>https://instavibez.in/disclaimer.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
   </url>
 

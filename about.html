@@ -1,207 +1,308 @@
- 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Learn about Insta Vibez and explore free Instagram bio, username, fonts, captions, hashtags and profile customization tools.">
-  <meta name="theme-color" content="#10101c">
-  <title>About Us - Insta Vibez</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    .about-page {
-      max-width: 1000px;
-      margin: 35px auto;
-      padding: 20px;
-      color: #eee;
+<title>About Us - Insta Vibez</title>
+<meta name="description" content="Learn about Insta Vibez, our purpose, creative Instagram bio collections, username ideas, stylish fonts and free online tools.">
+
+<link rel="icon" type="image/png" href="favicon.png?v=3">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5fa;
+    color: #222;
+    line-height: 1.7;
+}
+
+/* Navbar */
+.main-navbar {
+    background: #fff;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo img {
+    width: 145px;
+    height: auto;
+    display: block;
+}
+
+.home-link {
+    margin-left: auto;
+    color: #222;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 6px 12px;
+}
+
+.home-link:hover {
+    color: #9333ea;
+    text-decoration: underline;
+}
+
+.dark-toggle {
+    margin-left: 12px;
+    border: none;
+    background: transparent;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* About Content */
+.about-container {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.06);
+}
+
+h1 {
+    color: #9333ea;
+    text-align: center;
+    margin-top: 0;
+}
+
+h2 {
+    color: #7c3aed;
+    font-size: 21px;
+    margin-top: 28px;
+}
+
+p, li {
+    font-size: 16px;
+    color: #444;
+}
+
+.about-container a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.about-container a:hover {
+    color: #9333ea;
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px 15px;
+    color: #777;
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #9333ea;
+    text-decoration: underline;
+}
+
+.footer-links span {
+    color: #999;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background: #10101c;
+    color: #eee;
+}
+
+body.dark-mode .about-container {
+    background: #1b1b2b;
+    box-shadow: none;
+}
+
+body.dark-mode h1,
+body.dark-mode h2 {
+    color: #c084fc;
+}
+
+body.dark-mode p,
+body.dark-mode li {
+    color: #ddd;
+}
+
+body.dark-mode .main-navbar {
+    background: #fff;
+}
+
+body.dark-mode .home-link {
+    color: #222;
+}
+
+body.dark-mode footer {
+    color: #aaa;
+}
+
+body.dark-mode .footer-links a {
+    color: #60a5fa;
+}
+
+body.dark-mode .footer-links a:hover {
+    color: #c084fc;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .about-container {
+        margin: 20px 12px;
+        padding: 20px 16px;
     }
 
-    .about-hero {
-      text-align: center;
-      padding: 45px 20px;
-      border-radius: 20px;
-      background: linear-gradient(135deg, #251044, #10101c, #35145c);
-      border: 1px solid #7041a0;
-      margin-bottom: 25px;
+    .logo img {
+        width: 130px;
     }
 
-    .about-hero h1 {
-      color: #fff;
-      font-size: clamp(28px, 6vw, 42px);
-      margin-bottom: 12px;
+    h2 {
+        font-size: 19px;
     }
 
-    .about-hero p {
-      color: #e2caff;
-      max-width: 650px;
-      margin: auto;
-      line-height: 1.8;
+    .footer-links {
+        gap: 6px;
     }
+}
+ html,
+body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+}
+html {
+    overscroll-behavior-y: none;
+}
 
-    .about-card {
-      background: #191629;
-      border: 1px solid #39304e;
-      border-radius: 15px;
-      padding: 24px;
-      margin-bottom: 18px;
-      box-shadow: 0 5px 20px rgba(0,0,0,.18);
-    }
+html {
+    overflow-x: hidden;
+}
 
-    .about-card h2 {
-      color: #d7a8ff;
-      font-size: 21px;
-      margin-bottom: 12px;
-    }
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
 
-    .about-card p {
-      color: #ddd8e8;
-      font-size: 15px;
-      line-height: 1.9;
-      margin: 0;
-    }
-
-    .about-tools {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-top: 18px;
-    }
-
-    .about-tool {
-      background: #211a35;
-      border: 1px solid #493767;
-      border-radius: 12px;
-      padding: 15px;
-      color: #f2eaff;
-      text-align: center;
-      font-size: 14px;
-    }
-
-    .about-thanks {
-      text-align: center;
-      color: #e2caff;
-      padding: 25px 10px;
-      line-height: 1.8;
-    }
-
-    @media (max-width: 600px) {
-      .about-page {
-        padding: 14px;
-        margin: 20px auto;
-      }
-
-      .about-card {
-        padding: 19px;
-      }
-
-      .about-tools {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
+</style>
 </head>
 
 <body>
 
-  <header class="header">
-    <div class="container nav">
-      <a href="index.html" class="logo">Insta Vibez</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
-      <nav class="navbar" id="navbar">
-        <a href="index.html">Home</a>
-        <a href="bio.html">Bio</a>
-        <a href="username.html">Username</a>
-        <a href="fonts.html">Fonts</a>
-        <a href="guide.html">Guide</a>
-      </nav>
-    </div>
-  </header>
+<nav class="main-navbar">
 
-  <main class="about-page">
+    <a class="logo" href="index.html" aria-label="Insta Vibez Homepage">
+        <img src="instavibez-logo-navbar.png" alt="Insta Vibez">
+    </a>
 
-    <section class="about-hero">
-      <h1>About Insta Vibez</h1>
-      <p>
-        Your creative space for stylish Instagram profiles,
-        unique ideas and free online tools.
-      </p>
-    </section>
+    <a href="index.html" class="home-link">Home</a>
 
-    <section class="about-card">
-      <h2>✨ Welcome to Insta Vibez</h2>
-      <p>
-        Welcome to Insta Vibez, a free online platform designed to help
-        users create stylish Instagram profiles with creative ideas
-        and easy-to-use tools.
-      </p>
-    </section>
+    <button class="dark-toggle" id="darkToggle" type="button" aria-label="Toggle Dark Mode">🌙</button>
 
-    <section class="about-card">
-      <h2>🚀 What We Offer</h2>
-      <p>
-        Insta Vibez provides useful tools and ideas for creating
-        Instagram bios, unique usernames, stylish fonts, captions,
-        hashtags, emoji combinations and profile designs.
-      </p>
+</nav>
 
-      <div class="about-tools">
-        <div class="about-tool">✍️ Bio Generator</div>
-        <div class="about-tool">👤 Username Generator</div>
-        <div class="about-tool">🔤 Stylish Fonts</div>
-        <div class="about-tool">💬 Caption Ideas</div>
-        <div class="about-tool">#️⃣ Hashtag Generator</div>
-        <div class="about-tool">🎨 Profile Studio</div>
-        <div class="about-tool">😀 Emoji Fusion</div>
-        <div class="about-tool">✨ Symbols Collection</div>
-      </div>
-    </section>
+<main class="about-container">
 
-    <section class="about-card">
-      <h2>🎯 Our Mission</h2>
-      <p>
-        Our mission is to make profile customization simple, creative
-        and accessible to everyone. We aim to provide an easy experience
-        where visitors can explore ideas, generate content and copy
-        their favourite results.
-      </p>
-    </section>
+<h1>About Us</h1>
 
-    <section class="about-card">
-      <h2>💜 Our Commitment</h2>
-      <p>
-        We aim to improve our website regularly, provide useful content
-        and make our tools easy to use on mobile phones and desktop devices.
-      </p>
-    </section>
+<p>Welcome to Insta Vibez, a free online platform created to help people discover creative ideas and customize their social media profiles. We provide useful content and simple tools for users who want to make their profiles more personal and expressive.</p>
 
-    <section class="about-card">
-      <h2>📩 Contact Us</h2>
-      <p>
-        If you have suggestions, questions or feedback about Insta Vibez,
-        please visit our website again for future contact updates.
-      </p>
-    </section>
+<h2>1. Who We Are</h2>
+<p>Insta Vibez is an independent online website focused on Instagram-related creative content. Our aim is to make it easier for visitors to find stylish text, profile ideas and useful customization resources in one place.</p>
 
-    <div class="about-thanks">
-      <h2>Thank You for Visiting Insta Vibez!</h2>
-      <p>Keep creating. Keep expressing. Keep vibing.</p>
+<h2>2. What We Offer</h2>
+<p>Our website provides a collection of creative resources and online tools, including:</p>
+<ul>
+    <li>Instagram bios and bio collections.</li>
+    <li>Stylish and unique username ideas.</li>
+    <li>Stylish Unicode fonts and text generators.</li>
+    <li>Instagram captions, notes and creative messages.</li>
+    <li>Hashtag ideas, symbols and emoji collections.</li>
+    <li>Other profile customization ideas and tools.</li>
+</ul>
+
+<h2>3. Our Purpose</h2>
+<p>Our purpose is to make creative profile customization simple and accessible. We organize ideas and resources into useful categories so visitors can explore different styles, find content they like and use it for their personal profiles.</p>
+
+<h2>4. Our Approach to Content</h2>
+<p>We aim to publish useful, easy-to-understand and relevant content. We regularly review our website and work to improve existing pages, add new ideas and make our tools easier to use.</p>
+
+<h2>5. Free Access</h2>
+<p>Insta Vibez provides its available content and tools free of charge. Visitors can browse the website and use its creative resources without creating an account, unless a particular feature states otherwise.</p>
+
+<h2>6. Independent Website</h2>
+<p>Insta Vibez is an independent website. It is not affiliated with, endorsed by or officially connected to Instagram, Meta or any other social media platform. All third-party names and trademarks belong to their respective owners.</p>
+
+<h2>7. Contact Us</h2>
+<p>We value feedback from our visitors. If you have any questions, suggestions or concerns about our website, you can reach us through our <a href="contact.html">Contact Us</a> page.</p>
+
+<h2>8. Our Commitment</h2>
+<p>We aim to keep improving Insta Vibez by maintaining useful content, making navigation simple and providing a convenient browsing experience across mobile phones, tablets and desktop devices.</p>
+
+<p><strong>Last Updated:</strong> December 23, 2026</p>
+
+</main>
+
+<footer>
+
+    <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <span>•</span>
+        <a href="disclaimer.html">Disclaimer</a>
+        <span>•</span>
+        <a href="contact.html">Contact Us</a>
+        <span>•</span>
+        <a href="terms.html">Terms & Conditions</a>
     </div>
 
-  </main>
+    <div>© 2027 Insta Vibez. All Rights Reserved.</div>
 
-  <footer class="footer">
-    <div class="container">
-      <p>© 2026 Insta Vibez. All Rights Reserved.</p>
-      <p>
-        <a href="index.html">Home</a> |
-        <a href="privacy.html">Privacy Policy</a> |
-        <a href="guide.html">Guide</a>
-      </p>
-    </div>
-  </footer>
+</footer>
 
-  <script src="common.js"></script>
+<script>
+const darkToggle = document.getElementById("darkToggle");
+
+if (localStorage.getItem("darkMode") === "enabled") {
+    document.body.classList.add("dark-mode");
+    darkToggle.textContent = "☀️";
+}
+
+darkToggle.addEventListener("click", function () {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        localStorage.setItem("darkMode", "enabled");
+        darkToggle.textContent = "☀️";
+    } else {
+        localStorage.setItem("darkMode", "disabled");
+        darkToggle.textContent = "🌙";
+    }
+});
+</script>
 
 </body>
 </html>
