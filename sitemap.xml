@@ -149,10 +149,7 @@
     <priority>0.8</priority>
   </url>
 
-  <url>
-    <loc>https://instavibez.in/instagram-reels-viral-tips.html</loc>
-    <priority>0.8</priority>
-  </url>
+ 
 
   <!-- Pages Added on 8 December 2026 -->
 
@@ -317,6 +314,56 @@
   <url>
     <loc>https://instavibez.in/terms.html</loc>
     <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+    <!-- Blog & Instagram Guides Added on 26 December 2026 -->
+
+  <url>
+    <loc>https://instavibez.in/blog.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/instagram-captions-guide-2027.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/instagram-hashtags-guide-2027.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/instagram-stylish-fonts-guide-2027.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/instagram-bio-guide-2027.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/instagram-username-guide-2027.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/instagram-reels-viral-tips-2027.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://instavibez.in/instagram-account-security-guide-2027.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.8</priority>
   </url>
 
