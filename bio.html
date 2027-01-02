@@ -1,4 +1,4 @@
- 
+  
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -31,17 +31,27 @@
     }
 
     .bio-box select,
-    .bio-box textarea {
-      width: 100%;
-      padding: 14px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: #10101c;
-      color: white;
-      font-size: 15px;
-      outline: none;
-    }
+.bio-box textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #10101c;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
 
+.bio-box {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
     .bio-box textarea {
       resize: vertical;
       min-height: 150px;
@@ -144,48 +154,1187 @@
     line-height: 1.7;
   }
 }
-  </style>
+/* =========================================
+   INSTAVIBEZ - COMMON NAVBAR
+   White Navbar | Light & Dark Mode
+========================================= */
+
+.header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 10000;
+  background: #ffffff !important;
+  border-bottom: 1px solid #e5e5ed !important;
+  overflow: visible;
+}
+
+.header .nav {
+  width: 96% !important;
+  max-width: 1150px !important;
+  min-height: 65px !important;
+  margin: 0 auto !important;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+/* LOGO */
+
+.instavibez-svg-logo {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 180px;
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+.instavibez-svg-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 48px;
+  object-fit: contain;
+}
+
+/* NAVIGATION LINKS */
+
+.header .navbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 0 1 auto;
+  min-width: 0;
+  margin-left: auto;
+  margin-right: 8px;
+  gap: 4px;
+  overflow: visible;
+  scrollbar-width: none;
+}
+
+.header .navbar::-webkit-scrollbar {
+  display: none;
+}
+
+.header .navbar a {
+  flex: 0 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding: 8px 5px;
+  color: #222233 !important;
+  font-size: 17px !important;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.header .navbar a:hover,
+.header .navbar a.active-link {
+  color: #2563eb !important;
+}
+
+/* THEME TOGGLE */
+
+.header .theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  margin-left: 0;
+  border: 1px solid #ddddE8;
+  border-radius: 50%;
+  background: #f5f5fa;
+  color: #222233;
+  font-size: 21px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.header .theme-toggle:hover {
+  background: #eee5ff;
+  border-color: #a855f7;
+  transform: rotate(12deg);
+}
+
+/* MENU BUTTON */
+
+.header .menu-toggle {
+  display: none;
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  color: #222233 !important;
+  font-size: 28px;
+  cursor: pointer;
+  position: relative;
+  z-index: 10002;
+}
+
+/* DARK MODE: NAVBAR STILL WHITE */
+
+html[data-theme="dark"] .header,
+html[data-theme="dark"] .header .nav {
+  background: #ffffff !important;
+}
+
+html[data-theme="dark"] .header {
+  border-bottom-color: #e5e5ed !important;
+}
+
+html[data-theme="dark"] .header .navbar a,
+html[data-theme="dark"] .header .menu-toggle {
+  color: #222233 !important;
+}
+
+html[data-theme="dark"] .header .navbar a:hover,
+html[data-theme="dark"] .header .navbar a.active-link {
+  color: #2563eb !important;
+}
+
+html[data-theme="dark"] .header .theme-toggle {
+  background: #f0eafa;
+  color: #222233;
+  border-color: #d8c9ed;
+}
+
+/* MOBILE NAVBAR */
+
+@media (max-width: 768px) {
+
+  .header .nav {
+    width: 90% !important;
+    min-height: 68px !important;
+    gap: 10px !important;
+  }
+
+  .instavibez-svg-logo {
+    order: 1;
+    max-width: 180px;
+    margin: 0 auto 0 0 !important;
+  }
+
+  .header .theme-toggle {
+    order: 2;
+    margin: 0 5px 0 auto !important;
+  }
+
+  .header .menu-toggle {
+    display: block !important;
+    order: 3;
+    margin: 0;
+  }
+
+  .header .navbar {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-height: 75vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    box-sizing: border-box;
+    padding: 15px;
+    margin: 0;
+    background: #ffffff !important;
+    border: 1px solid #e5e5ed;
+    border-radius: 0 0 14px 14px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    z-index: 10001;
+  }
+
+  .header .navbar.active {
+    display: flex !important;
+  }
+
+  .header .navbar a {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    text-align: left;
+    white-space: normal;
+    border-radius: 8px;
+    background: #f7f5fb !important;
+    color: #222233 !important;
+    font-size: 15px !important;
+  }
+
+  .header .navbar a:hover {
+    color: #2563eb !important;
+  }
+
+  html[data-theme="dark"] .header .navbar {
+    background: #ffffff !important;
+    border-color: #e5e5ed !important;
+  }
+
+  html[data-theme="dark"] .header .navbar a {
+    background: #f7f5fb !important;
+    color: #222233 !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .instavibez-svg-logo {
+    max-width: 170px;
+  }
+}
+
+
+/* =========================================
+   INSTAVIBEZ - COMMON PREMIUM FOOTER
+   Black Footer | Light & Dark Mode
+========================================= */
+
+#siteFooter {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 28px 20px 16px !important;
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#siteFooter .container {
+  width: 100%;
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) 180px 220px;
+  gap: 12px 45px;
+  align-items: start;
+}
+
+/* BRAND COLUMN */
+
+#siteFooter .footer-brand {
+  grid-column: 1;
+  grid-row: 1;
+  margin: 0;
+}
+
+#siteFooter .footer-logo {
+  display: inline-flex !important;
+  align-items: center;
+  margin: 0 0 8px !important;
+  text-decoration: none !important;
+}
+
+#siteFooter .footer-logo img {
+  display: block;
+  width: 270px !important;
+  max-width: 100%;
+  height: auto !important;
+  background: transparent !important;
+  object-fit: contain;
+}
+
+#siteFooter .footer-tagline {
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 5px 0 10px !important;
+}
+
+#siteFooter .footer-description {
+  display: block;
+  max-width: 420px;
+  color: #cbd5e1 !important;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* SUPPORT EMAIL */
+
+#siteFooter .footer-email {
+  display: inline-block !important;
+  color: #cbd5e1 !important;
+  font-size: 13px;
+  margin: 12px 0 0 !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease;
+}
+
+#siteFooter .footer-email:hover {
+  color: #ec4899 !important;
+}
+
+/* LEGAL & COLLECTIONS COLUMNS */
+
+#siteFooter .footer-links,
+#siteFooter .footer-collections {
+  display: flex !important;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+  margin: 0 !important;
+  min-width: 0;
+}
+
+#siteFooter .footer-links {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+#siteFooter .footer-collections {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+#siteFooter .footer-links h3,
+#siteFooter .footer-collections h3 {
+  color: #ffffff !important;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0 0 3px !important;
+}
+
+#siteFooter .footer-links a,
+#siteFooter .footer-collections a {
+  display: block !important;
+  width: fit-content;
+  color: #e2e8f0 !important;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0 !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease;
+}
+
+#siteFooter .footer-links a:hover,
+#siteFooter .footer-collections a:hover {
+  color: #ec4899 !important;
+}
+
+/* SINGLE DIVIDER */
+
+#siteFooter .footer-divider {
+  grid-column: 1 / -1;
+  display: block !important;
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.12) !important;
+  border: none !important;
+  margin: 0 !important;
+}
+
+/* COPYRIGHT */
+
+#siteFooter .footer-bottom {
+  grid-column: 1 / -1;
+  display: block !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 12px 0 0 !important;
+  margin: 0 !important;
+  text-align: center;
+}
+
+#siteFooter .copyright {
+  display: block;
+  color: #ffffff !important;
+  font-size: 15px !important;
+  line-height: 1.6 !important;
+  text-align: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+#siteFooter .footer-made {
+  grid-column: 1 / -1;
+  color: #cbd5e1 !important;
+  font-size: 12px;
+  text-align: center;
+  margin: 0 !important;
+}
+
+/* REMOVE EXTRA FOOTER LINES */
+
+#siteFooter hr,
+#siteFooter .footer-bottom::before,
+#siteFooter .footer-bottom::after,
+#siteFooter .copyright::before,
+#siteFooter .copyright::after {
+  display: none !important;
+  content: none !important;
+}
+
+#siteFooter::before,
+#siteFooter::after,
+#siteFooter .container::before,
+#siteFooter .container::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* FOOTER SAME IN LIGHT & DARK MODE */
+
+html[data-theme="dark"] #siteFooter {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* MOBILE FOOTER */
+
+@media (max-width: 650px) {
+
+  #siteFooter {
+    padding: 28px 18px 20px !important;
+  }
+
+  #siteFooter .container {
+    grid-template-columns: 1fr 1fr !important;
+    column-gap: 16px !important;
+    row-gap: 18px !important;
+  }
+
+  #siteFooter .footer-brand {
+    display: contents !important;
+  }
+
+  #siteFooter .footer-logo {
+    grid-column: 1 / -1 !important;
+    justify-self: center !important;
+    margin: 0 auto 5px !important;
+  }
+
+  #siteFooter .footer-logo img {
+    width: 230px !important;
+    margin: 0 auto !important;
+  }
+
+  #siteFooter .footer-tagline,
+  #siteFooter .footer-description {
+    grid-column: 1 / -1 !important;
+    text-align: center !important;
+  }
+
+  #siteFooter .footer-links {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+    margin: 0 !important;
+  }
+
+  #siteFooter .footer-collections {
+    grid-column: 2 !important;
+    grid-row: auto !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+    margin: 0 !important;
+  }
+
+  #siteFooter .footer-email {
+    grid-column: 1 / -1 !important;
+    justify-self: center !important;
+    text-align: center !important;
+    margin: 0 !important;
+  }
+
+  #siteFooter .footer-divider,
+  #siteFooter .footer-bottom,
+  #siteFooter .footer-made {
+    grid-column: 1 / -1 !important;
+  }
+
+  #siteFooter .footer-bottom {
+    text-align: center !important;
+  }
+}
+
+  
+
+/* =========================================
+   BIO GENERATOR PAGE — UPSC PAGE LAYOUT
+   Desktop: 70% content + 30% sidebar
+   Mobile: full-width stacked layout
+========================================= */
+
+.bio-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(250px, 3fr);
+  gap: 25px;
+  width: 100%;
+  max-width: 1500px;
+  margin: 20px auto;
+  padding: 0 20px;
+  align-items: start;
+  box-sizing: border-box;
+}
+
+.bio-main-column {
+  min-width: 0;
+}
+
+.bio-main-column > main {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.bio-main-column .bio-section {
+  width: 100%;
+  max-width: 100%;
+  margin: 20px 0 30px;
+  box-sizing: border-box;
+}
+
+.bio-main-column .bio-seo-content {
+  width: 100%;
+  max-width: 100%;
+  margin: 25px 0 35px;
+  box-sizing: border-box;
+}
+
+.trending-sidebar {
+  min-width: 0;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 15px;
+  background: #fff;
+  color: #222;
+  box-sizing: border-box;
+}
+
+.trending-sidebar h2 {
+  font-size: 21px;
+  margin: 0 0 14px;
+  color: #222;
+}
+
+.trending-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #e4d5ff;
+  border-left: 4px solid #a855f7;
+  border-radius: 11px;
+  text-decoration: none;
+  color: #176fc1;
+  font-weight: 700;
+}
+
+.trending-item img {
+  width: 78px;
+  min-width: 78px;
+  height: 78px;
+  object-fit: contain;
+  border: 1px solid #eadcff;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.trending-item small {
+  color: #666;
+  font-weight: 500;
+}
+
+.other-bio-box {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.other-bio-box h3 {
+  font-size: 18px;
+  margin: 0 0 10px;
+  color: #222;
+}
+
+.other-bio-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.other-bio-list a {
+  color: #176fc1;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.other-bio-list a:hover,
+.trending-item:hover {
+  color: #a855f7;
+}
+
+@media (max-width: 900px) {
+  .bio-layout {
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 16px;
+    padding: 0 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .bio-layout {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    margin: 12px auto;
+    padding: 0 12px;
+    gap: 18px;
+  }
+
+  .bio-main-column,
+  .bio-main-column > main,
+  .bio-main-column .bio-section,
+  .bio-main-column .bio-seo-content,
+  .trending-sidebar {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .bio-main-column .bio-section {
+    margin: 12px 0 22px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .bio-main-column .bio-seo-content {
+    margin: 18px 0 28px;
+  }
+
+  .trending-sidebar {
+    order: 2;
+  }
+}
+.bio-generator-image-card {
+  width: 100%;
+  margin: 20px auto 25px;
+  text-align: center;
+}
+
+ .bio-generator-image-card img {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 14px;
+  object-fit: contain;
+}
+
+.bio-page-title {
+  text-align: center;
+  margin: 12px auto 18px;
+  padding: 18px 15px;
+}
+
+.bio-page-title h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0;
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bio-page-title p {
+  font-size: 16px;
+  color: var(--muted);
+  margin: 8px 0 0;
+}
+
+@media (max-width: 600px) {
+  .bio-page-title {
+    margin: 8px auto 14px;
+    padding: 12px 10px;
+  }
+
+  .bio-page-title h1 {
+    font-size: 25px;
+  }
+}
+/* Breadcrumb */
+.bio-top-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 20px 18px 25px;
+  font-size: 18px;
+  color: #777;
+}
+
+.bio-top-breadcrumb a {
+  color: #a855f7;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.bio-top-breadcrumb .current-page {
+  color: #777;
+}
+
+/* Stylish page heading */
+  .bio-title-banner {
+  position: relative;
+  width: 100%;
+  min-height: 76px;
+  padding: 12px 55px;
+  margin: 0 auto 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Cyan decorative corners */
+.bio-title-banner::before,
+.bio-title-banner::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 38px;
+  height: 100%;
+  background: #25b6dc;
+}
+
+.bio-title-banner::before {
+  left: 0;
+  border-radius: 0 0 45px 0;
+}
+
+.bio-title-banner::after {
+  right: 0;
+  border-radius: 0 0 0 45px;
+}
+
+/* Heading */
+.bio-title-banner h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0;
+  color: #171717;
+  font-size: clamp(18px, 3vw, 32px);
+  font-weight: 800;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* Icon */
+.bio-title-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  color: #fff;
+  font-size: 18px;
+  background: linear-gradient(135deg, #36b9f5, #397de0);
+  border-radius: 7px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .bio-title-banner {
+    min-height: 65px;
+    padding: 10px 32px;
+    margin-bottom: 18px;
+  }
+
+  .bio-title-banner::before,
+  .bio-title-banner::after {
+    width: 23px;
+  }
+
+  .bio-title-banner h1 {
+    font-size: clamp(15px, 4.8vw, 21px);
+    gap: 7px;
+  }
+
+  .bio-title-icon {
+    width: 29px;
+    height: 29px;
+    font-size: 15px;
+  }
+}
+    .bio-top-breadcrumb {
+  margin-top: -48px !important;
+  padding: 0 18px 8px !important;
+}
+
+.bio-title-banner {
+  margin-top: -1px !important;
+  margin-bottom: 18px !important;
+}
+
+
+
+
+@media (max-width: 600px) {
+
+  .bio-section select,
+  .bio-section .category-select {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .bio-section select option {
+    white-space: normal;
+  }
+
+  .bio-section {
+    min-width: 0 !important;
+  }
+
+  .bio-main-column {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .bio-layout,
+  .bio-main-column,
+  .bio-section,
+  .bio-box {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .bio-box {
+    padding: 16px !important;
+  }
+
+  .bio-box select {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+}
+/* Custom Bio Dropdown */
+
+.bio-custom-dropdown {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.bio-hidden-select {
+  display: none !important;
+}
+
+.bio-dropdown-button {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  border: 1px solid #a855f7;
+  border-radius: 8px;
+  background: #10101c;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+ /* BIO CUSTOM DROPDOWN - FINAL FIX */
+
+.bio-custom-dropdown {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.bio-hidden-select {
+  display: none !important;
+}
+
+.bio-dropdown-button {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  width: 100% !important;
+  min-height: 43px;
+  padding: 12px 14px !important;
+  background: #10101c !important;
+  color: #fff !important;
+  border: 1px solid #a855f7 !important;
+  border-radius: 8px !important;
+  font-size: 15px !important;
+  text-align: left;
+  cursor: pointer;
+}
+
+/* Open menu - content neeche push hoga */
+.bio-dropdown-menu {
+  display: none;
+  position: static !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box;
+  margin-top: 7px;
+  padding: 5px !important;
+  background: #10101c !important;
+  border: 1px solid #a855f7 !important;
+  border-radius: 9px !important;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  flex-direction: column !important;
+  gap: 3px !important;
+}
+
+.bio-dropdown-menu.active {
+  display: flex !important;
+}
+
+/* Every option full width */
+.bio-dropdown-menu button {
+  display: block !important;
+  width: 100% !important;
+  min-height: 40px;
+  padding: 10px 13px !important;
+  margin: 0 !important;
+  border: none !important;
+  border-radius: 6px !important;
+  background: transparent !important;
+  color: #fff !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  text-align: left !important;
+  appearance: none;
+  cursor: pointer;
+}
+
+.bio-dropdown-menu button:hover {
+  background: #29213d !important;
+  color: #d8a9ff !important;
+}
+/* BIO SEO CONTENT — DARK MODE TEXT FIX */
+
+html[data-theme="dark"] .bio-seo-content {
+  background: #1b1b2b !important;
+  border-color: rgba(255,255,255,0.15) !important;
+}
+
+html[data-theme="dark"] .bio-seo-content h2 {
+  color: #ffffff !important;
+  font-weight: 800;
+}
+
+html[data-theme="dark"] .bio-seo-content h3 {
+  color: #e9b5ff !important;
+  font-weight: 700;
+}
+
+html[data-theme="dark"] .bio-seo-content p,
+html[data-theme="dark"] .bio-seo-content li {
+  color: #f1f1f5 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="dark"] .bio-seo-content a {
+  color: #c084fc !important;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+html[data-theme="dark"] .bio-seo-content a:hover {
+  color: #f472b6 !important;
+  text-decoration: underline;
+}
+
+/* SEO CONTENT — LIGHT MODE FIX */
+
+.bio-seo-content {
+  background: #ffffff !important;
+}
+
+.bio-seo-content h2 {
+  color: #7e22ce !important;
+}
+
+.bio-seo-content h3 {
+  color: #9333ea !important;
+}
+
+.bio-seo-content p,
+.bio-seo-content li {
+  color: #333344 !important;
+  opacity: 1 !important;
+}
+
+.bio-seo-content a {
+  color: #7e22ce !important;
+  font-weight: 600;
+}
+
+/* SEO CONTENT — DARK MODE */
+
+html[data-theme="dark"] .bio-seo-content {
+  background: #1b1b2b !important;
+}
+
+html[data-theme="dark"] .bio-seo-content h2 {
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .bio-seo-content h3 {
+  color: #e9b5ff !important;
+}
+
+html[data-theme="dark"] .bio-seo-content p,
+html[data-theme="dark"] .bio-seo-content li {
+  color: #f1f1f5 !important;
+}
+
+html[data-theme="dark"] .bio-seo-content a {
+  color: #c084fc !important;
+}
+.load-more-bios {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 260px;
+  margin: 12px auto 5px;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.load-more-bios:hover {
+  opacity: 0.88;
+  transform: translateY(-2px);
+}
+</style>
 </head>
 
 <body>
 
-<header class="header">
+ <header class="header">
   <div class="container nav">
-    <a href="index.html" class="logo">Insta<span>Vibez</span></a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <a href="index.html" class="instavibez-svg-logo" aria-label="Insta Vibez Home">
+      <img src="instavibez-logo-navbar.png"
+           alt="InstaVibez.in Logo">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      ☰
+    </button>
 
     <nav class="navbar" id="navbar">
       <a href="index.html">Home</a>
-      <a href="bio.html">Bio</a>
-      <a href="username.html">Username</a>
-      <a href="fonts.html">Fonts</a>
-      <a href="guide.html">Guide</a>
+       
+      <a href="instagram-bio.html">Bio Collection</a>
+      <a href="username.html">Username Generator</a>
+      <a href="bio.html">Bio Generator</a>
+
+      <a href="fonts.html">Stylish Fonts</a>
+      
+      <a href="blog.html">Blog</a>
     </nav>
+ 
+
+     
+    <button type="button" class="theme-toggle" id="themeToggle"
+            aria-label="Enable dark mode" aria-pressed="false">
+      🌙
+    </button>
+
   </div>
 </header>
 
+
+<div class="bio-layout">
+  <div class="bio-main-column">
 <main>
   <section class="bio-section">
 
-    <div class="section-heading">
-      <span class="hero-tag">✨ InstaVibez Bio Tool</span>
-      <h1>Instagram Bio Generator</h1>
-      <p>Create amazing and stylish Instagram bios for your profile.</p>
-    </div>
+     <div class="bio-top-breadcrumb">
+  <a href="index.html">Home</a>
+  <span>›</span>
+  <span class="current-page">Bio Generator</span>
+</div>
+
+<section class="bio-title-banner">
+  <h1>
+    <span class="bio-title-icon"></span>
+    Instagram Bio Generator
+  </h1>
+</section>
+
+    <div class="bio-generator-image-card">
+  <img
+    src="bio-generator-card.png"
+    alt="Instagram Bio Generator - Create Stylish Instagram Bios"
+    loading="lazy"
+  >
+</div>
 
     <div class="bio-box">
 
       <label for="bioCategory">Select Bio Category</label>
 
-      <select id="bioCategory">
-        <option value="boys">Boys Bio</option>
-        <option value="girls">Girls Bio</option>
-        <option value="attitude">Attitude Bio</option>
-        <option value="love">Love Bio</option>
-        <option value="sad">Sad Bio</option>
-        <option value="vip">VIP Bio</option>
-      </select>
+       <div class="bio-custom-dropdown">
+
+  <select id="bioCategory" class="bio-hidden-select" aria-hidden="true" tabindex="-1">
+    <option value="boys">Boys Bio</option>
+    <option value="girls">Girls Bio</option>
+    <option value="attitude">Attitude Bio</option>
+    <option value="love">Love Bio</option>
+    <option value="sad">Sad Bio</option>
+    <option value="vip">VIP Bio</option>
+  </select>
+
+  <button type="button" class="bio-dropdown-button" id="bioDropdownButton" aria-expanded="false">
+    <span id="bioDropdownText">Boys Bio</span>
+    <span>⌄</span>
+  </button>
+
+  <div class="bio-dropdown-menu" id="bioDropdownMenu">
+    <button type="button" data-value="boys">Boys Bio</button>
+    <button type="button" data-value="girls">Girls Bio</button>
+    <button type="button" data-value="attitude">Attitude Bio</button>
+    <button type="button" data-value="love">Love Bio</button>
+    <button type="button" data-value="sad">Sad Bio</button>
+    <button type="button" data-value="vip">VIP Bio</button>
+  </div>
+
+</div>
 
       <label for="bioOutput">Your Instagram Bio</label>
 
@@ -353,20 +1502,114 @@
 </section>
 
 </main>
+  </div>
+<aside class="trending-sidebar">
 
-<footer class="footer">
+    <h2>🔥 Trending Bio Collections</h2>
+
+    
+
+    <a class="trending-item" href="cricket-bio.html">
+        <img src="cricket-bio-banner.png" alt="">
+        <span>Cricket Bio For Instagram 2027<br><small>Cricket Lovers</small></span>
+    </a>
+
+     <a class="trending-item" href="apj-abdul-kalam-bio.html">
+        <img src="apj-abdul-kalam-banner.png" alt="">
+        <span>APJ Abdul Kalam Bio For Instagram 2027<br><small>Motivation Bio</small></span>
+    </a>
+
+    <a class="trending-item" href="chhatrapati-shivaji-maharaj-bio.html">
+        <img src="chhatrapati-shivaji-maharaj-bio-card.png" alt="">
+        <span>Shiva Ji Maharaj Bio For Instagram 2027<br><small> Shiva JI </small></span>
+    </a>
+
+     
+ 
+<div class="other-bio-box">
+    <h3>🔥 Other Bio Collections</h3>
+
+    <div class="other-bio-list">
+        <a href="gym-bio.html">Gym Bio For Instagram 2027</a>
+<a href="viral-girls-bio.html">Girls Bio For Instagram 2027</a>
+<a href="bike-rider-bio.html">Bike Rider Bio Instagram 2027</a>
+<a href="sardar-vallabhbhai-patel-bio.html">Sardar Vallabhbhai Patel Bio 2027</a>
+<a href="prajapati-bio.html">Prajapati Bio For Instagram 2027</a>
+<a href="jay-bhim-bio.html">Jai Bhim Bio For Instagram 2027</a>
+<a href="rajput-bio.html">Rajput Bio For Instagram 2027</a>
+    </div>
+</div>
+
+
+
+</aside>
+</div>
+
+ <!-- PREMIUM INSTAVIBEZ FOOTER START -->
+<footer class="footer premium-footer" id="siteFooter">
   <div class="container">
-    <a href="index.html" class="logo">Insta Vibez</a>
-    <p>Make Your Profile Unique ✨</p>
 
-    <div class="footer-links">
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="guide.html">Guide</a>
+    <!-- LEFT BRAND COLUMN -->
+    <div class="footer-brand">
+
+      <a href="index.html" class="footer-logo">
+        <img src="instavibez-logo-transparent.png"
+             alt="Insta Vibez Logo">
+      </a>
+
+      <p class="footer-tagline">
+        Create Your Style. Express Your Vibe. ✨
+      </p>
+
+      <span class="footer-description">
+        Your creative space for Instagram bios, stylish fonts,
+        captions, usernames and profile ideas.
+      </span>
+
+      <a class="footer-email"
+         href="mailto:instavibez.contact@gmail.com">
+        ✉ instavibez.contact@gmail.com
+      </a>
+
     </div>
 
-    <p class="copyright">© <span id="currentYear">2026</span> InstaVibez. All Rights Reserved.</p>
+    <!-- MIDDLE LEGAL COLUMN -->
+    <nav class="footer-links" aria-label="Legal and Information">
+      <h3>LEGAL &amp; INFO</h3>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+    </nav>
+
+    <!-- RIGHT COLLECTIONS COLUMN -->
+    <nav class="footer-collections" aria-label="Collections and Blog">
+      <h3>COLLECTIONS &amp; BLOG</h3>
+       <a href="index.html">Home</a>
+
+      <a href="instagram-bio.html">Instagram Bio Collection</a>
+      <a href="blog.html">Blog &amp; Guides</a>
+       <a href="hashtag.html">Hashtag Generator</a>
+       <a href="captions.html">Captions & Hashtags</a>
+            
+       
+    </nav>
+
+    <!-- SINGLE DIVIDER -->
+    <div class="footer-divider"></div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+      <p class="copyright">
+       © 2027 InstaVibez.in • All Rights Reserved.
+      </p>
+    </div>
+
   </div>
 </footer>
+<!-- PREMIUM INSTAVIBEZ FOOTER END -->
+
 
  
 <script>
@@ -604,124 +1847,98 @@ document.addEventListener("DOMContentLoaded", function () {
     return shuffle([...bios]);
   }
 
-  function renderBios() {
+   let visibleBioCount = 15;
 
-    resultArea.innerHTML = "";
-    message.textContent = "";
+function renderBioCards() {
 
-    const type = category.value;
+  resultArea.innerHTML = "";
 
-    if (!categories[type]) {
-      message.textContent = "Please select a valid category.";
-      return;
-    }
+  const visibleBios = allBios.slice(0, visibleBioCount);
 
-    allBios = createBios(type);
+  visibleBios.forEach(function(bio, index) {
 
-    if (allBios.length === 0) {
-      message.textContent = "Please try again.";
-      return;
-    }
+    const card = document.createElement("div");
+    card.className = "bio-result-card";
 
-    // Show first bio in original textarea
-    output.value = allBios[0];
+    const heading = document.createElement("div");
+    heading.className = "bio-result-heading";
+    heading.textContent = "Bio " + (index + 1);
 
-    allBios.forEach(function(bio, index) {
+    const text = document.createElement("div");
+    text.className = "bio-result-text";
+    text.textContent = bio;
 
-      const card = document.createElement("div");
-      card.className = "bio-result-card";
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = "📋 Copy Bio";
 
-      const heading = document.createElement("div");
-      heading.className = "bio-result-heading";
-      heading.textContent = "Bio " + (index + 1);
+    button.addEventListener("click", async function() {
+      const success = await copyText(bio);
 
-      const text = document.createElement("div");
-      text.className = "bio-result-text";
-      text.textContent = bio;
+      if (success) {
+        button.textContent = "✓ COPIED!";
+        button.style.background = "#16a34a";
 
-      const button = document.createElement("button");
-      button.type = "button";
-      button.textContent = "📋 Copy Bio";
-
-
-button.addEventListener("click", async function() {
-
-  const success = await copyText(bio);
-
-  if (success) {
-    button.textContent = "✓ COPIED!";
-    button.style.background = "#16a34a";
-    button.style.color = "#ffffff";
-
-    setTimeout(function() {
-      button.textContent = "📋 Copy Bio";
-      button.style.background = "linear-gradient(90deg,#a855f7,#ec4899)";
-    }, 2000);
-  }
-
-});
-       
- 
-
- 
-
-
-      card.appendChild(heading);
-      card.appendChild(text);
-      card.appendChild(button);
-
-      resultArea.appendChild(card);
+        setTimeout(function() {
+          button.textContent = "📋 Copy Bio";
+          button.style.background =
+            "linear-gradient(90deg,#a855f7,#ec4899)";
+        }, 2000);
+      }
     });
 
-    message.textContent =
-      "✨ " + allBios.length + " unique " +
-      type + " bios generated!";
+    card.appendChild(heading);
+    card.appendChild(text);
+    card.appendChild(button);
+
+    resultArea.appendChild(card);
+  });
+
+  // Load More button
+  if (visibleBioCount < allBios.length) {
+
+    const loadMore = document.createElement("button");
+    loadMore.type = "button";
+    loadMore.className = "load-more-bios";
+    loadMore.textContent = "✨ Load More Bios";
+
+    loadMore.addEventListener("click", function() {
+      visibleBioCount += 15;
+      renderBioCards();
+    });
+
+    resultArea.appendChild(loadMore);
   }
 
-  
-async function copyText(text) {
-  try {
-    await navigator.clipboard.writeText(text);
-    message.textContent = "✅ Bio copied successfully!";
-    return true;
-
-  } catch (error) {
-    const temp = document.createElement("textarea");
-    temp.value = text;
-    temp.style.position = "fixed";
-    temp.style.opacity = "0";
-
-    document.body.appendChild(temp);
-    temp.select();
-
-    const copied = document.execCommand("copy");
-    temp.remove();
-
-    message.textContent = copied
-      ? "✅ Bio copied successfully!"
-      : "❌ Copy failed!";
-
-    return copied;
-  }
+  message.textContent =
+    "✨ Showing " + visibleBios.length +
+    " of " + allBios.length + " bios";
 }
 
+function renderBios() {
 
-  async function copyAllBios() {
+  resultArea.innerHTML = "";
+  message.textContent = "";
 
-    if (!allBios.length) {
-      message.textContent = "Please generate bios first!";
-      return;
-    }
+  const type = category.value;
 
-    await copyText(
-      allBios.map((bio, index) =>
-        "Bio " + (index + 1) + "\n" + bio
-      ).join("\n\n--------------------\n\n")
-    );
+  if (!categories[type]) {
+    message.textContent = "Please select a valid category.";
+    return;
   }
 
-  generate.addEventListener("click", renderBios);
+  allBios = createBios(type);
+  visibleBioCount = 15;
 
+  if (allBios.length === 0) {
+    message.textContent = "Please try again.";
+    return;
+  }
+
+  output.value = allBios[0];
+
+  renderBioCards();
+}
 // Category change hote hi naye bios turant dikhao
 category.addEventListener("change", renderBios);
 
@@ -777,7 +1994,48 @@ copy.textContent = "📋 Copy All Bios";
 });
 </script>
 
+<script>
+document.addEventListener("DOMContentLoaded", function () {
 
+  const select = document.getElementById("bioCategory");
+  const button = document.getElementById("bioDropdownButton");
+  const menu = document.getElementById("bioDropdownMenu");
+  const text = document.getElementById("bioDropdownText");
+
+  if (!select || !button || !menu || !text) return;
+
+  button.addEventListener("click", function () {
+    const isOpen = menu.classList.toggle("active");
+    button.setAttribute("aria-expanded", isOpen);
+  });
+
+  menu.querySelectorAll("button").forEach(function (item) {
+
+    item.addEventListener("click", function () {
+
+      select.value = item.dataset.value;
+      text.textContent = item.textContent;
+
+      menu.classList.remove("active");
+      button.setAttribute("aria-expanded", "false");
+
+      select.dispatchEvent(new Event("change", {
+        bubbles: true
+      }));
+
+    });
+
+  });
+
+  document.addEventListener("click", function (event) {
+    if (!event.target.closest(".bio-custom-dropdown")) {
+      menu.classList.remove("active");
+      button.setAttribute("aria-expanded", "false");
+    }
+  });
+
+});
+</script>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -944,6 +2202,53 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 
+<script>
+document.addEventListener("DOMContentLoaded", function () {
 
+  const themeToggle = document.getElementById("themeToggle");
+  const root = document.documentElement;
+
+  if (!themeToggle) return;
+
+  // Saved theme load karo
+  const savedTheme = localStorage.getItem("instavibez-theme");
+
+  if (savedTheme === "dark") {
+    root.setAttribute("data-theme", "dark");
+    themeToggle.textContent = "☀️";
+    themeToggle.setAttribute("aria-label", "Enable light mode");
+    themeToggle.setAttribute("aria-pressed", "true");
+  } else {
+    root.setAttribute("data-theme", "light");
+    themeToggle.textContent = "🌙";
+    themeToggle.setAttribute("aria-label", "Enable dark mode");
+    themeToggle.setAttribute("aria-pressed", "false");
+  }
+
+  // Dark / Light Mode toggle
+  themeToggle.addEventListener("click", function () {
+
+    const isDark = root.getAttribute("data-theme") !== "dark";
+
+    root.setAttribute("data-theme", isDark ? "dark" : "light");
+
+    themeToggle.textContent = isDark ? "☀️" : "🌙";
+
+    themeToggle.setAttribute(
+      "aria-label",
+      isDark ? "Enable light mode" : "Enable dark mode"
+    );
+
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+
+    localStorage.setItem(
+      "instavibez-theme",
+      isDark ? "dark" : "light"
+    );
+
+  });
+
+});
+</script>
 </body>
 </html>

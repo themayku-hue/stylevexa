@@ -1,626 +1,2086 @@
- 
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Convert normal text into 90 stylish Instagram fonts with Insta Vibez. Try fancy text, cool letters, bold, cursive and aesthetic fonts. Copy and paste stylish text instantly.">
-<meta name="theme-color" content="#10101c">
-<title>Instagram Stylish Fonts Generator - 90 Fancy Text Styles | Insta Vibez</title>
-  <link rel="stylesheet" href="style.css">
+
+  <title>150+ Instagram Stylish Fonts Generator 2027 | Insta Vibez</title>
+  <meta name="description" content="Create 150+ stylish Instagram fonts for bio, captions and usernames. Convert normal text into bold, cursive, aesthetic and fancy Unicode styles with Insta Vibez.">
+  <meta name="keywords" content="Instagram stylish fonts, Instagram font generator, fancy text generator, stylish fonts for Instagram bio, Unicode fonts">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://instavibez.in/fonts.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="150+ Instagram Stylish Fonts Generator 2027">
+  <meta property="og:description" content="Create stylish Instagram fonts for bio, captions and usernames with Insta Vibez.">
+  <meta property="og:url" content="https://instavibez.in/fonts.html">
+  <meta property="og:image" content="https://instavibez.in/instavibez-og-image.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="150+ Instagram Stylish Fonts Generator 2027">
+  <meta name="twitter:description" content="Create stylish Instagram fonts instantly with Insta Vibez.">
+  <meta name="twitter:image" content="https://instavibez.in/instavibez-og-image.png">
+
+  <link rel="icon" href="/favicon.png?v=3">
 
   <style>
-    .font-section {
-      max-width: 850px;
-      margin: 60px auto;
-      padding: 20px;
+    :root {
+      --bg: #f7f7fc;
+      --card: #ffffff;
+      --text: #242438;
+      --muted: #66667b;
+      --border: #e8e8f0;
+      --purple: #a855f7;
+      --pink: #ec4899;
+      --nav: #ffffff;
+      --input: #ffffff;
+      --shadow: 0 5px 22px rgba(30, 20, 60, .07);
     }
 
-    .font-box {
-      background: var(--card);
-      padding: 25px;
-      border: 1px solid var(--border);
-      border-radius: 15px;
-      margin-top: 25px;
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
 
-    .font-box label {
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      transition: background .25s, color .25s;
+    }
+
+    body.dark-mode,
+    html[data-theme="dark"] body {
+      --bg: #10101c;
+      --card: #1b1b2b;
+      --text: #f3f0ff;
+      --muted: #d1cede;
+      --border: #343448;
+      --nav: #ffffff;
+      --input: #25253a;
+      --shadow: 0 5px 22px rgba(0, 0, 0, .22);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: min(1180px, 94%);
+      margin: auto;
+    }
+
+    /* NAVBAR */
+
+    .header {
+      background: #ffffff;
+      color: #171727;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(0,0,0,.07);
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .instavibez-svg-logo {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .instavibez-svg-logo img {
+      width: 155px;
+      height: auto;
       display: block;
-      font-weight: bold;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 19px;
+      margin-left: auto;
+    }
+
+    .navbar a {
+      color: #171727;
+      font-size: 14px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: color .2s;
+    }
+
+    .navbar a:hover {
+      color: #2563eb;
+    }
+
+    .theme-toggle {
+      width: 39px;
+      height: 39px;
+      border: 1px solid #e6e6ef;
+      border-radius: 50%;
+      background: #f6f6fa;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: none;
+      background: #f1f1f7;
+      color: #171727;
+      border-radius: 7px;
+      padding: 7px 11px;
+      font-size: 23px;
+    }
+
+    /* PAGE BANNER */
+
+    .page-banner {
+      margin: 20px auto 25px;
+      border-radius: 15px;
+      overflow: hidden;
+      background: var(--card);
+      box-shadow: var(--shadow);
+    }
+
+     .page-banner {
+  max-width: 750px;
+  margin: 15px auto 20px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.page-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 180px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+    /* MAIN LAYOUT */
+
+    .page-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 2.1fr) minmax(270px, .9fr);
+      gap: 25px;
+      align-items: start;
+      margin-bottom: 35px;
+    }
+
+    .main-content,
+    .sidebar {
+      min-width: 0;
+    }
+
+    .content-card,
+    .sidebar-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      box-shadow: var(--shadow);
+      padding: 23px;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(25px, 4vw, 34px);
+      line-height: 1.3;
+      color: var(--purple);
+      margin-bottom: 13px;
+    }
+
+    h2 {
+      color: var(--purple);
+      font-size: 23px;
+      line-height: 1.4;
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      font-size: 18px;
       margin-bottom: 10px;
     }
 
-    .font-box textarea {
-      width: 100%;
-      min-height: 110px;
-      padding: 15px;
-      border-radius: 8px;
-      background: #10101c;
-      border: 1px solid var(--border);
-      color: white;
-      font-size: 16px;
-      resize: vertical;
-      outline: none;
-      box-sizing: border-box;
+    p {
+      color: var(--muted);
+      margin-bottom: 12px;
     }
 
-    .font-box > button {
-      margin-top: 15px;
-      padding: 13px 20px;
+    /* GENERATOR */
+
+    .generator-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 23px;
+      border-radius: 13px;
+      box-shadow: var(--shadow);
+      margin: 22px 0;
+    }
+
+    .generator-card h2 {
+      text-align: center;
+    }
+
+    .generator-subtitle {
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .input-label {
+      display: block;
+      font-weight: 700;
+      margin: 17px 0 8px;
+      color: var(--text);
+    }
+
+    #fontInput {
+      width: 100%;
+      min-height: 105px;
+      resize: vertical;
+      padding: 15px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--input);
+      color: var(--text);
+      font-size: 16px;
+      outline: none;
+    }
+
+    #fontInput::placeholder {
+      color: var(--muted);
+      opacity: .85;
+    }
+
+    #fontInput:focus {
+      border-color: var(--purple);
+      box-shadow: 0 0 0 3px rgba(168,85,247,.12);
+    }
+
+    .generator-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
       border: none;
       border-radius: 8px;
-      background: linear-gradient(90deg, #a855f7, #ec4899);
+      padding: 10px 18px;
+      font-weight: 700;
+    }
+
+    .primary-btn {
       color: white;
-      font-weight: bold;
-      cursor: pointer;
+      background: linear-gradient(110deg, #a855f7, #ec4899);
+    }
+
+    .secondary-btn {
+      background: #ededf6;
+      color: #29293c;
+    }
+
+    .results-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin: 25px 0 12px;
+    }
+
+    .results-heading h3 {
+      margin: 0;
+      color: var(--text);
+    }
+
+    #fontCount {
+      color: var(--muted);
+      font-size: 13px;
     }
 
     .font-results {
       display: grid;
-      gap: 13px;
-      margin-top: 25px;
+      grid-template-columns: 1fr;
+      gap: 11px;
     }
 
-    .font-item {
+    .font-result {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding: 16px;
-      background: #10101c;
       border: 1px solid var(--border);
-      border-radius: 9px;
+      background: var(--bg);
+      border-radius: 10px;
+      padding: 12px;
+      min-width: 0;
     }
 
-    .font-preview {
-      overflow-wrap: anywhere;
-      font-size: 17px;
+    .font-result-content {
+      min-width: 0;
       flex: 1;
     }
 
-    .font-item button {
-      padding: 9px 14px;
-      border: none;
-      border-radius: 7px;
-      background: linear-gradient(90deg, #a855f7, #ec4899);
-      color: white;
-      cursor: pointer;
-      font-weight: bold;
+    .font-result-name {
+      display: block;
+      color: var(--purple);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .font-result-text {
+      display: block;
+      color: var(--text);
+      overflow-wrap: anywhere;
+      white-space: pre-wrap;
+      font-size: 17px;
+    }
+
+    .copy-btn {
       flex-shrink: 0;
+      border: none;
+      color: white;
+      background: linear-gradient(110deg, #a855f7, #ec4899);
+      border-radius: 7px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 700;
     }
 
-    .font-item button.copied {
-      background: #16a34a;
+    .copy-btn:hover,
+    .primary-btn:hover {
+      opacity: .88;
     }
 
-    .font-message {
-      color: #d8a9ff;
-      margin-top: 15px;
-      font-size: 14px;
+    .empty-message {
+      text-align: center;
+      padding: 22px 10px;
+      color: var(--muted);
     }
 
-    @media(max-width: 500px) {
-      .font-item {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-    }
-        /* FONTS SEO CONTENT */
+    /* DARK MODE TEXT VISIBILITY */
 
-    .fonts-seo-content {
-      max-width: 850px;
-      margin: 35px auto 60px;
-      padding: 25px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 15px;
-      color: #eeeeee;
+    html[data-theme="dark"] p,
+    body.dark-mode p {
+      color: #d1cede;
+    }
+
+    html[data-theme="dark"] .seo-section p,
+    body.dark-mode .seo-section p {
+      color: #d1cede;
       line-height: 1.8;
     }
 
-    .fonts-seo-content h2 {
-      color: #d8a9ff;
-      font-size: 21px;
-      margin: 25px 0 10px;
+    html[data-theme="dark"] .toc-box a,
+    body.dark-mode .toc-box a {
+      color: #d1cede;
     }
 
-    .fonts-seo-content h2:first-child {
-      margin-top: 0;
-    }
-
-    .fonts-seo-content h3 {
+    html[data-theme="dark"] .font-result-text,
+    body.dark-mode .font-result-text {
       color: #ffffff;
-      font-size: 17px;
-      margin: 18px 0 7px;
     }
 
-    .fonts-seo-content p {
-      color: #ccccd8;
-      font-size: 15px;
+    html[data-theme="dark"] .font-result-name,
+    body.dark-mode .font-result-name {
+      color: #d8b4fe;
+    }
+
+    html[data-theme="dark"] .empty-message,
+    body.dark-mode .empty-message {
+      color: #d1cede;
+    }
+
+    html[data-theme="dark"] .input-label,
+    body.dark-mode .input-label {
+      color: #f3f0ff;
+    }
+
+    /* TOOL LINKS */
+
+    .tool-links {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      box-shadow: var(--shadow);
+      padding: 20px;
+      margin-bottom: 22px;
+    }
+
+    .tool-links h2 {
+      font-size: 21px;
+    }
+
+    .tool-link-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .tool-link-list a {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      border-radius: 8px;
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 700;
+      transition: .2s;
+    }
+
+    .tool-link-list a:hover {
+      border-color: var(--purple);
+      color: var(--purple);
+    }
+
+    /* SIDEBAR */
+
+    .sidebar-card h2 {
+      font-size: 21px;
       margin-bottom: 15px;
     }
 
-    @media (max-width: 600px) {
-      .fonts-seo-content {
-        margin: 25px 10px 40px;
-        padding: 18px;
+    .sidebar-feature {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .sidebar-feature:last-child {
+      border-bottom: none;
+    }
+
+    .sidebar-feature img {
+      width: 92px;
+      height: 76px;
+      object-fit: cover;
+      border-radius: 9px;
+      flex-shrink: 0;
+    }
+
+    .sidebar-feature a {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--text);
+    }
+
+    .sidebar-feature a:hover {
+      color: var(--purple);
+    }
+
+    .sidebar-simple-link {
+      display: block;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .sidebar-simple-link:last-child {
+      border-bottom: none;
+    }
+
+    .sidebar-simple-link:hover {
+      color: var(--purple);
+    }
+
+    /* SEO CONTENT */
+
+    .seo-section {
+      margin: 22px 0;
+    }
+
+    .seo-section p {
+      font-size: 15px;
+    }
+
+    .toc-box {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      border-radius: 10px;
+      padding: 15px;
+      margin: 20px 0;
+    }
+
+    .toc-box summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--purple);
+    }
+
+    .toc-box a {
+      display: block;
+      color: var(--muted);
+      padding: 5px 0;
+      font-size: 14px;
+    }
+
+    .toc-box a:hover {
+      color: var(--purple);
+    }
+
+    /* FAQ */
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 14px;
+      margin: 11px 0;
+      background: var(--bg);
+    }
+
+    .faq-item h3 {
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+
+    .faq-item p {
+      margin: 0;
+      font-size: 14px;
+    }
+
+    /* SECONDARY LINKS */
+
+    .bottom-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 22px 0;
+    }
+
+    .bottom-links a {
+      padding: 9px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--card);
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .bottom-links a:hover {
+      color: var(--purple);
+      border-color: var(--purple);
+    }
+
+    /* FOOTER */
+
+    .premium-footer {
+      background: #090910;
+      color: #ffffff;
+      padding: 45px 0 18px;
+      margin-top: 35px;
+    }
+
+    .premium-footer .container {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 35px;
+    }
+
+    .footer-brand {
+      min-width: 0;
+    }
+
+    .footer-logo img {
+      width: 175px;
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin-bottom: 14px;
+    }
+
+    .footer-tagline {
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 9px;
+    }
+
+    .footer-description {
+      display: block;
+      color: #b8b8c5;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .footer-email {
+      display: inline-block;
+      color: #d8b4fe;
+      font-size: 14px;
+    }
+
+    .footer-links,
+    .footer-collections {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .premium-footer h3 {
+      color: #ffffff;
+      font-size: 15px;
+      margin-bottom: 7px;
+    }
+
+    .premium-footer nav a {
+      color: #c7c7d2;
+      font-size: 14px;
+      transition: color .2s;
+    }
+
+    .premium-footer nav a:hover,
+    .footer-email:hover {
+      color: #ec4899;
+    }
+
+    .footer-divider {
+      grid-column: 1 / -1;
+      height: 1px;
+      background: #34343e;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .footer-bottom {
+      grid-column: 1 / -1;
+      text-align: center;
+    }
+
+    .copyright {
+      color: #b8b8c5;
+      font-size: 13px;
+      margin: 0;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 850px) {
+      .page-layout {
+        grid-template-columns: 1fr;
       }
 
-      .fonts-seo-content h2 {
-        font-size: 19px;
+      .sidebar {
+        display: flex;
+        flex-direction: column;
       }
 
-      .fonts-seo-content h3 {
-        font-size: 16px;
+      .premium-footer .container {
+        grid-template-columns: 1fr 1fr;
       }
 
-      .fonts-seo-content p {
-        font-size: 14px;
+      .footer-brand {
+        grid-column: 1 / -1;
       }
     }
+
+    @media (max-width: 650px) {
+      .nav {
+        min-height: 67px;
+        gap: 9px;
+      }
+
+      .instavibez-svg-logo img {
+        width: 135px;
+      }
+
+      .menu-toggle {
+        display: block;
+        margin-left: auto;
+      }
+
+      .navbar {
+        display: none;
+        position: absolute;
+        top: 67px;
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        padding: 12px 5%;
+        box-shadow: 0 8px 15px rgba(0,0,0,.1);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+      }
+
+      .navbar.active {
+        display: flex;
+      }
+
+      .navbar a {
+        width: 100%;
+        padding: 11px 0;
+        border-bottom: 1px solid #eeeeF3;
+      }
+
+      .theme-toggle {
+        width: 36px;
+        height: 36px;
+      }
+
+      .page-banner {
+        margin-top: 13px;
+      }
+
+      .content-card,
+      .generator-card,
+      .sidebar-card,
+      .tool-links {
+        padding: 16px;
+      }
+
+      .tool-link-list {
+        grid-template-columns: 1fr;
+      }
+
+      .font-result {
+        padding: 10px;
+      }
+
+      .font-result-text {
+        font-size: 15px;
+      }
+
+      .copy-btn {
+        padding: 8px 10px;
+      }
+
+      .premium-footer .container {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px 15px;
+      }
+
+      .footer-brand {
+        grid-column: 1 / -1;
+      }
+
+      .footer-links,
+      .footer-collections {
+        gap: 9px;
+      }
+
+      .premium-footer {
+        padding-top: 32px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .premium-footer .container {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-brand {
+        grid-column: auto;
+      }
+
+      .footer-divider,
+      .footer-bottom {
+        grid-column: 1;
+      }
+
+      .font-result {
+        align-items: flex-start;
+      }
+
+      .copy-btn {
+        font-size: 11px;
+        padding: 7px 8px;
+      }
+    }
+     html,
+body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+}
+html {
+    overscroll-behavior-y: none;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+}
+/* =========================================
+   INSTAVIBEZ - COMMON NAVBAR
+   White Navbar | Light & Dark Mode
+========================================= */
+
+.header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 10000;
+  background: #ffffff !important;
+  border-bottom: 1px solid #e5e5ed !important;
+  overflow: visible;
+}
+
+.header .nav {
+  width: 96% !important;
+  max-width: 1150px !important;
+  min-height: 65px !important;
+  margin: 0 auto !important;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+/* LOGO */
+
+.instavibez-svg-logo {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 180px;
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+.instavibez-svg-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 48px;
+  object-fit: contain;
+}
+
+/* NAVIGATION LINKS */
+
+.header .navbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 0 1 auto;
+  min-width: 0;
+  margin-left: auto;
+  margin-right: 8px;
+  gap: 4px;
+  overflow: visible;
+  scrollbar-width: none;
+}
+
+.header .navbar::-webkit-scrollbar {
+  display: none;
+}
+
+.header .navbar a {
+  flex: 0 1 auto;
+  min-width: 0;
+  margin: 0;
+  padding: 8px 5px;
+  color: #222233 !important;
+  font-size: 17px !important;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.header .navbar a:hover,
+.header .navbar a.active-link {
+  color: #2563eb !important;
+}
+
+/* THEME TOGGLE */
+
+.header .theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  margin-left: 0;
+  border: 1px solid #ddddE8;
+  border-radius: 50%;
+  background: #f5f5fa;
+  color: #222233;
+  font-size: 21px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.header .theme-toggle:hover {
+  background: #eee5ff;
+  border-color: #a855f7;
+  transform: rotate(12deg);
+}
+
+/* MENU BUTTON */
+
+.header .menu-toggle {
+  display: none;
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  color: #222233 !important;
+  font-size: 28px;
+  cursor: pointer;
+  position: relative;
+  z-index: 10002;
+}
+
+/* DARK MODE: NAVBAR STILL WHITE */
+
+html[data-theme="dark"] .header,
+html[data-theme="dark"] .header .nav {
+  background: #ffffff !important;
+}
+
+html[data-theme="dark"] .header {
+  border-bottom-color: #e5e5ed !important;
+}
+
+html[data-theme="dark"] .header .navbar a,
+html[data-theme="dark"] .header .menu-toggle {
+  color: #222233 !important;
+}
+
+html[data-theme="dark"] .header .navbar a:hover,
+html[data-theme="dark"] .header .navbar a.active-link {
+  color: #2563eb !important;
+}
+
+html[data-theme="dark"] .header .theme-toggle {
+  background: #f0eafa;
+  color: #222233;
+  border-color: #d8c9ed;
+}
+
+/* MOBILE NAVBAR */
+
+@media (max-width: 768px) {
+
+  .header .nav {
+    width: 90% !important;
+    min-height: 68px !important;
+    gap: 10px !important;
+  }
+
+  .instavibez-svg-logo {
+    order: 1;
+    max-width: 180px;
+    margin: 0 auto 0 0 !important;
+  }
+
+  .header .theme-toggle {
+    order: 2;
+    margin: 0 5px 0 auto !important;
+  }
+
+  .header .menu-toggle {
+    display: block !important;
+    order: 3;
+    margin: 0;
+  }
+
+  .header .navbar {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-height: 75vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    box-sizing: border-box;
+    padding: 15px;
+    margin: 0;
+    background: #ffffff !important;
+    border: 1px solid #e5e5ed;
+    border-radius: 0 0 14px 14px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    z-index: 10001;
+  }
+
+  .header .navbar.active {
+    display: flex !important;
+  }
+
+  .header .navbar a {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    text-align: left;
+    white-space: normal;
+    border-radius: 8px;
+    background: #f7f5fb !important;
+    color: #222233 !important;
+    font-size: 15px !important;
+  }
+
+  .header .navbar a:hover {
+    color: #2563eb !important;
+  }
+
+  html[data-theme="dark"] .header .navbar {
+    background: #ffffff !important;
+    border-color: #e5e5ed !important;
+  }
+
+  html[data-theme="dark"] .header .navbar a {
+    background: #f7f5fb !important;
+    color: #222233 !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .instavibez-svg-logo {
+    max-width: 170px;
+  }
+}
+
+
+/* =========================================
+   INSTAVIBEZ - COMMON PREMIUM FOOTER
+   Black Footer | Light & Dark Mode
+========================================= */
+
+#siteFooter {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 28px 20px 16px !important;
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#siteFooter .container {
+  width: 100%;
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) 180px 220px;
+  gap: 12px 45px;
+  align-items: start;
+}
+
+/* BRAND COLUMN */
+
+#siteFooter .footer-brand {
+  grid-column: 1;
+  grid-row: 1;
+  margin: 0;
+}
+
+#siteFooter .footer-logo {
+  display: inline-flex !important;
+  align-items: center;
+  margin: 0 0 8px !important;
+  text-decoration: none !important;
+}
+
+#siteFooter .footer-logo img {
+  display: block;
+  width: 270px !important;
+  max-width: 100%;
+  height: auto !important;
+  background: transparent !important;
+  object-fit: contain;
+}
+
+#siteFooter .footer-tagline {
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 5px 0 10px !important;
+}
+
+#siteFooter .footer-description {
+  display: block;
+  max-width: 420px;
+  color: #cbd5e1 !important;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* SUPPORT EMAIL */
+
+#siteFooter .footer-email {
+  display: inline-block !important;
+  color: #cbd5e1 !important;
+  font-size: 13px;
+  margin: 12px 0 0 !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease;
+}
+
+#siteFooter .footer-email:hover {
+  color: #ec4899 !important;
+}
+
+/* LEGAL & COLLECTIONS COLUMNS */
+
+#siteFooter .footer-links,
+#siteFooter .footer-collections {
+  display: flex !important;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+  margin: 0 !important;
+  min-width: 0;
+}
+
+#siteFooter .footer-links {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+#siteFooter .footer-collections {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+#siteFooter .footer-links h3,
+#siteFooter .footer-collections h3 {
+  color: #ffffff !important;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0 0 3px !important;
+}
+
+#siteFooter .footer-links a,
+#siteFooter .footer-collections a {
+  display: block !important;
+  width: fit-content;
+  color: #e2e8f0 !important;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0 !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease;
+}
+
+#siteFooter .footer-links a:hover,
+#siteFooter .footer-collections a:hover {
+  color: #ec4899 !important;
+}
+
+/* SINGLE DIVIDER */
+
+#siteFooter .footer-divider {
+  grid-column: 1 / -1;
+  display: block !important;
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.12) !important;
+  border: none !important;
+  margin: 0 !important;
+}
+
+/* COPYRIGHT */
+
+#siteFooter .footer-bottom {
+  grid-column: 1 / -1;
+  display: block !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 12px 0 0 !important;
+  margin: 0 !important;
+  text-align: center;
+}
+
+#siteFooter .copyright {
+  display: block;
+  color: #ffffff !important;
+  font-size: 15px !important;
+  line-height: 1.6 !important;
+  text-align: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+#siteFooter .footer-made {
+  grid-column: 1 / -1;
+  color: #cbd5e1 !important;
+  font-size: 12px;
+  text-align: center;
+  margin: 0 !important;
+}
+
+/* REMOVE EXTRA FOOTER LINES */
+
+#siteFooter hr,
+#siteFooter .footer-bottom::before,
+#siteFooter .footer-bottom::after,
+#siteFooter .copyright::before,
+#siteFooter .copyright::after {
+  display: none !important;
+  content: none !important;
+}
+
+#siteFooter::before,
+#siteFooter::after,
+#siteFooter .container::before,
+#siteFooter .container::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* FOOTER SAME IN LIGHT & DARK MODE */
+
+html[data-theme="dark"] #siteFooter {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* MOBILE FOOTER */
+
+@media (max-width: 650px) {
+
+  #siteFooter {
+    padding: 28px 18px 20px !important;
+  }
+
+  #siteFooter .container {
+    grid-template-columns: 1fr 1fr !important;
+    column-gap: 16px !important;
+    row-gap: 18px !important;
+  }
+
+  #siteFooter .footer-brand {
+    display: contents !important;
+  }
+
+  #siteFooter .footer-logo {
+    grid-column: 1 / -1 !important;
+    justify-self: center !important;
+    margin: 0 auto 5px !important;
+  }
+
+  #siteFooter .footer-logo img {
+    width: 230px !important;
+    margin: 0 auto !important;
+  }
+
+  #siteFooter .footer-tagline,
+  #siteFooter .footer-description {
+    grid-column: 1 / -1 !important;
+    text-align: center !important;
+  }
+
+  #siteFooter .footer-links {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+    margin: 0 !important;
+  }
+
+  #siteFooter .footer-collections {
+    grid-column: 2 !important;
+    grid-row: auto !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+    margin: 0 !important;
+  }
+
+  #siteFooter .footer-email {
+    grid-column: 1 / -1 !important;
+    justify-self: center !important;
+    text-align: center !important;
+    margin: 0 !important;
+  }
+
+  #siteFooter .footer-divider,
+  #siteFooter .footer-bottom,
+  #siteFooter .footer-made {
+    grid-column: 1 / -1 !important;
+  }
+
+  #siteFooter .footer-bottom {
+    text-align: center !important;
+  }
+}
+
   </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "150+ Instagram Stylish Fonts Generator 2027",
+    "url": "https://instavibez.in/fonts.html",
+    "description": "Create stylish Unicode fonts for Instagram bios, captions and usernames."
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How can I create stylish fonts for Instagram?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Type your text into the Insta Vibez Stylish Fonts Generator, choose a style and click Copy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are Instagram stylish fonts free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, you can use the Insta Vibez stylish fonts generator for free."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use these fonts in my Instagram bio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, you can copy Unicode styled text and paste it into your Instagram bio, captions or profile."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
 
-<header class="header">
+  <header class="header">
   <div class="container nav">
-    <a href="index.html" class="logo">Insta<span>Vibez</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+
+    <a href="index.html" class="instavibez-svg-logo" aria-label="Insta Vibez Home">
+      <img src="instavibez-logo-navbar.png"
+           alt="InstaVibez.in Logo">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      ☰
+    </button>
 
     <nav class="navbar" id="navbar">
       <a href="index.html">Home</a>
-      <a href="bio.html">Bio</a>
-      <a href="username.html">Username</a>
-      <a href="fonts.html">Fonts</a>
-      <a href="guide.html">Guide</a>
+       
+      <a href="instagram-bio.html">Bio Collection</a>
+      <a href="username.html">Username Generator</a>
+      <a href="bio.html">Bio Generator</a>
+
+      <a href="fonts.html">Stylish Fonts</a>
+      
+      <a href="blog.html">Blog</a>
     </nav>
+
+    <button type="button" class="theme-toggle" id="themeToggle"
+            aria-label="Enable dark mode" aria-pressed="false">
+      🌙
+    </button>
+
   </div>
 </header>
 
-<main>
-  <section class="font-section">
 
-    <div class="section-heading">
-      <span class="hero-tag">✨ Insta Vibez Font Tool</span>
-      <h1>Stylish Fonts Generator</h1>
-      <p>Convert your normal text into 90 beautiful stylish fonts.</p>
+
+  <main class="container">
+
+    <!-- BANNER IMAGE -->
+    <div class="page-banner">
+      <img src="fonts-banner.png"
+           alt="Instagram Stylish Fonts Generator by Insta Vibez"
+           onerror="this.parentElement.style.display='none'">
     </div>
 
-    <div class="font-box">
-      <label for="fontInput">Enter Your Text</label>
+    <div class="page-layout">
 
-      <textarea id="fontInput" placeholder="Type something here..."></textarea>
+      <!-- MAIN CONTENT -->
+      <div class="main-content">
 
-      <button type="button" id="convertFonts">✨ Generate Stylish Fonts</button>
+        <section class="content-card">
+          <h1>150+ Instagram Stylish Fonts Generator 2027 ✨</h1>
 
-      <div class="font-results" id="fontResults" aria-live="polite"></div>
+          <p>
+            Create beautiful and stylish text with the free Instagram Stylish Fonts
+            Generator by Insta Vibez. Convert normal letters into fancy Unicode
+            text styles and copy your favourite design instantly.
+          </p>
 
-      <p class="font-message" id="fontMessage"></p>
+          <p>
+            यहाँ आपको Instagram Bio, captions, usernames और profile के लिए
+            bold, italic, script, gothic, aesthetic और कई दूसरे stylish text
+            designs मिलेंगे।
+          </p>
+
+          <details class="toc-box">
+            <summary>Table of Contents ☷</summary>
+            <a href="#font-generator">Stylish Fonts Generator</a>
+            <a href="#font-bio">Stylish Fonts for Instagram Bio</a>
+            <a href="#font-styles">Popular Font Styles</a>
+            <a href="#how-to-use">How to Use Stylish Fonts</a>
+            <a href="#faqs">Frequently Asked Questions</a>
+          </details>
+        </section>
+
+        <!-- GENERATOR -->
+        <section class="generator-card" id="font-generator">
+          <h2>🎨 Instagram Stylish Fonts Generator</h2>
+
+          <p class="generator-subtitle">
+            Type your text below and explore different stylish designs.
+          </p>
+
+          <label class="input-label" for="fontInput">
+            Enter Your Text
+          </label>
+
+          <textarea id="fontInput"
+            placeholder="Type your name, bio or any text here..."></textarea>
+
+          <div class="generator-actions">
+            <button class="primary-btn" id="generateBtn" type="button">
+              Generate Fonts ✨
+            </button>
+
+            <button class="secondary-btn" id="clearBtn" type="button">
+              Clear Text
+            </button>
+          </div>
+
+          <div class="results-heading">
+            <h3>Stylish Font Results</h3>
+            <span id="fontCount">150 Styles</span>
+          </div>
+
+          <div class="font-results" id="fontResults">
+            <p class="empty-message">
+              Enter your text above to generate stylish fonts.
+            </p>
+          </div>
+        </section>
+
+        <!-- INSTA TOOLS -->
+        <section class="tool-links">
+          <h2>Tap Here ➸ Insta Tools</h2>
+
+          <div class="tool-link-list">
+            <a href="instagram-bio.html">Instagram Bio Collection ✨</a>
+            <a href="username.html">Boys Username 👑</a>
+            <a href="username.html">Girls Username 💕</a>
+            <a href="instagram-highlight-names.html">Instagram Highlight Names 🌟</a>
+            <a href="fonts.html">Stylish Fonts ✦║✦</a>
+            <a href="anonymous-names.html">Anonymous Names 👤</a>
+          </div>
+        </section>
+
+        <!-- SEO CONTENT -->
+        <section class="content-card seo-section" id="font-bio">
+          <h2>Stylish Fonts for Instagram Bio</h2>
+
+          <p>
+            Make your Instagram bio attractive with fancy letters, bold text,
+            cursive styles and aesthetic Unicode designs. Stylish fonts help
+            you present your name, personality and profile description in a
+            creative way.
+          </p>
+
+          <p>
+            Simply type your preferred text in the generator, select a design
+            and copy it. You can paste the result into your Instagram profile
+            bio or other supported text fields.
+          </p>
+        </section>
+
+        <section class="content-card seo-section" id="font-styles">
+          <h2>Popular Instagram Font Styles</h2>
+
+          <p>
+            Explore different text designs such as bold, italic, script,
+            double-struck, monospace, circled, fullwidth, small caps,
+            gothic-inspired and decorative styles. Choose a look that matches
+            your Instagram profile.
+          </p>
+
+          <p>
+            These designs use Unicode characters rather than installing a
+            separate font file. The appearance can vary depending on the
+            device, browser and app displaying the text.
+          </p>
+        </section>
+
+        <section class="content-card seo-section" id="how-to-use">
+          <h2>How to Use Instagram Stylish Fonts?</h2>
+
+          <p>
+            Using the Insta Vibez Stylish Fonts Generator is simple. Follow
+            these steps:
+          </p>
+
+          <p>
+            1. Enter your name or any text in the input box.<br>
+            2. Click Generate Fonts to view the styles.<br>
+            3. Choose your favourite font design.<br>
+            4. Click the Copy button next to that style.<br>
+            5. Paste the copied text into your Instagram bio or caption.
+          </p>
+        </section>
+
+        <section class="content-card seo-section">
+          <h2>Free Online Fancy Text Generator</h2>
+
+          <p>
+            Insta Vibez provides a free online fancy text generator for
+            creating decorative text without installing extra software.
+            Use it to explore different text appearances for social media
+            profiles, captions, usernames and messages.
+          </p>
+        </section>
+
+        <!-- FAQ -->
+        <section class="content-card" id="faqs">
+          <h2>❓ Frequently Asked Questions (FAQs)</h2>
+
+          <div class="faq-item">
+            <h3>1. How can I create stylish fonts for Instagram?</h3>
+            <p>
+              Enter your text in the Insta Vibez font generator, select your
+              favourite style and click the Copy button.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>2. Are Instagram stylish fonts free?</h3>
+            <p>
+              Yes, the Insta Vibez Stylish Fonts Generator is free to use.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>3. Can I use stylish fonts in my Instagram bio?</h3>
+            <p>
+              Yes, copy the generated Unicode text and paste it into your
+              Instagram bio, captions or other supported fields.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>4. Do I need to download a font app?</h3>
+            <p>
+              No, you can generate and copy stylish Unicode text directly
+              from this website.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>5. Why do some stylish characters look different?</h3>
+            <p>
+              Unicode character support varies between devices, browsers
+              and applications. Some characters may appear differently
+              or may not be supported everywhere.
+            </p>
+          </div>
+
+          <div class="faq-item">
+            <h3>6. Can I use these fonts for usernames and captions?</h3>
+            <p>
+              You can use supported stylish Unicode text in captions,
+              profile descriptions and other text fields. Instagram may
+              restrict which characters are accepted in usernames.
+            </p>
+          </div>
+        </section>
+
+        <!-- GUIDE LINKS -->
+        <div class="bottom-links">
+          <a href="instagram-bio-guide-2027.html">Guide</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+
+        <section class="sidebar-card">
+          <h2>🔥 Trending Bio Collections</h2>
+
+          <div class="sidebar-feature">
+            <a href="cricket-bio.html">
+              <img src="cricket-bio-card.png"
+                   alt="Cricket Bio For Instagram 2027"
+                   onerror="this.src='instavibez-og-image.png'">
+            </a>
+            <a href="cricket-bio.html">Cricket Bio For Instagram 2027</a>
+          </div>
+
+          <div class="sidebar-feature">
+            <a href="apj-abdul-kalam-bio.html">
+              <img src="apj-abdul-kalam-bio-card.png"
+                   alt="APJ Abdul Kalam Bio For Instagram 2027"
+                   onerror="this.src='instavibez-og-image.png'">
+            </a>
+            <a href="apj-abdul-kalam-bio.html">APJ Abdul Kalam Bio For Instagram 2027</a>
+          </div>
+
+          <div class="sidebar-feature">
+            <a href="chhatrapati-shivaji-maharaj-bio.html">
+              <img src="shivaji-maharaj-bio-card.png"
+                   alt="Shiva Ji Maharaj Bio For Instagram 2027"
+                   onerror="this.src='instavibez-og-image.png'">
+            </a>
+            <a href="chhatrapati-shivaji-maharaj-bio.html">Shiva Ji Maharaj Bio For Instagram 2027</a>
+          </div>
+        </section>
+
+        <section class="sidebar-card">
+          <h2>🔥 Other Bio Collections</h2>
+
+          <a class="sidebar-simple-link" href="gym-bio.html">Gym Bio For Instagram 2027</a>
+          <a class="sidebar-simple-link" href="girls-bio.html">Girls Bio For Instagram 2027</a>
+          <a class="sidebar-simple-link" href="bike-rider-bio.html">Bike Rider Bio Instagram 2027</a>
+          <a class="sidebar-simple-link" href="sardar-vallabhbhai-patel-bio.html">Sardar Vallabhbhai Patel Bio 2027</a>
+          <a class="sidebar-simple-link" href="prajapati-bio.html">Prajapati Bio For Instagram 2027</a>
+          <a class="sidebar-simple-link" href="jai-bhim-bio.html">Jai Bhim Bio For Instagram 2027</a>
+          <a class="sidebar-simple-link" href="rajput-bio.html">Rajput Bio For Instagram 2027</a>
+        </section>
+
+        <section class="sidebar-card">
+          <h2>📚 Popular Guides & Tools</h2>
+
+          <a class="sidebar-simple-link" href="instagram-bio-guide-2027.html">Instagram Bio Guide 2027</a>
+          <a class="sidebar-simple-link" href="instagram-captions-guide-2027.html">Instagram Captions Guide 2027</a>
+          <a class="sidebar-simple-link" href="instagram-hashtags-guide-2027.html">Instagram Hashtags Guide 2027</a>
+          <a class="sidebar-simple-link" href="instagram-notes-generator.html">Instagram Notes Generator</a>
+          <a class="sidebar-simple-link" href="username.html">Username Generator</a>
+          <a class="sidebar-simple-link" href="fonts.html">Stylish Fonts Generator</a>
+        </section>
+
+      </aside>
     </div>
+  </main>
 
-   </section>
-
-  <!-- FONTS SEO CONTENT START -->
-  <section class="fonts-seo-content">
-
-    <h2>Free Instagram Stylish Fonts Generator</h2>
-    <p>
-      Create beautiful and stylish text with the free Instagram Stylish Fonts
-      Generator by Insta Vibez. Convert normal letters into 90 different font
-      styles and copy your favourite design instantly.
-    </p>
-
-    <h2>Stylish Fonts for Instagram Bio</h2>
-    <p>
-      Make your Instagram bio attractive with fancy letters, bold text,
-      cursive styles and decorative designs. Copy and paste your favourite
-      stylish text into your Instagram profile.
-    </p>
-
-    <h2>Fancy Text Generator</h2>
-    <p>
-      Turn ordinary text into creative fancy text using different Unicode
-      characters. Use these styles for social media profiles, captions,
-      names and messages.
-    </p>
-
-    <h2>Cool and Stylish Letters</h2>
-    <p>
-      Explore bold, italic, script, double-struck, circled, small caps,
-      upside-down and other creative letter styles. Find a design that
-      matches your personality.
-    </p>
-
-    <h2>Aesthetic Fonts and Decorative Text</h2>
-    <p>
-      Try aesthetic brackets, hearts, stars, flowers, crowns and other
-      decorative frames to make your text look unique and attractive.
-    </p>
-
-    <h2>Stylish Fonts for Boys and Girls</h2>
-    <p>
-      Create cool, cute, royal, attitude and aesthetic text styles for
-      Instagram usernames, bios and social media profiles.
-    </p>
-
-    <h2>How to Use the Stylish Fonts Generator?</h2>
-    <p>
-      Enter your name or any text in the input box and click Generate
-      Stylish Fonts. Explore all 90 font styles and click the Copy button
-      beside your favourite design. Paste it wherever you want.
-    </p>
-
-    <h2>Frequently Asked Questions</h2>
-
-    <h3>Is the Instagram Stylish Fonts Generator free?</h3>
-    <p>
-      Yes, you can use the Insta Vibez stylish fonts generator for free.
-    </p>
-
-    <h3>How many font styles are available?</h3>
-    <p>
-      This tool offers 90 different stylish font and decorative text styles.
-    </p>
-
-    <h3>Can I copy and paste stylish fonts?</h3>
-    <p>
-      Yes, every generated style has a Copy button. You can paste the
-      copied text into supported apps and websites.
-    </p>
-
-    <h3>Can I use these fonts in my Instagram bio?</h3>
-    <p>
-      Yes, you can copy the generated Unicode text and try it in your
-      Instagram bio, username or captions. Some characters may not display
-      identically on every device.
-    </p>
-
-  </section>
-  <!-- FONTS SEO CONTENT END -->
-
-</main>
-
-<footer class="footer">
+  <!-- PREMIUM INSTAVIBEZ FOOTER START -->
+<footer class="footer premium-footer" id="siteFooter">
   <div class="container">
-    <a href="index.html" class="logo">Insta<span>Vibez</span></a>
-    <p>Make Your Profile Unique ✨</p>
 
-    <div class="footer-links">
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="guide.html">Guide</a>
+    <!-- LEFT BRAND COLUMN -->
+    <div class="footer-brand">
+
+      <a href="index.html" class="footer-logo">
+        <img src="instavibez-logo-transparent.png"
+             alt="Insta Vibez Logo">
+      </a>
+
+      <p class="footer-tagline">
+        Create Your Style. Express Your Vibe. ✨
+      </p>
+
+      <span class="footer-description">
+        Your creative space for Instagram bios, stylish fonts,
+        captions, usernames and profile ideas.
+      </span>
+
+      <a class="footer-email"
+         href="mailto:instavibez.contact@gmail.com">
+        ✉ instavibez.contact@gmail.com
+      </a>
+
     </div>
 
-    <p class="copyright">© <span id="currentYear">2026</span> Insta Vibez. All Rights Reserved.</p>
+    <!-- MIDDLE LEGAL COLUMN -->
+    <nav class="footer-links" aria-label="Legal and Information">
+      <h3>LEGAL &amp; INFO</h3>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+    </nav>
+
+    <!-- RIGHT COLLECTIONS COLUMN -->
+    <nav class="footer-collections" aria-label="Collections and Blog">
+      <h3>COLLECTIONS &amp; BLOG</h3>
+       <a href="index.html">Home</a>
+
+      <a href="instagram-bio.html">Instagram Bio Collection</a>
+      <a href="blog.html">Blog &amp; Guides</a>
+       <a href="hashtag.html">Hashtag Generator</a>
+       <a href="captions.html">Captions & Hashtags</a>
+            
+       
+    </nav>
+
+    <!-- SINGLE DIVIDER -->
+    <div class="footer-divider"></div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+      <p class="copyright">
+       © 2027 InstaVibez.in • All Rights Reserved.
+      </p>
+    </div>
+
   </div>
 </footer>
+<!-- PREMIUM INSTAVIBEZ FOOTER END -->
 
-<script>
-document.addEventListener("DOMContentLoaded", function () {
+  <script>
+    /* MOBILE MENU */
 
-  const input = document.getElementById("fontInput");
-  const generate = document.getElementById("convertFonts");
-  const results = document.getElementById("fontResults");
-  const message = document.getElementById("fontMessage");
+    const menuToggle = document.getElementById("menuToggle");
+    const navbar = document.getElementById("navbar");
 
-  if (!input || !generate || !results || !message) {
-    console.error("Font generator elements not found.");
-    return;
-  }
-
-  // Unicode font converter
-  function unicodeFont(text, upper, lower, special = {}) {
-    return Array.from(text).map(char => {
-      if (special[char]) return special[char];
-
-      const code = char.charCodeAt(0);
-
-      if (code >= 65 && code <= 90) {
-        return String.fromCodePoint(upper + code - 65);
-      }
-
-      if (code >= 97 && code <= 122) {
-        return String.fromCodePoint(lower + code - 97);
-      }
-
-      return char;
-    }).join("");
-  }
-
-  function fullwidth(text) {
-    return Array.from(text).map(char => {
-      const code = char.codePointAt(0);
-
-      if (code >= 33 && code <= 126) {
-        return String.fromCodePoint(code + 0xFEE0);
-      }
-
-      return char === " " ? "　" : char;
-    }).join("");
-  }
-
-  function circled(text) {
-    return Array.from(text).map(char => {
-      const code = char.charCodeAt(0);
-
-      if (code >= 65 && code <= 90) {
-        return String.fromCodePoint(0x24B6 + code - 65);
-      }
-
-      if (code >= 97 && code <= 122) {
-        return String.fromCodePoint(0x24D0 + code - 97);
-      }
-
-      if (code >= 49 && code <= 57) {
-        return String.fromCodePoint(0x2460 + code - 49);
-      }
-
-      if (char === "0") return "⓪";
-
-      return char;
-    }).join("");
-  }
-
-  function smallCaps(text) {
-    const original = "abcdefghijklmnopqrstuvwxyz";
-    const stylish = "ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘǫʀꜱᴛᴜᴠᴡxʏᴢ";
-
-    return text.replace(/[a-z]/gi, char => {
-      return stylish[original.indexOf(char.toLowerCase())] || char;
+    menuToggle.addEventListener("click", () => {
+      navbar.classList.toggle("active");
     });
-  }
 
-  function upsideDown(text) {
-    const map = {
-      a:"ɐ", b:"q", c:"ɔ", d:"p", e:"ǝ", f:"ɟ",
-      g:"ƃ", h:"ɥ", i:"ᴉ", j:"ɾ", k:"ʞ", l:"ן",
-      m:"ɯ", n:"u", o:"o", p:"d", q:"b", r:"ɹ",
-      s:"s", t:"ʇ", u:"n", v:"ʌ", w:"ʍ", x:"x",
-      y:"ʎ", z:"z",
-      A:"∀", B:"𐐒", C:"Ɔ", D:"◖", E:"Ǝ", F:"Ⅎ",
-      G:"פ", H:"H", I:"I", J:"ſ", K:"⋊", L:"˥",
-      M:"W", N:"N", O:"O", P:"Ԁ", Q:"Ό", R:"ᴚ",
-      S:"S", T:"⊥", U:"∩", V:"Λ", W:"M", X:"X",
-      Y:"⅄", Z:"Z"
+    document.querySelectorAll(".navbar a").forEach(link => {
+      link.addEventListener("click", () => {
+        navbar.classList.remove("active");
+      });
+    });
+
+    /* DARK MODE */
+
+    const themeToggle = document.getElementById("themeToggle");
+
+    function applyTheme(dark) {
+      document.body.classList.toggle("dark-mode", dark);
+
+      document.documentElement.setAttribute(
+        "data-theme",
+        dark ? "dark" : "light"
+      );
+
+      themeToggle.textContent = dark ? "☀️" : "🌙";
+
+      themeToggle.setAttribute("aria-pressed", String(dark));
+
+      themeToggle.setAttribute(
+        "aria-label",
+        dark ? "Enable light mode" : "Enable dark mode"
+      );
+    }
+
+    let savedTheme = null;
+
+    try {
+      savedTheme = localStorage.getItem("theme");
+    } catch (error) {}
+
+    applyTheme(savedTheme === "dark");
+
+    themeToggle.addEventListener("click", () => {
+      const dark = !document.body.classList.contains("dark-mode");
+
+      applyTheme(dark);
+
+      try {
+        localStorage.setItem("theme", dark ? "dark" : "light");
+      } catch (error) {}
+    });
+
+    /* FONT GENERATOR */
+
+    const fontInput = document.getElementById("fontInput");
+    const fontResults = document.getElementById("fontResults");
+    const fontCount = document.getElementById("fontCount");
+
+    const alphabet = "abcdefghijklmnopqrstuvwxyz";
+
+    function createMap(lowerStart, upperStart, lowerChars, upperChars) {
+      const map = {};
+
+      const lowerArray = lowerChars ? [...lowerChars] : null;
+      const upperArray = upperChars ? [...upperChars] : null;
+
+      [...alphabet].forEach((letter, index) => {
+        map[letter] = lowerArray
+          ? lowerArray[index]
+          : String.fromCodePoint(lowerStart + index);
+
+        map[letter.toUpperCase()] = upperArray
+          ? upperArray[index]
+          : String.fromCodePoint(upperStart + index);
+      });
+
+      return map;
+    }
+
+    function transform(text, map) {
+      return [...text].map(char => map[char] || char).join("");
+    }
+
+    const boldMap = createMap(0x1D41A, 0x1D400);
+    const italicMap = createMap(0x1D44E, 0x1D434);
+    const boldItalicMap = createMap(0x1D482, 0x1D468);
+    const sansMap = createMap(0x1D5BA, 0x1D5A0);
+    const sansBoldMap = createMap(0x1D5EE, 0x1D5D4);
+    const monospaceMap = createMap(0x1D68A, 0x1D670);
+
+    const doubleMap = createMap(
+      0, 0,
+      "𝕒𝕓𝕔𝕕𝕖𝕗𝕘𝕙𝕚𝕛𝕜𝕝𝕞𝕟𝕠𝕡𝕢𝕣𝕤𝕥𝕦𝕧𝕨𝕩𝕪𝕫",
+      "𝔸𝔹ℂ𝔻𝔼𝔽𝔾ℍ𝕀𝕁𝕂𝕃𝕄ℕ𝕆ℙℚℝ𝕊𝕋𝕌𝕍𝕎𝕏𝕐ℤ"
+    );
+
+    const scriptMap = createMap(
+      0, 0,
+      "𝒶𝒷𝒸𝒹ℯ𝒻ℊ𝒽𝒾𝒿𝓀𝓁𝓂𝓃ℴ𝓅𝓆𝓇𝓈𝓉𝓊𝓋𝓌𝓍𝓎𝓏",
+      "𝒜ℬ𝒞𝒟ℰℱ𝒢ℋℐ𝒥𝒦ℒℳ𝒩𝒪𝒫𝒬ℛ𝒮𝒯𝒰𝒱𝒲𝒳𝒴𝒵"
+    );
+
+    const frakturMap = createMap(
+      0, 0,
+      "𝔞𝔟𝔠𝔡𝔢𝔣𝔤𝔥𝔦𝔧𝔨𝔩𝔪𝔫𝔬𝔭𝔮𝔯𝔰𝔱𝔲𝔳𝔴𝔵𝔶𝔷",
+      "𝔄𝔅ℭ𝔇𝔈𝔉𝔊ℌℑ𝔍𝔎𝔏𝔐𝔑𝔒𝔓𝔔ℜ𝔖𝔗𝔘𝔙𝔚𝔛𝔜ℨ"
+    );
+
+    const smallCaps = {
+      a:"ᴀ", b:"ʙ", c:"ᴄ", d:"ᴅ", e:"ᴇ", f:"ꜰ", g:"ɢ", h:"ʜ",
+      i:"ɪ", j:"ᴊ", k:"ᴋ", l:"ʟ", m:"ᴍ", n:"ɴ", o:"ᴏ", p:"ᴘ",
+      q:"ǫ", r:"ʀ", s:"ꜱ", t:"ᴛ", u:"ᴜ", v:"ᴠ", w:"ᴡ", x:"x",
+      y:"ʏ", z:"ᴢ"
     };
 
-    return Array.from(text).reverse().map(char => map[char] || char).join("");
-  }
+    const circled = {};
+    const parenthesized = {};
+    const fullwidth = {};
 
-  // 25 original font styles
-  const styles = [
-    ["Bold", t => unicodeFont(t, 0x1D400, 0x1D41A)],
-    ["Italic", t => unicodeFont(t, 0x1D434, 0x1D44E, {h:"ℎ"})],
-    ["Bold Italic", t => unicodeFont(t, 0x1D468, 0x1D482)],
-    ["Script", t => unicodeFont(t, 0x1D49C, 0x1D4B6, {B:"ℬ",E:"ℰ",F:"ℱ",H:"ℋ",I:"ℐ",L:"ℒ",M:"ℳ",R:"ℛ",e:"ℯ",g:"ℊ",o:"ℴ"})],
-    ["Bold Script", t => unicodeFont(t, 0x1D4D0, 0x1D4EA)],
-    ["Double Struck", t => unicodeFont(t, 0x1D538, 0x1D552, {C:"ℂ",H:"ℍ",N:"ℕ",P:"ℙ",Q:"ℚ",R:"ℝ",Z:"ℤ"})],
-    ["Monospace", t => unicodeFont(t, 0x1D670, 0x1D68A)],
-    ["Sans Serif", t => unicodeFont(t, 0x1D5A0, 0x1D5BA)],
-    ["Sans Bold", t => unicodeFont(t, 0x1D5D4, 0x1D5EE)],
-    ["Fullwidth", fullwidth],
-    ["Bold Fraktur", t => unicodeFont(t, 0x1D56C, 0x1D586)],
-    ["Fraktur", t => unicodeFont(t, 0x1D504, 0x1D51E, {C:"ℭ",H:"ℌ",I:"ℑ",R:"ℜ",Z:"ℨ"})],
-    ["Sans Italic", t => unicodeFont(t, 0x1D608, 0x1D622)],
-    ["Sans Bold Italic", t => unicodeFont(t, 0x1D63C, 0x1D656)],
-    ["Circled", circled],
-    ["Parenthesized", t => t.replace(/[A-Z]/g, c => "⒜".codePointAt(0) + c.charCodeAt(0) - 97)],
-    ["Regional Letters", t => t.replace(/[a-z]/gi, c => String.fromCodePoint(0x1F1E6 + c.toUpperCase().charCodeAt(0) - 65))],
-    ["Small Caps", smallCaps],
-    ["Upside Down", upsideDown],
-    ["Reverse", t => Array.from(t).reverse().join("")],
-    ["Spaced", t => Array.from(t).join(" ")],
-    ["Underline", t => Array.from(t).join("\u0332") + "\u0332"],
-    ["Strike", t => Array.from(t).join("\u0336") + "\u0336"],
-    ["Dotted", t => Array.from(t).join("\u0307") + "\u0307"],
-    ["Double Underline", t => Array.from(t).join("\u0333") + "\u0333"],
-    ["Wide Spacing", t => Array.from(t).join("  ")]
-  ];
+    [...alphabet].forEach((letter, i) => {
+      circled[letter] = String.fromCodePoint(0x24D0 + i);
+      circled[letter.toUpperCase()] = String.fromCodePoint(0x24B6 + i);
 
-  // 65 decorative styles
-  const decorations = [
-    ["Star Frame", "★ ", " ★"],
-    ["Sparkle Frame", "✦ ", " ✦"],
-    ["Diamond Frame", "◆ ", " ◆"],
-    ["Flower Frame", "❀ ", " ❀"],
-    ["Heart Frame", "♡ ", " ♡"],
-    ["Crown Frame", "♛ ", " ♛"],
-    ["Music Frame", "♫ ", " ♫"],
-    ["Moon Frame", "☾ ", " ☽"],
-    ["Sun Frame", "☼ ", " ☼"],
-    ["Cloud Frame", "☁ ", " ☁"],
-    ["Arrow Frame", "➤ ", " ➤"],
-    ["Triangle Frame", "▲ ", " ▲"],
-    ["Circle Frame", "● ", " ●"],
-    ["Square Frame", "▪ ", " ▪"],
-    ["Flame Frame", "♨ ", " ♨"],
-    ["Double Star", "✧⋆ ", " ⋆✧"],
-    ["Triple Star", "✦✧ ", " ✧✦"],
-    ["Glitter Frame", "｡･:*:･ﾟ★ ", " ★ﾟ･:*:･｡"],
-    ["Aesthetic Frame", "『 ", " 』"],
-    ["Japanese Brackets", "【 ", " 】"],
-    ["Angle Brackets", "〈 ", " 〉"],
-    ["Double Angle", "《 ", " 》"],
-    ["Corner Brackets", "「 ", " 」"],
-    ["White Brackets", "〔 ", " 〕"],
-    ["Lenticular Frame", "〖 ", " 〗"],
-    ["Tortoise Frame", "〘 ", " 〙"],
-    ["Heavy Brackets", "〚 ", " 〛"],
-    ["Fullwidth Brackets", "（ ", " ）"],
-    ["Curly Braces", "❴ ", " ❵"],
-    ["Decorative Braces", "༺ ", " ༻"],
-    ["Tibetan Frame", "༼ ", " ༽"],
-    ["Slash Frame", "/ ", " /"],
-    ["Backslash Frame", "\\ ", " \\"],
-    ["Pipe Frame", "│ ", " │"],
-    ["Double Pipe", "║ ", " ║"],
-    ["Dash Frame", "— ", " —"],
-    ["Long Dash", "━━ ", " ━━"],
-    ["Wave Frame", "〜 ", " 〜"],
-    ["Tilde Frame", "~ ", " ~"],
-    ["Equals Frame", "═ ", " ═"],
-    ["Dot Frame", "• ", " •"],
-    ["Bullet Frame", "∙ ", " ∙"],
-    ["Colon Frame", "⁝ ", " ⁝"],
-    ["Star Divider", "✩･ﾟ ", " ﾟ･✩"],
-    ["Flower Divider", "❁༉ ", " ༉❁"],
-    ["Leaf Frame", "❧ ", " ❧"],
-    ["Butterfly Frame", "Ƹ̵̡Ӝ̵̨̄Ʒ ", " Ƹ̵̡Ӝ̵̨̄Ʒ"],
-    ["Infinity Frame", "∞ ", " ∞"],
-    ["Peace Frame", "☮ ", " ☮"],
-    ["Check Frame", "✓ ", " ✓"],
-    ["Cross Frame", "✗ ", " ✗"],
-    ["Lightning Frame", "⚡ ", " ⚡"],
-    ["Diamond Stars", "⋆｡˚◇ ", " ◇˚｡⋆"],
-    ["Heart Stars", "♡₊˚ ", " ˚₊♡"],
-    ["Tiny Stars", "˖⁺‧₊˚ ", " ˚₊‧⁺˖"],
-    ["Retro Frame", "༄ ", " ༄"],
-    ["Vintage Frame", "༺❦ ", " ❦༻"],
-    ["Royal Frame", "♕༒ ", " ༒♕"],
-    ["Gothic Frame", "† ", " †"],
-    ["Mystic Frame", "☯ ", " ☯"],
-    ["Celestial Frame", "☽✧ ", " ✧☾"],
-    ["Ocean Frame", "≋ ", " ≋"],
-    ["Minimal Frame", "· ", " ·"],
-    ["Double Dot", "･･ ", " ･･"],
-    ["Small Diamond", "‹◇ ", " ◇›"],
-    ["Arrow Bracket", "⟪ ", " ⟫"]
-  ];
+      parenthesized[letter] = String.fromCodePoint(0x249C + i);
+      parenthesized[letter.toUpperCase()] = String.fromCodePoint(0x249C + i);
 
-  // Generate all 90 styles
-  function generateFonts(text) {
-    const output = styles.map(([name, convert]) => ({
-      name: name,
-      text: convert(text)
-    }));
-
-    decorations.forEach(([name, before, after]) => {
-      output.push({
-        name: name,
-        text: before + text + after
-      });
+      fullwidth[letter] = String.fromCodePoint(0xFF41 + i);
+      fullwidth[letter.toUpperCase()] = String.fromCodePoint(0xFF21 + i);
     });
 
-    return output;
-  }
+    [..."0123456789"].forEach((number, i) => {
+      circled[number] = String.fromCodePoint(0x2460 + i);
+      fullwidth[number] = String.fromCodePoint(0xFF10 + i);
+    });
 
-  // Copy text with fallback
-  async function copyText(text) {
-    try {
-      if (navigator.clipboard && window.isSecureContext) {
+    const superscript = {
+      a:"ᵃ", b:"ᵇ", c:"ᶜ", d:"ᵈ", e:"ᵉ", f:"ᶠ", g:"ᵍ", h:"ʰ",
+      i:"ⁱ", j:"ʲ", k:"ᵏ", l:"ˡ", m:"ᵐ", n:"ⁿ", o:"ᵒ", p:"ᵖ",
+      r:"ʳ", s:"ˢ", t:"ᵗ", u:"ᵘ", v:"ᵛ", w:"ʷ", x:"ˣ", y:"ʸ", z:"ᶻ",
+      "0":"⁰", "1":"¹", "2":"²", "3":"³", "4":"⁴", "5":"⁵",
+      "6":"⁶", "7":"⁷", "8":"⁸", "9":"⁹"
+    };
+
+    const subscript = {
+      a:"ₐ", e:"ₑ", h:"ₕ", i:"ᵢ", j:"ⱼ", k:"ₖ", l:"ₗ", m:"ₘ",
+      n:"ₙ", o:"ₒ", p:"ₚ", r:"ᵣ", s:"ₛ", t:"ₜ", u:"ᵤ", v:"ᵥ",
+      x:"ₓ", "0":"₀", "1":"₁", "2":"₂", "3":"₃", "4":"₄",
+      "5":"₅", "6":"₆", "7":"₇", "8":"₈", "9":"₉"
+    };
+
+    function reverseText(text) {
+      return [...text].reverse().join("");
+    }
+
+    function upsideDown(text) {
+      const map = {
+        a:"ɐ", b:"q", c:"ɔ", d:"p", e:"ǝ", f:"ɟ", g:"ƃ", h:"ɥ",
+        i:"ᴉ", j:"ɾ", k:"ʞ", l:"l", m:"ɯ", n:"u", o:"o", p:"d",
+        q:"b", r:"ɹ", s:"s", t:"ʇ", u:"n", v:"ʌ", w:"ʍ", x:"x",
+        y:"ʎ", z:"z", ".":"˙", ",":"'", "?":"¿", "!":"¡",
+        "(" : ")", ")" : "(", "[" : "]", "]" : "["
+      };
+
+      return [...text].reverse()
+        .map(char => map[char.toLowerCase()] || char)
+        .join("");
+    }
+
+    const baseStyles = [
+      ["Bold", t => transform(t, boldMap)],
+      ["Italic", t => transform(t, italicMap)],
+      ["Bold Italic", t => transform(t, boldItalicMap)],
+      ["Script", t => transform(t, scriptMap)],
+      ["Double Struck", t => transform(t, doubleMap)],
+      ["Fraktur", t => transform(t, frakturMap)],
+      ["Sans Serif", t => transform(t, sansMap)],
+      ["Sans Bold", t => transform(t, sansBoldMap)],
+      ["Monospace", t => transform(t, monospaceMap)],
+      ["Small Caps", t => transform(t.toLowerCase(), smallCaps)],
+      ["Circled", t => transform(t, circled)],
+      ["Parenthesized", t => transform(t, parenthesized)],
+      ["Fullwidth", t => transform(t, fullwidth)],
+      ["Superscript", t => transform(t.toLowerCase(), superscript)],
+      ["Subscript", t => transform(t.toLowerCase(), subscript)],
+      ["Upside Down", t => upsideDown(t)],
+      ["Reverse", t => reverseText(t)],
+      ["Underline", t => [...t].map(c => c + (c.trim() ? "̲" : "")).join("")],
+      ["Strikethrough", t => [...t].map(c => c + (c.trim() ? "̶" : "")).join("")],
+      ["Overline", t => [...t].map(c => c + (c.trim() ? "̅" : "")).join("")],
+      ["Wide Spacing", t => [...t].join(" ")],
+      ["Star Style", t => "✦ " + t + " ✦"],
+      ["Royal Style", t => "♛ " + t + " ♛"],
+      ["Heart Style", t => "♡ " + t + " ♡"],
+      ["Aesthetic Style", t => "୨୧ " + t + " ୨୧"]
+    ];
+
+    const frames = [
+      ["Classic", t => t],
+      ["Royal", t => "꧁༺ " + t + " ༻꧂"],
+      ["Star", t => "✧･ﾟ: " + t + " :･ﾟ✧"],
+      ["Gothic", t => "༒ " + t + " ༒"],
+      ["Elegant", t => "『 " + t + " 』"],
+      ["Aesthetic", t => "𓆩 " + t + " 𓆪"]
+    ];
+
+    function generateFonts() {
+      const text = fontInput.value.trim();
+
+      if (!text) {
+        fontResults.innerHTML =
+          '<p class="empty-message">Please enter some text to generate fonts.</p>';
+
+        fontCount.textContent = "150 Styles";
+        return;
+      }
+
+      const results = [];
+
+      baseStyles.forEach(([name, converter]) => {
+        const converted = converter(text);
+
+        frames.forEach(([frameName, frame]) => {
+          results.push({
+            name: name + " - " + frameName,
+            text: frame(converted)
+          });
+        });
+      });
+
+      fontResults.innerHTML = "";
+      fontCount.textContent = results.length + " Styles";
+
+      results.forEach((item, index) => {
+        const card = document.createElement("div");
+        card.className = "font-result";
+
+        const content = document.createElement("div");
+        content.className = "font-result-content";
+
+        const name = document.createElement("span");
+        name.className = "font-result-name";
+        name.textContent = (index + 1) + ". " + item.name;
+
+        const resultText = document.createElement("span");
+        resultText.className = "font-result-text";
+        resultText.textContent = item.text;
+
+        const copyButton = document.createElement("button");
+        copyButton.className = "copy-btn";
+        copyButton.type = "button";
+        copyButton.textContent = "Copy";
+
+        copyButton.addEventListener("click", async () => {
+          const success = await copyText(item.text);
+
+          if (success) {
+            copyButton.textContent = "✓ Copied!";
+
+            setTimeout(() => {
+              copyButton.textContent = "Copy";
+            }, 1300);
+          }
+        });
+
+        content.appendChild(name);
+        content.appendChild(resultText);
+
+        card.appendChild(content);
+        card.appendChild(copyButton);
+
+        fontResults.appendChild(card);
+      });
+    }
+
+    /* COPY TEXT */
+
+    async function copyText(text) {
+      try {
         await navigator.clipboard.writeText(text);
         return true;
+      } catch (error) {
+        const temp = document.createElement("textarea");
+
+        temp.value = text;
+        temp.style.position = "fixed";
+        temp.style.opacity = "0";
+
+        document.body.appendChild(temp);
+        temp.select();
+
+        const copied = document.execCommand("copy");
+        temp.remove();
+
+        return copied;
       }
-    } catch (error) {
-      // Use fallback below
     }
 
-    const temp = document.createElement("textarea");
-    temp.value = text;
-    temp.style.position = "fixed";
-    temp.style.left = "-9999px";
-    temp.style.top = "0";
+    /* GENERATE BUTTON */
 
-    document.body.appendChild(temp);
-    temp.focus();
-    temp.select();
+    document.getElementById("generateBtn").addEventListener("click", generateFonts);
 
-    let success = false;
+    /* CLEAR BUTTON */
 
-    try {
-      success = document.execCommand("copy");
-    } catch (error) {
-      success = false;
-    }
+    document.getElementById("clearBtn").addEventListener("click", () => {
+      fontInput.value = "";
 
-    temp.remove();
-    return success;
-  }
+      fontResults.innerHTML =
+        '<p class="empty-message">Enter your text above to generate stylish fonts.</p>';
 
-  // Generate button
-  generate.addEventListener("click", function () {
-    const text = input.value.trim();
-
-    results.innerHTML = "";
-    message.textContent = "";
-
-    if (!text) {
-      message.textContent = "⚠️ Please enter some text first!";
-      input.focus();
-      return;
-    }
-
-    const fonts = generateFonts(text);
-
-    fonts.forEach(font => {
-      const item = document.createElement("div");
-      item.className = "font-item";
-
-      const preview = document.createElement("span");
-      preview.className = "font-preview";
-      preview.textContent = font.text;
-
-      const button = document.createElement("button");
-      button.type = "button";
-      button.textContent = "Copy";
-
-      button.addEventListener("click", async function () {
-        const success = await copyText(font.text);
-
-        if (success) {
-          button.textContent = "✓ COPIED!";
-          button.classList.add("copied");
-          message.textContent = "✅ " + font.name + " copied successfully!";
-
-          setTimeout(function () {
-            button.textContent = "Copy";
-            button.classList.remove("copied");
-          }, 2000);
-        } else {
-          message.textContent = "❌ Copy failed. Please select and copy manually.";
-        }
-      });
-
-      item.appendChild(preview);
-      item.appendChild(button);
-      results.appendChild(item);
+      fontCount.textContent = "150 Styles";
+      fontInput.focus();
     });
 
-    message.textContent = "✨ " + fonts.length + " stylish font styles generated!";
-  });
-
-  // Mobile navigation
-  const menuToggle = document.getElementById("menuToggle");
-  const navbar = document.getElementById("navbar");
-
-  if (menuToggle && navbar) {
-    menuToggle.addEventListener("click", function () {
-      navbar.classList.toggle("active");
-
-      const isOpen = navbar.classList.contains("active");
-
-      menuToggle.textContent = isOpen ? "✕" : "☰";
-      menuToggle.setAttribute("aria-expanded", isOpen);
-    });
-
-    navbar.querySelectorAll("a").forEach(link => {
-      link.addEventListener("click", function () {
-        navbar.classList.remove("active");
-        menuToggle.textContent = "☰";
-        menuToggle.setAttribute("aria-expanded", "false");
-      });
-    });
-  }
-
-  // Current year
-  const year = document.getElementById("currentYear");
-
-  if (year) {
-    year.textContent = new Date().getFullYear();
-  }
-
-});
-</script>
+  </script>
 
 </body>
 </html>

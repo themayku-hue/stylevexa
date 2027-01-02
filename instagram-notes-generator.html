@@ -1039,6 +1039,36 @@ body.dark-mode .trending-item:hover {
     align-items: center;
     gap: 8px;
 }
+
+
+   /* Trending Bio Collections - Bigger Images */
+     .trending-item img {
+    width: 165px;
+    min-width: 165px;
+    height: 90px;
+    object-fit: fill;
+    flex-shrink: 0;
+    border: 1px solid #eadcff;
+    border-radius: 12px;
+    background: #fff;
+}
+@media (max-width: 480px) {
+    .trending-item img {
+        width: 130px;
+        min-width: 130px;
+        height: 87px;
+        object-fit: fill;
+        flex-shrink: 0;
+        border: 1px solid #eadcff;
+        border-radius: 10px;
+        background: #fff;
+    }
+
+    .info-section p {
+        font-size: 15px;
+    }
+}
+
 </style>
 <script type="application/ld+json">
 {

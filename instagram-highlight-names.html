@@ -254,6 +254,663 @@ body{
  .copy-btn{padding:9px 11px;font-size:12px}
  .seo-section{padding:16px}
 }
+
+/* ==========================================
+   INSTAVIBEZ - FINAL COMMON NAVBAR
+   Same Design on Every Page
+========================================== */
+
+/* HEADER */
+.header {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+  width: 100% !important;
+  background: #ffffff !important;
+  border-bottom: 1px solid #e5e5ed !important;
+}
+
+/* NAV CONTAINER */
+.header .container.nav {
+  width: 96% !important;
+  max-width: none !important;
+  min-height: 75px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 10px !important;
+  box-sizing: border-box !important;
+}
+
+/* LOGO */
+.instavibez-svg-logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  flex-shrink: 0 !important;
+  margin: 0 10px 0 0 !important;
+  text-decoration: none !important;
+}
+
+.instavibez-svg-logo img {
+  display: block !important;
+  width: auto !important;
+  max-width: 190px !important;
+  max-height: 48px !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+/* NAV LINKS */
+.header .navbar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 4px !important;
+  margin-left: auto !important;
+  margin-right: 8px !important;
+  flex: 0 1 auto !important;
+  min-width: 0 !important;
+  overflow: visible !important;
+}
+
+.header .navbar a {
+  display: inline-block !important;
+  flex: 0 1 auto !important;
+  margin: 0 !important;
+  padding: 8px 5px !important;
+  color: #222233 !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+  white-space: nowrap !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease !important;
+}
+
+.header .navbar a:hover,
+.header .navbar a.active-link {
+  color: #2563eb !important;
+}
+
+/* DARK MODE BUTTON */
+.header .theme-toggle {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+  width: 42px !important;
+  height: 42px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 1px solid #d8c9ed !important;
+  border-radius: 10px !important;
+  background: #f0eafa !important;
+  color: #222233 !important;
+  font-size: 19px !important;
+  cursor: pointer !important;
+}
+
+/* MENU BUTTON */
+.header .menu-toggle {
+  display: none !important;
+  border: none !important;
+  background: transparent !important;
+  color: #222233 !important;
+  font-size: 27px !important;
+  padding: 5px !important;
+  cursor: pointer !important;
+  flex-shrink: 0 !important;
+}
+
+/* HEADER REMAINS WHITE IN DARK MODE */
+html[data-theme="dark"] .header,
+html[data-theme="dark"] .header .nav {
+  background: #ffffff !important;
+  border-bottom-color: #e5e5ed !important;
+}
+
+html[data-theme="dark"] .header .navbar a {
+  color: #222233 !important;
+}
+
+html[data-theme="dark"] .header .navbar a:hover,
+html[data-theme="dark"] .header .navbar a.active-link {
+  color: #2563eb !important;
+}
+
+html[data-theme="dark"] .header .menu-toggle {
+  color: #222233 !important;
+}
+
+html[data-theme="dark"] .header .theme-toggle {
+  background: #f0eafa !important;
+  color: #222233 !important;
+  border-color: #d8c9ed !important;
+}
+
+
+/* ==========================================
+   INSTAVIBEZ - FINAL COMMON FOOTER
+   Same Design in Light & Dark Mode
+========================================== */
+
+#siteFooter {
+  display: block !important;
+  width: 100% !important;
+  min-height: auto !important;
+  height: auto !important;
+  padding: 28px 20px 16px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: none !important;
+  box-shadow: none !important;
+  text-align: left !important;
+}
+
+/* FOOTER GRID */
+#siteFooter .container {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) 180px 220px !important;
+  column-gap: 45px !important;
+  row-gap: 12px !important;
+  align-items: start !important;
+  width: 100% !important;
+  max-width: 1120px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* BRAND COLUMN */
+#siteFooter .footer-brand {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  display: block !important;
+  margin: 0 !important;
+  min-width: 0 !important;
+}
+
+/* FOOTER LOGO */
+#siteFooter .footer-logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  margin: 0 0 8px !important;
+  text-decoration: none !important;
+}
+
+#siteFooter .footer-logo img {
+  display: block !important;
+  width: 270px !important;
+  max-width: 100% !important;
+  height: auto !important;
+  object-fit: contain !important;
+  background: transparent !important;
+}
+
+/* BRAND TEXT */
+#siteFooter .footer-tagline {
+  display: block !important;
+  color: #ffffff !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.5 !important;
+  margin: 5px 0 10px !important;
+}
+
+#siteFooter .footer-description {
+  display: block !important;
+  max-width: 420px !important;
+  color: #cbd5e1 !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+  margin: 0 !important;
+}
+
+/* EMAIL */
+#siteFooter .footer-email {
+  display: inline-block !important;
+  color: #cbd5e1 !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+  margin: 12px 0 0 !important;
+  text-decoration: none !important;
+  overflow-wrap: anywhere !important;
+}
+
+/* FOOTER LINK COLUMNS */
+#siteFooter .footer-links,
+#siteFooter .footer-collections {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 11px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#siteFooter .footer-links {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+}
+
+#siteFooter .footer-collections {
+  grid-column: 3 !important;
+  grid-row: 1 !important;
+}
+
+/* COLUMN HEADINGS */
+#siteFooter .footer-links h3,
+#siteFooter .footer-collections h3 {
+  color: #ffffff !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px !important;
+  line-height: 1.5 !important;
+  margin: 0 0 3px !important;
+}
+
+/* FOOTER LINKS */
+#siteFooter .footer-links a,
+#siteFooter .footer-collections a {
+  display: block !important;
+  width: auto !important;
+  color: #e2e8f0 !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease !important;
+}
+
+#siteFooter .footer-links a:hover,
+#siteFooter .footer-collections a:hover,
+#siteFooter .footer-email:hover {
+  color: #ec4899 !important;
+}
+
+/* ONE DIVIDER */
+#siteFooter .footer-divider {
+  display: block !important;
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  height: 1px !important;
+  min-height: 1px !important;
+  background: rgba(255, 255, 255, 0.12) !important;
+  border: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* COPYRIGHT */
+#siteFooter .footer-bottom {
+  display: block !important;
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  border: none !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+  padding: 12px 0 0 !important;
+  text-align: center !important;
+}
+
+#siteFooter .copyright {
+  display: block !important;
+  color: #ffffff !important;
+  font-size: 15px !important;
+  line-height: 1.6 !important;
+  text-align: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* REMOVE EXTRA LINES */
+#siteFooter hr,
+#siteFooter .footer-bottom::before,
+#siteFooter .footer-bottom::after,
+#siteFooter .copyright::before,
+#siteFooter .copyright::after {
+  display: none !important;
+  content: none !important;
+}
+
+#siteFooter::before,
+#siteFooter::after,
+#siteFooter .container::before,
+#siteFooter .container::after {
+  display: none !important;
+  content: none !important;
+}
+
+
+/* ==========================================
+   MOBILE NAVBAR
+========================================== */
+
+@media (max-width: 768px) {
+
+  .header .container.nav {
+    width: 100% !important;
+    min-height: 68px !important;
+    padding: 0 15px !important;
+    gap: 10px !important;
+    justify-content: space-between !important;
+  }
+
+  .instavibez-svg-logo {
+    order: 1 !important;
+    margin: 0 auto 0 0 !important;
+  }
+
+  .header .theme-toggle {
+    order: 2 !important;
+    margin: 0 5px 0 auto !important;
+  }
+
+  .header .menu-toggle {
+    display: block !important;
+    order: 3 !important;
+    margin: 0 !important;
+  }
+
+  .header .navbar {
+    display: none !important;
+    position: absolute !important;
+    top: 68px !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-height: calc(100vh - 85px) !important;
+    overflow-y: auto !important;
+    overscroll-behavior: contain !important;
+    box-sizing: border-box !important;
+    padding: 20px !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+    border-bottom: 1px solid #e5e5ed !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    gap: 18px !important;
+    z-index: 9999 !important;
+  }
+
+  .header .navbar.active {
+    display: flex !important;
+  }
+
+  .header .navbar a {
+    display: block !important;
+    width: 100% !important;
+    padding: 5px 0 !important;
+    margin: 0 !important;
+    color: #222233 !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    white-space: normal !important;
+    background: transparent !important;
+  }
+
+  html[data-theme="dark"] .header .navbar,
+  html[data-theme="dark"] .header .navbar.active {
+    background: #ffffff !important;
+  }
+
+  html[data-theme="dark"] .header .navbar a {
+    color: #222233 !important;
+  }
+}
+
+
+/* ==========================================
+   MOBILE FOOTER
+========================================== */
+
+@media (max-width: 650px) {
+
+  #siteFooter {
+    padding: 28px 18px 20px !important;
+  }
+
+  #siteFooter .container {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    column-gap: 16px !important;
+    row-gap: 18px !important;
+    align-items: start !important;
+  }
+
+  /* Brand content occupies full width */
+  #siteFooter .footer-brand {
+    display: contents !important;
+  }
+
+  #siteFooter .footer-logo {
+    grid-column: 1 / -1 !important;
+    justify-self: center !important;
+    margin: 0 auto 5px !important;
+  }
+
+  #siteFooter .footer-logo img {
+    width: 230px !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+  }
+
+  #siteFooter .footer-tagline,
+  #siteFooter .footer-description {
+    grid-column: 1 / -1 !important;
+    text-align: center !important;
+  }
+
+  /* Legal links - left */
+  #siteFooter .footer-links {
+    grid-column: 1 !important;
+    grid-row: 4 !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Collections - right */
+  #siteFooter .footer-collections {
+    grid-column: 2 !important;
+    grid-row: 4 !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+  }
+
+  #siteFooter .footer-links h3,
+  #siteFooter .footer-collections h3 {
+    font-size: 11px !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  #siteFooter .footer-links a,
+  #siteFooter .footer-collections a {
+    font-size: 12px !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  /* Email below columns */
+  #siteFooter .footer-email {
+    grid-column: 1 / -1 !important;
+    justify-self: center !important;
+    text-align: center !important;
+    margin: 0 !important;
+  }
+
+  #siteFooter .footer-divider,
+  #siteFooter .footer-bottom {
+    grid-column: 1 / -1 !important;
+  }
+
+  #siteFooter .footer-divider {
+    margin: 0 !important;
+  }
+
+  #siteFooter .footer-bottom {
+    text-align: center !important;
+  }
+}
+ /* DESKTOP NAVBAR ONLY */
+@media (min-width: 769px) {
+
+  .header .container.nav {
+    min-height: 65px !important;
+    gap: 10px !important;
+  }
+
+  .instavibez-svg-logo {
+    margin-right: 15px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .instavibez-svg-logo img {
+    max-width: 190px !important;
+    max-height: 48px !important;
+    width: 100% !important;
+    object-fit: contain !important;
+  }
+
+  .header .navbar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 15px !important;
+    margin-left: auto !important;
+    margin-right: -43px !important;
+    flex: 0 1 auto !important;
+  }
+
+  .header .navbar a {
+    font-size: 17px !important;
+    font-weight: 600 !important;
+    padding: 8px 0 !important;
+    margin: 0 !important;
+    white-space: nowrap !important;
+  }
+
+  .header .theme-toggle {
+    flex-shrink: 0 !important;
+  }
+
+  .header .menu-toggle {
+    display: none !important;
+  }
+}
+
+@media (min-width: 769px) {
+  .header .container.nav {
+    display: flex !important;
+    align-items: center !important;
+  }
+
+  .header .navbar {
+    margin-left: auto !important;
+  }
+
+  .header .theme-toggle {
+    position: static !important;
+    margin-left: 15px !important;
+    flex-shrink: 0 !important;
+    order: 3 !important;
+  }
+}
+/* DESKTOP NAVBAR - FINAL ALIGNMENT FIX */
+@media (min-width: 769px) {
+
+  .header .container.nav {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+  }
+
+  .header .instavibez-svg-logo {
+    order: 1 !important;
+    flex-shrink: 0 !important;
+    margin: 0 15px 0 0 !important;
+  }
+
+  .header .navbar {
+    order: 2 !important;
+    display: flex !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 15px !important;
+    margin: 0 !important;
+  }
+
+  .header .navbar a {
+    flex-shrink: 0 !important;
+    white-space: nowrap !important;
+    font-size: 17px !important;
+    padding: 8px 0 !important;
+    margin: 0 !important;
+  }
+
+  .header .theme-toggle {
+    order: 3 !important;
+    position: static !important;
+    display: inline-flex !important;
+    flex-shrink: 0 !important;
+    margin: 0 0 0 8px !important;
+  }
+
+  .header .menu-toggle {
+    display: none !important;
+  }
+}
+.highlight-hero {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 30px 10px 25px;
+  margin: 0 auto;
+}
+
+.highlight-hero h1 {
+  display: block;
+  width: 100%;
+  max-width: 950px;
+  margin: 8px auto 14px;
+  font-size: clamp(27px, 5vw, 42px);
+  line-height: 1.25;
+  font-weight: 800;
+  background: linear-gradient(90deg, #c084fc, #ec4899);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.highlight-hero p {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  color: #c8c3d7;
+  line-height: 1.7;
+  font-size: 15px;
+  text-align: center;
+}
 </style>
 
 
@@ -336,10 +993,39 @@ body{
 
 <body>
 
+ <header class="header">
+  <div class="container nav">
+
+    <a href="index.html" class="instavibez-svg-logo" aria-label="Insta Vibez Home">
+      <img src="instavibez-logo-navbar.png"
+           alt="InstaVibez.in Logo">
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      ☰
+    </button>
+
+    <nav class="navbar" id="navbar">
+      <a href="index.html">Home</a>
+
+      <a href="instagram-bio.html">Bio Collection</a>
+      <a href="username.html">Username Generator</a>
+      <a href="bio.html">Bio Generator</a>
+
+      <a href="fonts.html">Stylish Fonts</a>
+
+      <a href="blog.html">Blog</a>
+    </nav>
+
+    
+
+  </div>
+ </header>
+
 <main class="highlight-page">
 
- <section class="highlight-hero">
- <span class="hero-tag">✨ Insta Vibez Highlight Collection</span>
+<section class="highlight-hero">
+ 
   <h1>800+ Stylish Instagram Highlight Names for Boys & Girls</h1>
  <p>Explore stylish Instagram Highlight Names in attitude, birthday, travel, foodie, photography, gym, love, friendship, royal and aesthetic categories. Find your favourite name, choose a unique font style and copy it instantly.</p>
 </section>
@@ -452,62 +1138,67 @@ body{
 
 </main>
 
-<footer class="footer">
- <a href="index.html" class="logo">Insta <span>Vibez</span></a>
- <p>Make Your Profile Unique ✨</p>
+ <!-- PREMIUM INSTAVIBEZ FOOTER START -->
+<footer class="footer premium-footer" id="siteFooter">
+  <div class="container">
 
-  
-<div class="footer-links">
+    <!-- LEFT BRAND COLUMN -->
+    <div class="footer-brand">
 
-  <a href="index.html">Home</a>
-  <a href="bio.html">Bio Generator</a>
-  <a href="username.html">Username Generator</a>
-  <a href="fonts.html">Stylish Fonts</a>
-  <a href="profile-studio.html">Profile Makeover</a>
+      <a href="index.html" class="footer-logo">
+        <img src="instavibez-logo-transparent.png"
+             alt="Insta Vibez Logo">
+      </a>
 
-  <a href="index.html#anonymousNames">Anonymous Names</a>
-  <a href="index.html#symbolsGenerator">Stylish Symbols</a>
-  <a href="index.html#emojiGenerator">All Emoji Generator</a>
+      <p class="footer-tagline">
+        Create Your Style. Express Your Vibe. ✨
+      </p>
 
-  <a href="captions.html">Instagram Captions</a>
-  <a href="captions.html#liveProfilePreview">Live Profile Preview</a>
-  <a href="captions.html#engagementCalculator">Engagement Calculator</a>
-  <a href="captions.html#captionLineBreaker">Caption Line-Breaker</a>
+      <span class="footer-description">
+        Your creative space for Instagram bios, stylish fonts,
+        captions, usernames and profile ideas.
+      </span>
 
-  <a href="hashtag.html">Hashtag Generator</a>
-  <a href="emoji-fusion.html">Emoji Fusion</a>
-  <a href="grid-maker.html">Instagram Grid Maker</a>
-  <a href="creator-toolkit.html">Creator Daily Toolkit</a>
-  <a href="guide.html">Instagram Guide</a>
+      <a class="footer-email"
+         href="mailto:instavibez.contact@gmail.com">
+        ✉ instavibez.contact@gmail.com
+      </a>
 
-  <a href="brahmin-bio.html">Brahmin Bio</a>
-  <a href="patel-bio.html">Patel Bio</a>
-  <a href="yadav-bio.html">Yadav Bio</a>
-  <a href="jaat-bio.html">Jaat Bio</a>
-  <a href="sad-bio.html">Sad Bio</a>
-  <a href="mahakal-bio.html">Mahakal Bio</a>
-  <a href="hanuman-bio.html">Hanuman Bio</a>
-  <a href="krishna-bio.html">Krishna Bio</a>
-  <a href="sanatani-bio.html">Sanatani Bio</a>
+    </div>
 
-  <a href="instagram-notes-generator.html">Instagram Notes Generator</a>
-  <a href="invisible-text.html">Invisible Text Generator</a>
-  <a href="gaming-name.html">Free Fire & BGMI Name Maker</a>
+    <!-- MIDDLE LEGAL COLUMN -->
+    <nav class="footer-links" aria-label="Legal and Information">
+      <h3>LEGAL &amp; INFO</h3>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+    </nav>
 
-  <a href="muslim-bio.html">Muslim Bio</a>
-  <a href="birthday-bio.html">Birthday Bio</a>
-  <a href="instagram-highlight-names.html">Instagram Highlight Names</a>
-  <a href="instagram-reels-viral-tips.html">Instagram Reels Viral Tips</a>
+    <!-- RIGHT COLLECTIONS COLUMN -->
+    <nav class="footer-collections" aria-label="Collections and Blog">
+      <h3>COLLECTIONS &amp; BLOG</h3>
+      <a href="index.html">Home</a>
+      <a href="instagram-bio.html">Instagram Bio Collection</a>
+      <a href="blog.html">Blog &amp; Guides</a>
+      <a href="hashtag.html">Hashtag Generator</a>
+      <a href="captions.html">Captions & Hashtags</a>
+    </nav>
 
-  <a href="about.html">About Us</a>
-  <a href="contact.html">Contact Us</a>
-  <a href="privacy.html">Privacy Policy</a>
+    <!-- SINGLE DIVIDER -->
+    <div class="footer-divider"></div>
 
-</div>
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+      <p class="copyright">
+        © 2027 InstaVibez.in • All Rights Reserved.
+      </p>
+    </div>
 
-
- <p>© 2026 Insta Vibez. All Rights Reserved.</p>
+  </div>
 </footer>
+<!-- PREMIUM INSTAVIBEZ FOOTER END -->
 
 <script>
 document.addEventListener("DOMContentLoaded",function(){

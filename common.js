@@ -48,7 +48,40 @@
         }
       });
     }
+    // 3. Light / Dark Mode
+    const themeToggle = document.getElementById("themeToggle");
+    const savedTheme = localStorage.getItem("instavibez-theme");
+    const currentTheme = savedTheme === "dark" ? "dark" : "light";
 
+    document.documentElement.setAttribute("data-theme", currentTheme);
+
+    function updateThemeButton() {
+      if (!themeToggle) return;
+
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+
+      themeToggle.textContent = isDark ? "☀️" : "🌙";
+      themeToggle.setAttribute(
+        "aria-label",
+        isDark ? "Enable light mode" : "Enable dark mode"
+      );
+      themeToggle.setAttribute("aria-pressed", String(isDark));
+    }
+
+    updateThemeButton();
+
+    if (themeToggle) {
+      themeToggle.addEventListener("click", function () {
+        const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        const newTheme = isDark ? "light" : "dark";
+
+        document.documentElement.setAttribute("data-theme", newTheme);
+        localStorage.setItem("instavibez-theme", newTheme);
+
+        updateThemeButton();
+      });
+    }
+    
     // 3. Highlight current navigation link
     const currentPage = window.location.pathname
       .split("/")
